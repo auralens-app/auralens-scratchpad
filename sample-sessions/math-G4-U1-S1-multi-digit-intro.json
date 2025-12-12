@@ -1,0 +1,130 @@
+{
+    "sessionId": "math-G4-U1-S1-multi-digit-intro",
+    "metadata": {
+        "title": "Big Multiplication",
+        "topic": "math",
+        "difficulty": "advanced",
+        "estimatedDuration": 360,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Understanding multiplication of larger numbers.",
+        "instructionalGoal": "Operations: Multiply multi-digit numbers.",
+        "targetSkills": [
+            "multiplication",
+            "operations"
+        ],
+        "prerequisites": [],
+        "learningObjectives": [
+            "Multiply 2-digit by 1-digit",
+            "Understand place value in multiplication"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Times Tables",
+            "templateData": {
+                "text": "Let's multiply big numbers! 12 times 3 is 36.",
+                "audioUrl": "https://example.com/audio/math-G4-U1-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "mult_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "mult_1": {
+            "id": "mult_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "12 x 2",
+            "templateData": {
+                "question": "What is 12 x 2?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "24",
+                        "isCorrect": true,
+                        "label": "24"
+                    },
+                    {
+                        "id": 2,
+                        "value": "14",
+                        "isCorrect": false,
+                        "label": "14"
+                    },
+                    {
+                        "id": 3,
+                        "value": "22",
+                        "isCorrect": false,
+                        "label": "22"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-mult.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "mult_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "mult_2": {
+            "id": "mult_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "20 x 3",
+            "templateData": {
+                "question": "What is 20 x 3?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "60",
+                        "isCorrect": true,
+                        "label": "60"
+                    },
+                    {
+                        "id": 2,
+                        "value": "23",
+                        "isCorrect": false,
+                        "label": "23"
+                    },
+                    {
+                        "id": 3,
+                        "value": "50",
+                        "isCorrect": false,
+                        "label": "50"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-mult.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Multiplier!",
+            "templateData": {
+                "congratsMessage": "Big math skills!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

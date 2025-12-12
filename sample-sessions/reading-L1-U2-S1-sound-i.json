@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L1-U2-S1-sound-i",
+    "metadata": {
+        "title": "Short 'i' Sound",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 180,
+        "maxScore": 100,
+        "passingScore": 60,
+        "learningObjectives": [
+            "Recognize the short 'i' sound",
+            "Identify words starting with 'i'"
+        ],
+        "pedagogicalRationale": "The short 'i' is introduced as the second vowel to establish contrast with 'a'. It is a high-frequency vowel essential for many simple CVC words.",
+        "instructionalGoal": "Phoneme Isolation: Isolate and recognize the initial and medial /i/ sound.",
+        "targetSkills": [
+            "phoneme-isolation",
+            "sound-recognition-i"
+        ],
+        "prerequisites": [
+            "mastery-unit-1"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Meet Letter I",
+            "templateData": {
+                "text": "This is letter I. It makes the /i/ sound, like in iguana and igloo. /i/ /i/ iguana.",
+                "audioUrl": "https://example.com/audio/L1-U2-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_1": {
+            "id": "practice_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find the 'i' sound",
+            "templateData": {
+                "question": "Which one starts with /i/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "igloo",
+                        "isCorrect": true,
+                        "label": "🏠❄️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "apple",
+                        "isCorrect": false,
+                        "label": "🍎"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cat",
+                        "isCorrect": false,
+                        "label": "🐱"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/igloo.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_2": {
+            "id": "practice_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Listen for 'i'",
+            "templateData": {
+                "question": "Which word has /i/ in the middle?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "pig",
+                        "isCorrect": true,
+                        "label": "🐷"
+                    },
+                    {
+                        "id": 2,
+                        "value": "pot",
+                        "isCorrect": false,
+                        "label": "🍲"
+                    },
+                    {
+                        "id": 3,
+                        "value": "pan",
+                        "isCorrect": false,
+                        "label": "🍳"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/pig.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Iguana Approved!",
+            "templateData": {
+                "congratsMessage": "You know the /i/ sound!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

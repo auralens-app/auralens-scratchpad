@@ -1,0 +1,129 @@
+{
+    "sessionId": "reading-L2-U2-S4-mixed-l-blends",
+    "metadata": {
+        "title": "Mixed L-Blends Read",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Synthesizes all L-blends. Focuses on switching between onsets while maintaining rime patterns (clap -> flap -> slap).",
+        "instructionalGoal": "Fluency: Read mixed L-blend words.",
+        "targetSkills": [
+            "blends",
+            "l-blends",
+            "fluency"
+        ],
+        "prerequisites": [
+            "reading-L2-U2-S3-blends-pl-sl"
+        ],
+        "learningObjectives": [
+            "Read mixed L-blend words (clap, flap, glad, sled, plug)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "L-Blend Mix",
+            "templateData": {
+                "text": "Let's put them all together! Blue, Clock, Flag, Glad, Plane, Sleep!",
+                "audioUrl": "https://example.com/audio/L2-U2-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_1": {
+            "id": "read_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: clap",
+            "templateData": {
+                "question": "Which picture is 'clap'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "clap",
+                        "isCorrect": true,
+                        "label": "👏"
+                    },
+                    {
+                        "id": 2,
+                        "value": "clip",
+                        "isCorrect": false,
+                        "label": "📎"
+                    },
+                    {
+                        "id": 3,
+                        "value": "flap",
+                        "isCorrect": false,
+                        "label": "🦅"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/clap.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_2": {
+            "id": "read_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: slug",
+            "templateData": {
+                "question": "Read the word: 'slug'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "slug",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "plug",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "snug",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/slug.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "L-Blend Pro!",
+            "templateData": {
+                "congratsMessage": "You can read L-blends!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

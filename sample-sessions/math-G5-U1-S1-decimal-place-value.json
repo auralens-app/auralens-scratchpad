@@ -1,0 +1,130 @@
+{
+    "sessionId": "math-G5-U1-S1-decimal-place-value",
+    "metadata": {
+        "title": "What's a Decimal?",
+        "topic": "math",
+        "difficulty": "advanced",
+        "estimatedDuration": 360,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Understanding numbers smaller than 1.",
+        "instructionalGoal": "Number Sense: Understand tenths and hundredths.",
+        "targetSkills": [
+            "decimals",
+            "place-value"
+        ],
+        "prerequisites": [],
+        "learningObjectives": [
+            "Identify tenths place",
+            "Read 0.5 as 'five tenths'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Tiny Numbers",
+            "templateData": {
+                "text": "Decimals are parts of a whole. 0.1 is one tenth.",
+                "audioUrl": "https://example.com/audio/math-G5-U1-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "tenth_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "tenth_1": {
+            "id": "tenth_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "0.1",
+            "templateData": {
+                "question": "Which is one tenth?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "0.1",
+                        "isCorrect": true,
+                        "label": "0.1"
+                    },
+                    {
+                        "id": 2,
+                        "value": "1.0",
+                        "isCorrect": false,
+                        "label": "1.0"
+                    },
+                    {
+                        "id": 3,
+                        "value": "0.01",
+                        "isCorrect": false,
+                        "label": "0.01"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-decimal.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "tenth_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "tenth_2": {
+            "id": "tenth_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "0.5",
+            "templateData": {
+                "question": "What is 0.5?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "half",
+                        "isCorrect": true,
+                        "label": "Half (1/2)"
+                    },
+                    {
+                        "id": 2,
+                        "value": "whole",
+                        "isCorrect": false,
+                        "label": "One (1)"
+                    },
+                    {
+                        "id": 3,
+                        "value": "tiny",
+                        "isCorrect": false,
+                        "label": "Tiny bit"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-decimal.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Decimal Power!",
+            "templateData": {
+                "congratsMessage": "You know your points!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

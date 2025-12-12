@@ -1,0 +1,126 @@
+{
+    "sessionId": "reading-L3-U5-S2-mix-o-u",
+    "metadata": {
+        "title": "Mix: Long O & U",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Reviewing and discriminating between Long O (home) and Long U (cube).",
+        "instructionalGoal": "Discrimination: Distinguish o_e and u_e words.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "discrimination"
+        ],
+        "prerequisites": [
+            "reading-L3-U5-S1-mix-a-i"
+        ],
+        "learningObjectives": [
+            "Sort words into 'o_e' and 'u_e' groups"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "O vs U Mix",
+            "templateData": {
+                "text": "Now let's mix O and U!",
+                "audioUrl": "https://example.com/audio/L3-U5-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "sort_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sort_1": {
+            "id": "sort_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Sort: Rose",
+            "templateData": {
+                "question": "Does 'rose' have Long O or U?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "Long O",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "Long U",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "Short O",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/rose.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "sort_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sort_2": {
+            "id": "sort_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Sort: Tune",
+            "templateData": {
+                "question": "Does 'tune' have Long O or U?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "Long U",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "Long O",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "Short U",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/tune.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Good Sorting!",
+            "templateData": {
+                "congratsMessage": "You sorted O and U!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

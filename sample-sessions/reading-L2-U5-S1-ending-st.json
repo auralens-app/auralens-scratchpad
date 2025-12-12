@@ -1,0 +1,128 @@
+{
+    "sessionId": "reading-L2-U5-S1-ending-st",
+    "metadata": {
+        "title": "Ending Blend 'st'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "'st' is a common ending blend (fast, best). It connects back to initial 'st' but in the coda position.",
+        "instructionalGoal": "Decoding: Read words with ending /st/.",
+        "targetSkills": [
+            "ending-blends",
+            "decoding"
+        ],
+        "prerequisites": [
+            "reading-L2-U4-S7-review"
+        ],
+        "learningObjectives": [
+            "Read words ending in 'st' (fast, nest)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Ending ST",
+            "templateData": {
+                "text": "S and T can be at the end too! Fa-st. Ne-st. Listen for the /st/.",
+                "audioUrl": "https://example.com/audio/L2-U5-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_st",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_st": {
+            "id": "practice_st",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'st' End",
+            "templateData": {
+                "question": "Which word ends with /st/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "nest",
+                        "isCorrect": true,
+                        "label": "🪺"
+                    },
+                    {
+                        "id": 2,
+                        "value": "net",
+                        "isCorrect": false,
+                        "label": "🥅"
+                    },
+                    {
+                        "id": 3,
+                        "value": "mess",
+                        "isCorrect": false,
+                        "label": "🗑️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/nest.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_st",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_st": {
+            "id": "read_st",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: fast",
+            "templateData": {
+                "question": "Read: 'fast'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "fast",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "fat",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "fan",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/fast.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Fast Learner!",
+            "templateData": {
+                "congratsMessage": "You mastered ending ST!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

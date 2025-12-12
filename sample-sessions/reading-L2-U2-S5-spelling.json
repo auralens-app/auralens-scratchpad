@@ -1,0 +1,126 @@
+{
+    "sessionId": "reading-L2-U2-S5-spelling",
+    "metadata": {
+        "title": "L-Blends Spelling",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Encoding (spelling) reinforces decoding. Focusing on hearing the second consonant in the blend (e.g., distinguishing 'black' from 'back').",
+        "instructionalGoal": "Encoding: Spell L-blend words.",
+        "targetSkills": [
+            "blends",
+            "spelling",
+            "l-blends"
+        ],
+        "prerequisites": [
+            "reading-L2-U2-S4-mixed-l-blends"
+        ],
+        "learningObjectives": [
+            "Spell words with L-blends"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Spelling Time",
+            "templateData": {
+                "text": "Time to spell! Listen for both sounds at the beginning. /b/-/l/ black.",
+                "audioUrl": "https://example.com/audio/L2-U2-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "spell_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "spell_1": {
+            "id": "spell_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: glad",
+            "templateData": {
+                "question": "Spell 'glad'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "glad",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "gad",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "dad",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/glad.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "spell_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "spell_2": {
+            "id": "spell_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: slip",
+            "templateData": {
+                "question": "Spell 'slip'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "slip",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "sip",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "slap",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/slip.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Spelling Star!",
+            "templateData": {
+                "congratsMessage": "You can spell L-blends!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

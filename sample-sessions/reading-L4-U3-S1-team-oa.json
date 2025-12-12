@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L4-U3-S1-team-oa",
+    "metadata": {
+        "title": "Vowel Team: oa",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "'oa' says O. Usually in the middle of words (boat, soap, road).",
+        "instructionalGoal": "Concept: Understand 'oa' makes Long O sound.",
+        "targetSkills": [
+            "vowel-teams",
+            "long-vowels",
+            "concept-introduction"
+        ],
+        "prerequisites": [
+            "reading-L4-U2-S7-review"
+        ],
+        "learningObjectives": [
+            "Identify the 'oa' digraph",
+            "Read 'oa' as /oh/"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Float the Boat",
+            "templateData": {
+                "text": "'oa' says /oh/. A goat in a boat!",
+                "audioUrl": "https://example.com/audio/L4-U3-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "demo_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_1": {
+            "id": "demo_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Boat",
+            "templateData": {
+                "question": "This is a 'boat'. Find 'boat'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "boat",
+                        "isCorrect": true,
+                        "label": "⛵"
+                    },
+                    {
+                        "id": 2,
+                        "value": "bot",
+                        "isCorrect": false,
+                        "label": "🤖"
+                    },
+                    {
+                        "id": 3,
+                        "value": "boot",
+                        "isCorrect": false,
+                        "label": "👢"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/boat.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "demo_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_2": {
+            "id": "demo_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Soap",
+            "templateData": {
+                "question": "This is 'soap'. Find 'soap'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "soap",
+                        "isCorrect": true,
+                        "label": "🧼"
+                    },
+                    {
+                        "id": 2,
+                        "value": "sop",
+                        "isCorrect": false,
+                        "label": "💦"
+                    },
+                    {
+                        "id": 3,
+                        "value": "soup",
+                        "isCorrect": false,
+                        "label": "🍲"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/soap.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Whoa!",
+            "templateData": {
+                "congratsMessage": "Whoa! Good OA reading!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

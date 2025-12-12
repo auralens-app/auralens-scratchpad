@@ -1,0 +1,71 @@
+{
+    "pathId": "learning-path-math-g5",
+    "title": "Math G5: Decimals & Fractions",
+    "topic": "math",
+    "category": "Math",
+    "difficulty": "advanced",
+    "description": "Operations with decimals and fractions, volume, and the coordinate plane.",
+    "targetAudience": "Grade 5",
+    "educationalContext": {
+        "curriculumGoal": "Fluency with fractions and decimals.",
+        "pedagogicalApproach": "Real-world application of rational numbers.",
+        "targetAudience": "Grade 5",
+        "learningOutcome": "Add/sub/mult/div decimals and fractions."
+    },
+    "modules": [
+        {
+            "moduleId": "math-G5-U1-S1-decimal-place-value",
+            "order": 1,
+            "isMandatory": true,
+            "prerequisites": []
+        },
+        {
+            "moduleId": "math-G5-U1-S2-comparing-decimals",
+            "order": 2,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G5-U1-S1-decimal-place-value"
+            ]
+        },
+        {
+            "moduleId": "math-G5-U1-S3-rounding-decimals",
+            "order": 3,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G5-U1-S2-comparing-decimals"
+            ]
+        },
+        {
+            "moduleId": "math-G5-U1-S4-add-decimals",
+            "order": 4,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G5-U1-S3-rounding-decimals"
+            ]
+        },
+        {
+            "moduleId": "math-G5-U1-S5-subtract-decimals",
+            "order": 5,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G5-U1-S4-add-decimals"
+            ]
+        },
+        {
+            "moduleId": "math-G5-U1-S6-review-game",
+            "order": 6,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G5-U1-S5-subtract-decimals"
+            ]
+        },
+        {
+            "moduleId": "math-G5-U1-S7-unit-test",
+            "order": 7,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G5-U1-S6-review-game"
+            ]
+        }
+    ]
+}

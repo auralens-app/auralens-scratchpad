@@ -1,0 +1,128 @@
+{
+    "sessionId": "reading-L1-U5-S4-blending-et-en",
+    "metadata": {
+        "title": "Blending 'et' and 'en'",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 240,
+        "maxScore": 120,
+        "passingScore": 80,
+        "pedagogicalRationale": "Mixing 'e' with familiar 't' and 'n'. This completes the vowel set, allowing for minimal pair work (pat/pet/pit/pot/put).",
+        "instructionalGoal": "Blending: Synthesize /e/ + C.",
+        "targetSkills": [
+            "blending",
+            "vc-blending"
+        ],
+        "prerequisites": [
+            "sound-recognition-e",
+            "sound-recognition-t",
+            "sound-recognition-n"
+        ],
+        "learningObjectives": [
+            "Blend /e/ and /t/ to make 'et'",
+            "Blend /e/ and /n/ to make 'en'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Blending E",
+            "templateData": {
+                "text": "Let's blend E. /e/ ... /t/ ... et! /e/ ... /n/ ... en!",
+                "audioUrl": "https://example.com/audio/L1-U5-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_et",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_et": {
+            "id": "practice_et",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Blend: et",
+            "templateData": {
+                "question": "What is /e/ ... /t/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "et",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "at",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "it",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/blend-et.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_en",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_en": {
+            "id": "practice_en",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Blend: en",
+            "templateData": {
+                "question": "What is /e/ ... /n/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "en",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "in",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "on",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/blend-en.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Expert!",
+            "templateData": {
+                "congratsMessage": "You can blend E!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

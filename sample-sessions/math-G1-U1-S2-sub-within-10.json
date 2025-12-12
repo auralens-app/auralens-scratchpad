@@ -1,0 +1,170 @@
+{
+    "sessionId": "math-G1-U1-S2-sub-within-10",
+    "metadata": {
+        "title": "Subtracting from 10",
+        "topic": "math",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Basic subtraction facts within 10.",
+        "instructionalGoal": "Operations: Subtract numbers within 10.",
+        "targetSkills": [
+            "subtraction",
+            "operations"
+        ],
+        "prerequisites": [
+            "math-G1-U1-S1-add-within-10"
+        ],
+        "learningObjectives": [
+            "Interpret '-' as taking away",
+            "Solve simple subtraction problems like 5 - 2"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Take Away",
+            "templateData": {
+                "text": "Subtraction means taking away. 5 minus 2 is 3!",
+                "audioUrl": "https://example.com/audio/math-G1-U1-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "sub_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sub_1": {
+            "id": "sub_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "3 - 1",
+            "templateData": {
+                "question": "What is 3 - 1?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "2",
+                        "isCorrect": true,
+                        "label": "2"
+                    },
+                    {
+                        "id": 2,
+                        "value": "1",
+                        "isCorrect": false,
+                        "label": "1"
+                    },
+                    {
+                        "id": 3,
+                        "value": "4",
+                        "isCorrect": false,
+                        "label": "4"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-minus.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "sub_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sub_2": {
+            "id": "sub_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "5 - 3",
+            "templateData": {
+                "question": "What is 5 - 3?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "2",
+                        "isCorrect": true,
+                        "label": "2"
+                    },
+                    {
+                        "id": 2,
+                        "value": "3",
+                        "isCorrect": false,
+                        "label": "3"
+                    },
+                    {
+                        "id": 3,
+                        "value": "8",
+                        "isCorrect": false,
+                        "label": "8"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-minus.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "sub_3",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sub_3": {
+            "id": "sub_3",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "10 - 5",
+            "templateData": {
+                "question": "What is 10 - 5?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "5",
+                        "isCorrect": true,
+                        "label": "5"
+                    },
+                    {
+                        "id": 2,
+                        "value": "4",
+                        "isCorrect": false,
+                        "label": "4"
+                    },
+                    {
+                        "id": 3,
+                        "value": "6",
+                        "isCorrect": false,
+                        "label": "6"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-minus.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Good Subtraction!",
+            "templateData": {
+                "congratsMessage": "You can take away!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

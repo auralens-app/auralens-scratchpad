@@ -1,0 +1,130 @@
+{
+    "sessionId": "reading-L2-U1-S5-digraph-ck",
+    "metadata": {
+        "title": "Digraph 'ck'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "'ck' is used at the end of short vowel words (duck, back). It reinforces the short vowel rule (unlike 'ke' used for long vowels).",
+        "instructionalGoal": "Digraph Recognition: Identify 'ck' endings.",
+        "targetSkills": [
+            "digraphs",
+            "decoding",
+            "spelling-rules"
+        ],
+        "prerequisites": [
+            "reading-L2-U1-S4-digraph-wh"
+        ],
+        "learningObjectives": [
+            "Recognize the 'ck' ending",
+            "Read words ending in 'ck' (duck, sock)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Kicking CK",
+            "templateData": {
+                "text": "C and K stick together at the end of a word to say /k/! Like in duck and kick.",
+                "audioUrl": "https://example.com/audio/L2-U1-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_end",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_end": {
+            "id": "practice_end",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Ends with 'ck'",
+            "templateData": {
+                "question": "Which word ends in 'ck'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "dock",
+                        "isCorrect": true,
+                        "label": "⚓"
+                    },
+                    {
+                        "id": 2,
+                        "value": "dog",
+                        "isCorrect": false,
+                        "label": "🐶"
+                    },
+                    {
+                        "id": 3,
+                        "value": "dot",
+                        "isCorrect": false,
+                        "label": "⚫"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/dock.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_word",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_word": {
+            "id": "read_word",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read 'ck'",
+            "templateData": {
+                "question": "Read the word: 'pack'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "pack",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "pick",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "puck",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/pack.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Rock 'n' Roll!",
+            "templateData": {
+                "congratsMessage": "You rock with CK!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

@@ -1,0 +1,125 @@
+{
+    "sessionId": "reading-L2-U4-S7-review",
+    "metadata": {
+        "title": "Unit 4 Review: S-Blends",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 360,
+        "maxScore": 200,
+        "passingScore": 140,
+        "pedagogicalRationale": "Cumulative review of all S-blends. Confirms student is ready for Ending Blends.",
+        "instructionalGoal": "Mastery: Demonstrate retained knowledge of S-blends.",
+        "targetSkills": [
+            "mastery-unit-4",
+            "fluency"
+        ],
+        "prerequisites": [
+            "reading-L2-U4-S6-story"
+        ],
+        "learningObjectives": [
+            "Confirm mastery of sc, sk, sm, sn, sp, st, sw"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "S-Blend Master",
+            "templateData": {
+                "text": "S-Blends are fun! Show me what you know.",
+                "audioUrl": "https://example.com/audio/L2-U4-S7-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "quiz_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_1": {
+            "id": "quiz_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Reading",
+            "templateData": {
+                "question": "Read: 'The small snail smiles.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "The small snail smiles.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "The smart snake smells.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "The tall tail tells.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/snail.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 50,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "quiz_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_2": {
+            "id": "quiz_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Missing Letters",
+            "templateData": {
+                "question": "What is missing? '_im' (swim)",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "sw",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "sn",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "sp",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/swim-spell.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Unit 4 Complete!",
+            "templateData": {
+                "congratsMessage": "You mastered S-Blends! Ready for Ending Blends!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

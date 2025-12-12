@@ -1,0 +1,193 @@
+{
+  "sessionId": "phonics-words-001",
+  "metadata": {
+    "title": "Phonics - 'ump' Family Words",
+    "topic": "reading",
+    "difficulty": "beginner",
+    "estimatedDuration": 300,
+    "maxScore": 230,
+    "passingScore": 120,
+    "learningObjectives": [
+      "Recognize the 'ump' sound pattern",
+      "Build and read words in the 'ump' family"
+    ]
+  },
+  "sections": {
+    "intro": {
+      "id": "intro",
+      "template": "TextWithNarrationTemplate",
+      "title": "Introduction to 'ump' Family",
+      "templateData": {
+        "text": "Letters have special sounds! Let's learn the sounds for words that end in 'ump' like jump, pump, and bump.",
+        "audioUrl": "https://example.com/audio/ump-intro.mp3",
+        "duration": 45,
+        "awardScoreForCompletion": 10
+      },
+      "transitions": [
+        { "to": "practice_q1", "condition": "always" }
+      ]
+    },
+
+    "practice_q1": {
+      "id": "practice_q1",
+      "template": "RiveThreeOptionQuizTemplate",
+      "title": "Question 1: What word means to leap?",
+      "templateData": {
+        "question": "What word means to leap into the air?",
+        "options": [
+          { "id": 1, "value": "jump", "isCorrect": true },
+          { "id": 2, "value": "pump", "isCorrect": false },
+          { "id": 3, "value": "bump", "isCorrect": false }
+        ],
+        "riveAssetPath": "auralens-design/icons/24046-44929-pumpkin-button.riv",
+        "stateMachineName": "State Machine 1",
+        "timerSeconds": 30,
+        "scoreIfCorrect": 100,
+        "scoreIfIncorrect": 0
+      },
+      "transitions": [
+        {
+          "to": "practice_q2",
+          "condition": { "type": "lastResponseCorrect" }
+        },
+        {
+          "to": "reinforcement",
+          "condition": { "type": "lastResponseIncorrect" }
+        }
+      ]
+    },
+
+    "reinforcement": {
+      "id": "reinforcement",
+      "template": "UserChoicePromptTemplate",
+      "title": "Try Again?",
+      "templateData": {
+        "message": "That's okay! The answer was 'jump'. Want to try a similar question?",
+        "choices": [
+          { "id": "retry", "label": "🔄 Try Again" },
+          { "id": "continue", "label": "➡️ Continue" }
+        ]
+      },
+      "transitions": [
+        {
+          "to": "practice_q1_retry",
+          "condition": { "type": "userChoice", "choice": "retry" }
+        },
+        {
+          "to": "practice_q2",
+          "condition": { "type": "userChoice", "choice": "continue" }
+        }
+      ]
+    },
+
+    "practice_q1_retry": {
+      "id": "practice_q1_retry",
+      "template": "RiveThreeOptionQuizTemplate",
+      "title": "Question 1 (Retry)",
+      "templateData": {
+        "question": "Which word rhymes with 'jump'?",
+        "options": [
+          { "id": 1, "value": "bump", "isCorrect": true },
+          { "id": 2, "value": "rope", "isCorrect": false },
+          { "id": 3, "value": "cat", "isCorrect": false }
+        ],
+        "riveAssetPath": "auralens-design/icons/24046-44929-pumpkin-button.riv",
+        "timerSeconds": 45,
+        "scoreIfCorrect": 50,
+        "scoreIfIncorrect": 0
+      },
+      "transitions": [
+        { "to": "practice_q2", "condition": "always" }
+      ]
+    },
+
+    "practice_q2": {
+      "id": "practice_q2",
+      "template": "RiveThreeOptionQuizTemplate",
+      "title": "Question 2: What fills a tire with air?",
+      "templateData": {
+        "question": "What do you use to fill up a tire with air?",
+        "options": [
+          { "id": 1, "value": "pump", "isCorrect": true },
+          { "id": 2, "value": "jump", "isCorrect": false },
+          { "id": 3, "value": "dump", "isCorrect": false }
+        ],
+        "riveAssetPath": "auralens-design/icons/24046-44929-pumpkin-button.riv",
+        "timerSeconds": 30,
+        "scoreIfCorrect": 100,
+        "scoreIfIncorrect": 0
+      },
+      "transitions": [
+        {
+          "to": "feedback_excellent",
+          "condition": { "type": "totalScoreAbove", "threshold": 200 }
+        },
+        {
+          "to": "feedback_good",
+          "condition": { "type": "totalScoreAbove", "threshold": 100 }
+        },
+        {
+          "to": "feedback_needs_work",
+          "condition": "always"
+        }
+      ]
+    },
+
+    "feedback_excellent": {
+      "id": "feedback_excellent",
+      "template": "StandardFeedbackTemplate",
+      "title": "Perfect Score!",
+      "templateData": {
+        "message": "Perfect score! You're a word wizard! 🎉",
+        "tips": ["Keep practicing with other word families"],
+        "awardScoreForCompletion": 20
+      },
+      "transitions": [
+        { "to": "complete", "condition": "always" }
+      ]
+    },
+
+    "feedback_good": {
+      "id": "feedback_good",
+      "template": "StandardFeedbackTemplate",
+      "title": "Great Job!",
+      "templateData": {
+        "message": "Great job! You're learning the 'ump' family! ⭐",
+        "tips": ["Keep practicing with other word families"]
+      },
+      "transitions": [
+        { "to": "complete", "condition": "always" }
+      ]
+    },
+
+    "feedback_needs_work": {
+      "id": "feedback_needs_work",
+      "template": "StandardFeedbackTemplate",
+      "title": "Keep Practicing!",
+      "templateData": {
+        "message": "Keep practicing! You're getting better! 💪",
+        "tips": [
+          "Try saying the words out loud",
+          "Practice with a parent or teacher"
+        ]
+      },
+      "transitions": [
+        { "to": "complete", "condition": "always" }
+      ]
+    },
+
+    "complete": {
+      "id": "complete",
+      "template": "SessionSummaryTemplate",
+      "title": "Session Complete!",
+      "templateData": {
+        "congratsMessage": "You finished the 'ump' family session!",
+        "showFinalScore": true,
+        "showPathTaken": true,
+        "showTimeSpent": true
+      },
+      "transitions": []
+    }
+  },
+  "startSection": "intro"
+}

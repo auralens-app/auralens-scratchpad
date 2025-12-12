@@ -1,0 +1,127 @@
+{
+    "sessionId": "reading-L2-U3-S5-spelling",
+    "metadata": {
+        "title": "R-Blends Spelling",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Encoding (spelling) task targeting the R sound in clusters. Common error: omitting the 'r' (drum -> dum).",
+        "instructionalGoal": "Encoding: Spell R-blend words.",
+        "targetSkills": [
+            "blends",
+            "spelling",
+            "r-blends"
+        ],
+        "prerequisites": [
+            "reading-L2-U3-S4-mixed-r-blends"
+        ],
+        "learningObjectives": [
+            "Spell words with R-blends",
+            "Include the 'r' in spelling"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Spelling R-Blends",
+            "templateData": {
+                "text": "Don't forget the R! Listen carefully. /d/-/r/ drum.",
+                "audioUrl": "https://example.com/audio/L2-U3-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "spell_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "spell_1": {
+            "id": "spell_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: drip",
+            "templateData": {
+                "question": "Spell 'drip'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "drip",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "dip",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "rip",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/drip.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "spell_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "spell_2": {
+            "id": "spell_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: trap",
+            "templateData": {
+                "question": "Spell 'trap'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "trap",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "tap",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "rap",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/trap.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Spelling Champ!",
+            "templateData": {
+                "congratsMessage": "You spelled them all right!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

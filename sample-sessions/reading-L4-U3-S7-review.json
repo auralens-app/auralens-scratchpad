@@ -1,0 +1,128 @@
+{
+    "sessionId": "reading-L4-U3-S7-review",
+    "metadata": {
+        "title": "Unit 3 Review: Long O Teams",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 360,
+        "maxScore": 200,
+        "passingScore": 140,
+        "pedagogicalRationale": "Cumulative review of Unit 3 (oa, ow).",
+        "instructionalGoal": "Mastery: Demonstrate retained knowledge of Long O teams.",
+        "targetSkills": [
+            "mastery-unit-3",
+            "fluency"
+        ],
+        "prerequisites": [
+            "reading-L4-U3-S6-sentences"
+        ],
+        "learningObjectives": [
+            "Confirm mastery of 'oa' and 'ow'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Long O Team Master",
+            "templateData": {
+                "text": "Show your flow! Review OA and OW.",
+                "audioUrl": "https://example.com/audio/L4-U3-S7-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "quiz_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_1": {
+            "id": "quiz_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Reading",
+            "templateData": {
+                "question": "Read: 'coast'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "coast",
+                        "isCorrect": true,
+                        "label": "🏖️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "cost",
+                        "isCorrect": false,
+                        "label": "💲"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cast",
+                        "isCorrect": false,
+                        "label": "🤕"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/coast.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "quiz_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_2": {
+            "id": "quiz_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spelling",
+            "templateData": {
+                "question": "Spell 'grow'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "grow",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "groa",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "grou",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/grow.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Unit 3 Complete!",
+            "templateData": {
+                "congratsMessage": "On to Long I & U Teams!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

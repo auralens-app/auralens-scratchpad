@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L5-U5-S2-family-aul-aw",
+    "metadata": {
+        "title": "Families 'aul' & 'aw'",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "Common /aw/ families: -aul (haul, Paul) and -aw (saw, paw, jaw).",
+        "instructionalGoal": "Decoding: Read words in 'aul' and 'aw' families.",
+        "targetSkills": [
+            "complex-vowels",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L5-U5-S1-intro-au-aw"
+        ],
+        "learningObjectives": [
+            "Read 'haul', 'paw'",
+            "Read 'jaw', 'raw'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Haul with Paul",
+            "templateData": {
+                "text": "Paul can haul. The dog has a paw.",
+                "audioUrl": "https://example.com/audio/L5-U5-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_haul",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_haul": {
+            "id": "read_haul",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: haul",
+            "templateData": {
+                "question": "Which picture is 'haul'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "haul",
+                        "isCorrect": true,
+                        "label": "🚛"
+                    },
+                    {
+                        "id": 2,
+                        "value": "hall",
+                        "isCorrect": false,
+                        "label": "🏫"
+                    },
+                    {
+                        "id": 3,
+                        "value": "hail",
+                        "isCorrect": false,
+                        "label": "🌨️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/haul.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_paw",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_paw": {
+            "id": "read_paw",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: paw",
+            "templateData": {
+                "question": "Read: 'paw'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "paw",
+                        "isCorrect": true,
+                        "label": "🐾"
+                    },
+                    {
+                        "id": 2,
+                        "value": "pay",
+                        "isCorrect": false,
+                        "label": "💰"
+                    },
+                    {
+                        "id": 3,
+                        "value": "pow",
+                        "isCorrect": false,
+                        "label": "💥"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/paw.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Top Dog!",
+            "templateData": {
+                "congratsMessage": "You are a top dog!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

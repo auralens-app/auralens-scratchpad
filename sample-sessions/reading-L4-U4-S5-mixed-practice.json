@@ -1,0 +1,125 @@
+{
+    "sessionId": "reading-L4-U4-S5-mixed-practice",
+    "metadata": {
+        "title": "Mixed I & U Practice",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Practicing words with i, ie, ue, ew. High/Tie, Blue/New.",
+        "instructionalGoal": "Fluency: Read mixed Long I and U team words.",
+        "targetSkills": [
+            "vowel-teams",
+            "fluency"
+        ],
+        "prerequisites": [
+            "reading-L4-U4-S4-team-ue-ew"
+        ],
+        "learningObjectives": [
+            "Discriminate between 'igh' and 'ue' words"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Mix it Up",
+            "templateData": {
+                "text": "Let's read light, pie, blue, and stew!",
+                "audioUrl": "https://example.com/audio/L4-U4-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "quiz_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_1": {
+            "id": "quiz_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: Glue",
+            "templateData": {
+                "question": "Spell 'glue'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "glue",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "glew",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "gligh",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/glue.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "quiz_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_2": {
+            "id": "quiz_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: High",
+            "templateData": {
+                "question": "Spell 'high'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "high",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "hie",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "hi",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/high.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Super!",
+            "templateData": {
+                "congratsMessage": "You read them all properly.",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

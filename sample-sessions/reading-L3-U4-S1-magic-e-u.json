@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L3-U4-S1-magic-e-u",
+    "metadata": {
+        "title": "Magic E: Long U",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Introducing the CVCe pattern for 'u'. Silent 'e' makes 'u' say /yoo/ (cube) or /oo/ (flute). Focusing on /yoo/ first.",
+        "instructionalGoal": "Concept: Understand the Magic E rule for 'u'.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "concept-introduction"
+        ],
+        "prerequisites": [
+            "reading-L3-U3-S7-review"
+        ],
+        "learningObjectives": [
+            "Identify the 'u_e' pattern",
+            "Understand that 'e' makes 'u' say /yoo/"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Magic U",
+            "templateData": {
+                "text": "Magic E works on 'u' too! It says /yoo/.",
+                "audioUrl": "https://example.com/audio/L3-U4-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "demo_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_1": {
+            "id": "demo_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Cub to Cube",
+            "templateData": {
+                "question": "This is a cub. Add Magic E... now it is a...?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "cube",
+                        "isCorrect": true,
+                        "label": "🧊"
+                    },
+                    {
+                        "id": 2,
+                        "value": "cub",
+                        "isCorrect": false,
+                        "label": "🐻"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cob",
+                        "isCorrect": false,
+                        "label": "🌽"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/cub-cube.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "demo_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_2": {
+            "id": "demo_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Cut to Cute",
+            "templateData": {
+                "question": "This is cut. Add Magic E... now it is...?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "cute",
+                        "isCorrect": true,
+                        "label": "🥺"
+                    },
+                    {
+                        "id": 2,
+                        "value": "cut",
+                        "isCorrect": false,
+                        "label": "✂️"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cat",
+                        "isCorrect": false,
+                        "label": "🐱"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/cut-cute.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Cute!",
+            "templateData": {
+                "congratsMessage": "You found the Magic U!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

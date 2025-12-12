@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L3-U3-S2-family-one",
+    "metadata": {
+        "title": "Family 'one'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "The '-one' rime (bone, cone, zone).",
+        "instructionalGoal": "Decoding: Read words in the 'one' family.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L3-U3-S1-magic-e-o"
+        ],
+        "learningObjectives": [
+            "Read 'one' words (bone, cone, zone)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Ice Cream Cone",
+            "templateData": {
+                "text": "O-N-E says /one/. I want a cone!",
+                "audioUrl": "https://example.com/audio/L3-U3-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_cone",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_cone": {
+            "id": "read_cone",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: cone",
+            "templateData": {
+                "question": "Which picture is a 'cone'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "cone",
+                        "isCorrect": true,
+                        "label": "🍦"
+                    },
+                    {
+                        "id": 2,
+                        "value": "can",
+                        "isCorrect": false,
+                        "label": "🥫"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cane",
+                        "isCorrect": false,
+                        "label": "🦯"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/cone.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_bone",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_bone": {
+            "id": "read_bone",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: bone",
+            "templateData": {
+                "question": "The dog has a...?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "bone",
+                        "isCorrect": true,
+                        "label": "🦴"
+                    },
+                    {
+                        "id": 2,
+                        "value": "bun",
+                        "isCorrect": false,
+                        "label": "🥖"
+                    },
+                    {
+                        "id": 3,
+                        "value": "bin",
+                        "isCorrect": false,
+                        "label": "🗑️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/bone.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Number One!",
+            "templateData": {
+                "congratsMessage": "You are number one!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

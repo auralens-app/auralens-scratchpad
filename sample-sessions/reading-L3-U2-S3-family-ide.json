@@ -1,0 +1,129 @@
+{
+    "sessionId": "reading-L3-U2-S3-family-ide",
+    "metadata": {
+        "title": "Family 'ide'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "The '-ide' rime (ride, hide, side).",
+        "instructionalGoal": "Decoding: Read words in the 'ide' family.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L3-U2-S2-family-ike"
+        ],
+        "learningObjectives": [
+            "Read 'ide' words (ride, hide)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Ride and Hide",
+            "templateData": {
+                "text": "I-D-E says /ide/. Let's ride!",
+                "audioUrl": "https://example.com/audio/L3-U2-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_ride",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_ride": {
+            "id": "read_ride",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: ride",
+            "templateData": {
+                "question": "Which picture is 'ride'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "ride",
+                        "isCorrect": true,
+                        "label": "🚴"
+                    },
+                    {
+                        "id": 2,
+                        "value": "rid",
+                        "isCorrect": false,
+                        "label": "🚮"
+                    },
+                    {
+                        "id": 3,
+                        "value": "red",
+                        "isCorrect": false,
+                        "label": "🔴"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/ride.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_side",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_side": {
+            "id": "read_side",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: side",
+            "templateData": {
+                "question": "Read: 'side'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "side",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "sip",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "sad",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/side.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Good Ride!",
+            "templateData": {
+                "congratsMessage": "You can read -ide words!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

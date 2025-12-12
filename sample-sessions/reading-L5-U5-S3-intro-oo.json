@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L5-U5-S3-intro-oo",
+    "metadata": {
+        "title": "The Two OOs",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Introducing the two sounds of 'oo'. Long /oo/ (moon) and short /oo/ (book).",
+        "instructionalGoal": "Concept: Understand both 'oo' sounds.",
+        "targetSkills": [
+            "complex-vowels",
+            "concept-introduction"
+        ],
+        "prerequisites": [
+            "reading-L5-U5-S2-family-aul-aw"
+        ],
+        "learningObjectives": [
+            "Identify the long /oo/ sound (moon)",
+            "Identify the short /oo/ sound (book)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Moon Book",
+            "templateData": {
+                "text": "'oo' has two sounds! Moo...n (long). B-uh-k (short).",
+                "audioUrl": "https://example.com/audio/L5-U5-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "demo_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_1": {
+            "id": "demo_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Moon",
+            "templateData": {
+                "question": "This is a 'moon'. Find 'moon'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "moon",
+                        "isCorrect": true,
+                        "label": "🌙"
+                    },
+                    {
+                        "id": 2,
+                        "value": "man",
+                        "isCorrect": false,
+                        "label": "👨"
+                    },
+                    {
+                        "id": 3,
+                        "value": "mean",
+                        "isCorrect": false,
+                        "label": "😠"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/moon.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "demo_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_2": {
+            "id": "demo_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Book",
+            "templateData": {
+                "question": "This is a 'book'. Find 'book'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "book",
+                        "isCorrect": true,
+                        "label": "📖"
+                    },
+                    {
+                        "id": 2,
+                        "value": "back",
+                        "isCorrect": false,
+                        "label": "🔙"
+                    },
+                    {
+                        "id": 3,
+                        "value": "beak",
+                        "isCorrect": false,
+                        "label": "🐦"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/book.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Cool!",
+            "templateData": {
+                "congratsMessage": "You found the two OOs!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

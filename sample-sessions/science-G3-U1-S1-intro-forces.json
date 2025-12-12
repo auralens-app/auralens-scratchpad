@@ -1,0 +1,130 @@
+{
+    "sessionId": "science-G3-U1-S1-intro-forces",
+    "metadata": {
+        "title": "Types of Forces",
+        "topic": "science",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Understanding pushes and pulls as forces.",
+        "instructionalGoal": "Concept: Force is a push or pull.",
+        "targetSkills": [
+            "forces",
+            "physics-intro"
+        ],
+        "prerequisites": [],
+        "learningObjectives": [
+            "Define force as a push or pull",
+            "Identify a push vs a pull"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Push and Pull",
+            "templateData": {
+                "text": "A force makes thing move. A push moves away. A pull moves closer.",
+                "audioUrl": "https://example.com/audio/science-G3-U1-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "door_push",
+                    "condition": "always"
+                }
+            ]
+        },
+        "door_push": {
+            "id": "door_push",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Closing a Door",
+            "templateData": {
+                "question": "To close a door from inside, you usually:",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "push",
+                        "isCorrect": true,
+                        "label": "Push"
+                    },
+                    {
+                        "id": 2,
+                        "value": "pull",
+                        "isCorrect": false,
+                        "label": "Pull"
+                    },
+                    {
+                        "id": 3,
+                        "value": "jump",
+                        "isCorrect": false,
+                        "label": "Jump"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/science-door.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "wagon_pull",
+                    "condition": "always"
+                }
+            ]
+        },
+        "wagon_pull": {
+            "id": "wagon_pull",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "A Wagon",
+            "templateData": {
+                "question": "To move a wagon behind you, you:",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "pull",
+                        "isCorrect": true,
+                        "label": "Pull"
+                    },
+                    {
+                        "id": 2,
+                        "value": "push",
+                        "isCorrect": false,
+                        "label": "Push"
+                    },
+                    {
+                        "id": 3,
+                        "value": "sit",
+                        "isCorrect": false,
+                        "label": "Sit"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/science-wagon.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Force Master!",
+            "templateData": {
+                "congratsMessage": "May the force be with you!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

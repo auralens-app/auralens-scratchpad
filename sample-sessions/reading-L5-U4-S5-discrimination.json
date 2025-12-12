@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L5-U4-S5-discrimination",
+    "metadata": {
+        "title": "Ouch or Ahoy?",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Distinguishing between /ou/ (ouch) and /oy/ (boy).",
+        "instructionalGoal": "Discrimination: Switch between /ou/ and /oy/.",
+        "targetSkills": [
+            "diphthongs",
+            "discrimination"
+        ],
+        "prerequisites": [
+            "reading-L5-U4-S4-family-oil-oy"
+        ],
+        "learningObjectives": [
+            "Distinguish 'loud' vs 'loyd' (nonsense)",
+            "Distinguish 'town' vs 'toy'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Mix it Up",
+            "templateData": {
+                "text": "/ou/ or /oy/? Listen carefully!",
+                "audioUrl": "https://example.com/audio/L5-U4-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "pair_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "pair_1": {
+            "id": "pair_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Town vs Toy",
+            "templateData": {
+                "question": "Which word is 'town'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "town",
+                        "isCorrect": true,
+                        "label": "🏙️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "toy",
+                        "isCorrect": false,
+                        "label": "🧸"
+                    },
+                    {
+                        "id": 3,
+                        "value": "ton",
+                        "isCorrect": false,
+                        "label": "⚖️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/town.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "pair_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "pair_2": {
+            "id": "pair_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Cloud vs Coin",
+            "templateData": {
+                "question": "Which word is 'coin'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "coin",
+                        "isCorrect": true,
+                        "label": "🪙"
+                    },
+                    {
+                        "id": 2,
+                        "value": "cloud",
+                        "isCorrect": false,
+                        "label": "☁️"
+                    },
+                    {
+                        "id": 3,
+                        "value": "can",
+                        "isCorrect": false,
+                        "label": "🥫"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/coin.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Great Ears!",
+            "templateData": {
+                "congratsMessage": "You can hear /ou/ and /oy/!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

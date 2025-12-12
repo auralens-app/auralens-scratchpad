@@ -1,0 +1,128 @@
+{
+    "sessionId": "reading-L2-U1-S7-review",
+    "metadata": {
+        "title": "Unit 1 Review: Digraphs",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 360,
+        "maxScore": 200,
+        "passingScore": 140,
+        "pedagogicalRationale": "Cumulative review of all digraphs. Assess mastery before moving to blends.",
+        "instructionalGoal": "Mastery: Demonstrate retained knowledge of digraphs.",
+        "targetSkills": [
+            "mastery-unit-1",
+            "fluency"
+        ],
+        "prerequisites": [
+            "reading-L2-U1-S6-mixed-digraphs"
+        ],
+        "learningObjectives": [
+            "Confirm mastery of sh, ch, th, wh, ck"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Unit 1 Master",
+            "templateData": {
+                "text": "Time to show what you know! Are you ready to be a Digraph Master?",
+                "audioUrl": "https://example.com/audio/L2-U1-S7-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "quiz_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_1": {
+            "id": "quiz_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Sound Match",
+            "templateData": {
+                "question": "Which letters say /th/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "th",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "sh",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "wh",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/th-sound.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "quiz_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_2": {
+            "id": "quiz_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Picture Match",
+            "templateData": {
+                "question": "Which picture is a 'chick'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "chick",
+                        "isCorrect": true,
+                        "label": "🐥"
+                    },
+                    {
+                        "id": 2,
+                        "value": "stick",
+                        "isCorrect": false,
+                        "label": "🥢"
+                    },
+                    {
+                        "id": 3,
+                        "value": "brick",
+                        "isCorrect": false,
+                        "label": "🧱"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/chick.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Digraph Master!",
+            "templateData": {
+                "congratsMessage": "Unit 1 Complete! On to Blends!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

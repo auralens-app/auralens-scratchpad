@@ -1,0 +1,127 @@
+{
+    "sessionId": "reading-L3-U5-S3-short-long-challenge",
+    "metadata": {
+        "title": "Short vs Long Challenge",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Mixing all short and long vowel pairs (cap/cape, pin/pine, rob/robe, tub/tube) for high-level discrimination.",
+        "instructionalGoal": "Discrimination: Switch between CVC and CVCe.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "discrimination",
+            "short-vowels"
+        ],
+        "prerequisites": [
+            "reading-L3-U5-S2-mix-o-u"
+        ],
+        "learningObjectives": [
+            "Identify if a word needs a Magic E"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Magic or Not?",
+            "templateData": {
+                "text": "Does it need a Magic E? Listen closely.",
+                "audioUrl": "https://example.com/audio/L3-U5-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "quiz_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_1": {
+            "id": "quiz_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: kite",
+            "templateData": {
+                "question": "Which one is 'kite'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "kite",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "kit",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "kiet",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/kite.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "quiz_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_2": {
+            "id": "quiz_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: hop",
+            "templateData": {
+                "question": "Which one is 'hop'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "hop",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "hope",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "hoop",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/hop.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Magic Master!",
+            "templateData": {
+                "congratsMessage": "You know your short and long!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

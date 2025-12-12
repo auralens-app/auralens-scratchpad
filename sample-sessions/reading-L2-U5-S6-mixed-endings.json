@@ -1,0 +1,126 @@
+{
+    "sessionId": "reading-L2-U5-S6-mixed-endings",
+    "metadata": {
+        "title": "Mixed Ending Blends",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Synthesizes all ending blends. Focuses on accurate decoding of the word coda.",
+        "instructionalGoal": "Fluency: Read words with mixed ending blends.",
+        "targetSkills": [
+            "ending-blends",
+            "decoding",
+            "fluency"
+        ],
+        "prerequisites": [
+            "reading-L2-U5-S5-ending-nk"
+        ],
+        "learningObjectives": [
+            "Read mixed ending blend words (jump, hand, tent, pink, fast)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Ending Mix",
+            "templateData": {
+                "text": "The end is near! Let's mix up all the endings. MP, ND, NT, NK, ST.",
+                "audioUrl": "https://example.com/audio/L2-U5-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_1": {
+            "id": "read_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: bump",
+            "templateData": {
+                "question": "Read: 'bump'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "bump",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "bunk",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "bust",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/bump.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_2": {
+            "id": "read_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: hunt",
+            "templateData": {
+                "question": "Read: 'hunt'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "hunt",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "hunk",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "hut",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/hunt.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "End Game!",
+            "templateData": {
+                "congratsMessage": "You can read ending blends!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

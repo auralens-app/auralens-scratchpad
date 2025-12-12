@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L2-U2-S3-blends-pl-sl",
+    "metadata": {
+        "title": "Blends 'pl' and 'sl'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "'pl' (stop+liquid) and 'sl' (fricative+liquid). 'sl' is unique as 's' allows for a longer onset duration (ssss-llll).",
+        "instructionalGoal": "Blending: Decode initial L-blends /pl/ and /sl/.",
+        "targetSkills": [
+            "blends",
+            "l-blends"
+        ],
+        "prerequisites": [
+            "reading-L2-U2-S2-blends-fl-gl"
+        ],
+        "learningObjectives": [
+            "Blend 'p' and 'l' (plane, play)",
+            "Blend 's' and 'l' (sled, sleep)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Playing PL and Sleeping SL",
+            "templateData": {
+                "text": "P and L play! /pl/. S and L sleep. /sl/.",
+                "audioUrl": "https://example.com/audio/L2-U2-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_pl",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_pl": {
+            "id": "practice_pl",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'pl'",
+            "templateData": {
+                "question": "Which word starts with /pl/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "plane",
+                        "isCorrect": true,
+                        "label": "✈️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "train",
+                        "isCorrect": false,
+                        "label": "🚂"
+                    },
+                    {
+                        "id": 3,
+                        "value": "brain",
+                        "isCorrect": false,
+                        "label": "🧠"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/plane.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_sl",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_sl": {
+            "id": "practice_sl",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'sl'",
+            "templateData": {
+                "question": "Which word starts with /sl/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "sleep",
+                        "isCorrect": true,
+                        "label": "😴"
+                    },
+                    {
+                        "id": 2,
+                        "value": "sheep",
+                        "isCorrect": false,
+                        "label": "🐑"
+                    },
+                    {
+                        "id": 3,
+                        "value": "heap",
+                        "isCorrect": false,
+                        "label": "⛰️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/sleep.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Please Sleep!",
+            "templateData": {
+                "congratsMessage": "PL and SL mastered!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

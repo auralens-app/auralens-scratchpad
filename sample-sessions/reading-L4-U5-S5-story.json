@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L4-U5-S5-story",
+    "metadata": {
+        "title": "Story: The Green Boat",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Reading controlled text with mixed vowel teams. Target words: green, boat, sail, sea, day, high.",
+        "instructionalGoal": "Reading Comprehension: Read a story with mixed vowel teams.",
+        "targetSkills": [
+            "reading-comprehension",
+            "fluency",
+            "vowel-teams"
+        ],
+        "prerequisites": [
+            "reading-L4-U5-S4-mix-o-i-u"
+        ],
+        "learningObjectives": [
+            "Read a short story with vowel teams",
+            "Answer comprehension questions"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Story Time",
+            "templateData": {
+                "text": "A day on the sea! Let's read.",
+                "audioUrl": "https://example.com/audio/L4-U5-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "page_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "page_1": {
+            "id": "page_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Page 1",
+            "templateData": {
+                "question": "Read: 'The green boat will sail on the sea.' What color is the boat?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "Green",
+                        "isCorrect": true,
+                        "label": "🟢"
+                    },
+                    {
+                        "id": 2,
+                        "value": "Red",
+                        "isCorrect": false,
+                        "label": "🔴"
+                    },
+                    {
+                        "id": 3,
+                        "value": "Blue",
+                        "isCorrect": false,
+                        "label": "🔵"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/green-boat.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "page_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "page_2": {
+            "id": "page_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Page 2",
+            "templateData": {
+                "question": "Read: 'The sun is high up today.' Where is the sun?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "High up",
+                        "isCorrect": true,
+                        "label": "☀️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "Low down",
+                        "isCorrect": false,
+                        "label": "🌅"
+                    },
+                    {
+                        "id": 3,
+                        "value": "In the sea",
+                        "isCorrect": false,
+                        "label": "🌊"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/sun-high.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Great Story!",
+            "templateData": {
+                "congratsMessage": "What a nice day!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

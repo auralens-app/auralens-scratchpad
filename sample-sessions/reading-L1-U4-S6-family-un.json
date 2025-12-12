@@ -1,0 +1,129 @@
+{
+    "sessionId": "reading-L1-U4-S6-family-un",
+    "metadata": {
+        "title": "The 'un' Word Family",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "'un' is a high frequency ending (sun, run, fun). Contrasting 'un' (nasal ending) with 'ug' (stop ending) is good auditory practice.",
+        "instructionalGoal": "Decoding: Read 'un' family words.",
+        "targetSkills": [
+            "decoding",
+            "word-family-un"
+        ],
+        "prerequisites": [
+            "word-family-ug"
+        ],
+        "learningObjectives": [
+            "Read words in the 'un' family (sun, run, bun, fun)",
+            "Distinguish 'un' words from 'ug' words"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "The 'un' Family",
+            "templateData": {
+                "text": "The 'un' family is fun! We can run in the sun!",
+                "audioUrl": "https://example.com/audio/L1-U4-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "word_sun",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_sun": {
+            "id": "word_sun",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read it: sun",
+            "templateData": {
+                "question": "Which picture is the 'sun'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "sun",
+                        "isCorrect": true,
+                        "label": "☀️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "bun",
+                        "isCorrect": false,
+                        "label": "🍞"
+                    },
+                    {
+                        "id": 3,
+                        "value": "run",
+                        "isCorrect": false,
+                        "label": "🏃"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/sun.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "word_run",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_run": {
+            "id": "word_run",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read it: run",
+            "templateData": {
+                "question": "Which word is 'run'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "run",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "rat",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "rub",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/run.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Fun in the Sun!",
+            "templateData": {
+                "congratsMessage": "You know the 'un' family!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

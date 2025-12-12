@@ -1,0 +1,207 @@
+{
+    "sessionId": "reading-L3-U5-S6-review-game",
+    "metadata": {
+        "title": "Level 3 Review Game",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 200,
+        "passingScore": 140,
+        "pedagogicalRationale": "Fun, fast-paced review of Level 3 content before the final exam.",
+        "instructionalGoal": "Fluency: Rapid retrieval of CVCe words.",
+        "targetSkills": [
+            "fluency",
+            "cvce"
+        ],
+        "prerequisites": [
+            "reading-L3-U5-S5-story"
+        ],
+        "learningObjectives": [
+            "Rapidly identify CVCe words"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Magic Game",
+            "templateData": {
+                "text": "Let's play a magic game! Find the words fast.",
+                "audioUrl": "https://example.com/audio/L3-U5-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "game_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "game_1": {
+            "id": "game_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find the Bone",
+            "templateData": {
+                "question": "Quick! Find 'bone'!",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "bone",
+                        "isCorrect": true,
+                        "label": "🦴"
+                    },
+                    {
+                        "id": 2,
+                        "value": "bun",
+                        "isCorrect": false,
+                        "label": "🥖"
+                    },
+                    {
+                        "id": 3,
+                        "value": "bane",
+                        "isCorrect": false,
+                        "label": "😤"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/bone.riv",
+                "timerSeconds": 10,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "game_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "game_2": {
+            "id": "game_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find the Tube",
+            "templateData": {
+                "question": "Quick! Find 'tube'!",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "tube",
+                        "isCorrect": true,
+                        "label": "🧪"
+                    },
+                    {
+                        "id": 2,
+                        "value": "tub",
+                        "isCorrect": false,
+                        "label": "🛁"
+                    },
+                    {
+                        "id": 3,
+                        "value": "tab",
+                        "isCorrect": false,
+                        "label": "🏷️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/tube.riv",
+                "timerSeconds": 10,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "game_3",
+                    "condition": "always"
+                }
+            ]
+        },
+        "game_3": {
+            "id": "game_3",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find the Cape",
+            "templateData": {
+                "question": "Quick! Find 'cape'!",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "cape",
+                        "isCorrect": true,
+                        "label": "🦸"
+                    },
+                    {
+                        "id": 2,
+                        "value": "cap",
+                        "isCorrect": false,
+                        "label": "🧢"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cope",
+                        "isCorrect": false,
+                        "label": "😌"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/cape.riv",
+                "timerSeconds": 10,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "game_4",
+                    "condition": "always"
+                }
+            ]
+        },
+        "game_4": {
+            "id": "game_4",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find the Pine",
+            "templateData": {
+                "question": "Quick! Find 'pine'!",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "pine",
+                        "isCorrect": true,
+                        "label": "🌲"
+                    },
+                    {
+                        "id": 2,
+                        "value": "pin",
+                        "isCorrect": false,
+                        "label": "📍"
+                    },
+                    {
+                        "id": 3,
+                        "value": "pane",
+                        "isCorrect": false,
+                        "label": "🪟"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/pine.riv",
+                "timerSeconds": 10,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "You are Fast!",
+            "templateData": {
+                "congratsMessage": "You found them all!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

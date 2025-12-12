@@ -1,0 +1,295 @@
+{
+    "pathId": "learning-path-level5",
+    "title": "Level 5: Advanced Phonics",
+    "topic": "phonics",
+    "category": "Reading",
+    "difficulty": "advanced",
+    "description": "Master R-controlled vowels (bossy R), diphthongs (cloud, boy), and complex visual patterns.",
+    "targetAudience": "Readers who know vowel teams (Level 4).",
+    "educationalContext": {
+        "curriculumGoal": "Mastery of advanced phonics patterns.",
+        "pedagogicalApproach": "Systematic introduction of R-control and diphthongs.",
+        "targetAudience": "Grade 2",
+        "learningOutcome": "Fluency with complex one-syllable and simple two-syllable words."
+    },
+    "modules": [
+        {
+            "moduleId": "reading-L5-U1-S1-bossy-ar",
+            "order": 1,
+            "isMandatory": true,
+            "prerequisites": []
+        },
+        {
+            "moduleId": "reading-L5-U1-S2-family-art-arm",
+            "order": 2,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U1-S1-bossy-ar"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U1-S3-family-ark-ard",
+            "order": 3,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U1-S2-family-art-arm"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U1-S4-discrimination",
+            "order": 4,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U1-S3-family-ark-ard"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U1-S5-spelling",
+            "order": 5,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U1-S4-discrimination"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U1-S6-sentences",
+            "order": 6,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U1-S5-spelling"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U1-S7-review",
+            "order": 7,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U1-S6-sentences"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U2-S1-bossy-or",
+            "order": 8,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U1-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U2-S2-family-orn-ork",
+            "order": 9,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U2-S1-bossy-or"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U2-S3-family-ort-ore",
+            "order": 10,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U2-S2-family-orn-ork"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U2-S4-discrimination",
+            "order": 11,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U2-S3-family-ort-ore"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U2-S5-spelling",
+            "order": 12,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U2-S4-discrimination"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U2-S6-sentences",
+            "order": 13,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U2-S5-spelling"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U2-S7-review",
+            "order": 14,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U2-S6-sentences"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U3-S1-bossy-er",
+            "order": 15,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U2-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U3-S2-bossy-ir",
+            "order": 16,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U3-S1-bossy-er"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U3-S3-bossy-ur",
+            "order": 17,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U3-S2-bossy-ir"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U3-S4-mix-er-ir-ur",
+            "order": 18,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U3-S3-bossy-ur"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U3-S5-spelling",
+            "order": 19,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U3-S4-mix-er-ir-ur"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U3-S6-sentences",
+            "order": 20,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U3-S5-spelling"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U3-S7-review",
+            "order": 21,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U3-S6-sentences"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U4-S1-intro-ou-ow",
+            "order": 22,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U3-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U4-S2-family-out-own",
+            "order": 23,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U4-S1-intro-ou-ow"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U4-S3-intro-oi-oy",
+            "order": 24,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U4-S2-family-out-own"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U4-S4-family-oil-oy",
+            "order": 25,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U4-S3-intro-oi-oy"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U4-S5-discrimination",
+            "order": 26,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U4-S4-family-oil-oy"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U4-S6-sentences",
+            "order": 27,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U4-S5-discrimination"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U4-S7-review",
+            "order": 28,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U4-S6-sentences"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U5-S1-intro-au-aw",
+            "order": 29,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U4-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U5-S2-family-aul-aw",
+            "order": 30,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U5-S1-intro-au-aw"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U5-S3-intro-oo",
+            "order": 31,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U5-S2-family-aul-aw"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U5-S4-family-oon-ook",
+            "order": 32,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U5-S3-intro-oo"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U5-S5-discrimination",
+            "order": 33,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U5-S4-family-oon-ook"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U5-S6-level-5-game",
+            "order": 34,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U5-S5-discrimination"
+            ]
+        },
+        {
+            "moduleId": "reading-L5-U5-S7-level-5-exam",
+            "order": 35,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L5-U5-S6-level-5-game"
+            ]
+        }
+    ]
+}

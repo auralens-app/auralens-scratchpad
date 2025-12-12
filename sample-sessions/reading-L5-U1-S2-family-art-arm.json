@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L5-U1-S2-family-art-arm",
+    "metadata": {
+        "title": "Families 'art' & 'arm'",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "Common 'ar' families: -art (art, cart, start) and -arm (arm, farm, charm).",
+        "instructionalGoal": "Decoding: Read words in 'art' and 'arm' families.",
+        "targetSkills": [
+            "r-controlled",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L5-U1-S1-bossy-ar"
+        ],
+        "learningObjectives": [
+            "Read 'cart', 'start'",
+            "Read 'farm', 'charm'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Art on the Farm",
+            "templateData": {
+                "text": "Let's make art on the farm!",
+                "audioUrl": "https://example.com/audio/L5-U1-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_art",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_art": {
+            "id": "read_art",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: art",
+            "templateData": {
+                "question": "Which picture is 'art'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "art",
+                        "isCorrect": true,
+                        "label": "🎨"
+                    },
+                    {
+                        "id": 2,
+                        "value": "at",
+                        "isCorrect": false,
+                        "label": "📍"
+                    },
+                    {
+                        "id": 3,
+                        "value": "rat",
+                        "isCorrect": false,
+                        "label": "🐀"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/art.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_farm",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_farm": {
+            "id": "read_farm",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: farm",
+            "templateData": {
+                "question": "Read: 'farm'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "farm",
+                        "isCorrect": true,
+                        "label": "🚜"
+                    },
+                    {
+                        "id": 2,
+                        "value": "fam",
+                        "isCorrect": false,
+                        "label": "👪"
+                    },
+                    {
+                        "id": 3,
+                        "value": "form",
+                        "isCorrect": false,
+                        "label": "📄"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/farm.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Charming!",
+            "templateData": {
+                "congratsMessage": "You are charming!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

@@ -1,0 +1,125 @@
+{
+    "sessionId": "reading-L3-U5-S4-mixed-spelling",
+    "metadata": {
+        "title": "Mixed CVCe Spelling",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Encoding (spelling) all CVCe words. Reinforcing the silent E placement.",
+        "instructionalGoal": "Encoding: Spell CVCe words.",
+        "targetSkills": [
+            "cvce",
+            "spelling"
+        ],
+        "prerequisites": [
+            "reading-L3-U5-S3-short-long-challenge"
+        ],
+        "learningObjectives": [
+            "Spell words with a_e, i_e, o_e, u_e"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Spelling Time",
+            "templateData": {
+                "text": "Time to write! Don't forget the Magic E!",
+                "audioUrl": "https://example.com/audio/L3-U5-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "spell_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "spell_1": {
+            "id": "spell_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: cake",
+            "templateData": {
+                "question": "Spell 'cake'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "cake",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "cak",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "kaek",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/cake.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "spell_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "spell_2": {
+            "id": "spell_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: five",
+            "templateData": {
+                "question": "Spell 'five'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "five",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "fiv",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "fiev",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/five.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Spelling Star!",
+            "templateData": {
+                "congratsMessage": "You spell magic well!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

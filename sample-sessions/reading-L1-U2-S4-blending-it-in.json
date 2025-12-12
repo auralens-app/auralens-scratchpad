@@ -1,0 +1,129 @@
+{
+    "sessionId": "reading-L1-U2-S4-blending-it-in",
+    "metadata": {
+        "title": "Blending 'it' and 'in'",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 240,
+        "maxScore": 120,
+        "passingScore": 80,
+        "learningObjectives": [
+            "Blend /i/ and /t/ to make 'it'",
+            "Blend /i/ and /n/ to make 'in'"
+        ],
+        "pedagogicalRationale": "Connecting the new vowel 'i' with known consonants 't' and 'n'. We revisit 't' from Unit 1 to show how vowels change words (at -> it).",
+        "instructionalGoal": "Blending & Vowel Substitution: Blend new rhymes and distinguish them from Unit 1 blends.",
+        "targetSkills": [
+            "blending",
+            "vc-blending",
+            "vowel-substitution"
+        ],
+        "prerequisites": [
+            "sound-recognition-i",
+            "sound-recognition-t",
+            "sound-recognition-n"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Blending with I",
+            "templateData": {
+                "text": "Time to blend! /i/... /t/... it! /i/... /n/... in!",
+                "audioUrl": "https://example.com/audio/L1-U2-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_it",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_it": {
+            "id": "practice_it",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Blend: it",
+            "templateData": {
+                "question": "What is /i/ ... /t/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "it",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "at",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "in",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/blend-it.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_in",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_in": {
+            "id": "practice_in",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Blend: in",
+            "templateData": {
+                "question": "What is /i/ ... /n/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "in",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "it",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "on",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/blend-in.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Blending Pro!",
+            "templateData": {
+                "congratsMessage": "You can blend 'in' and 'it'!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

@@ -1,0 +1,128 @@
+{
+    "sessionId": "reading-L5-U2-S7-review",
+    "metadata": {
+        "title": "Unit 2 Review: Bossy OR",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 360,
+        "maxScore": 200,
+        "passingScore": 140,
+        "pedagogicalRationale": "Cumulative review of Unit 2 (or).",
+        "instructionalGoal": "Mastery: Demonstrate retained knowledge of 'or' sounds.",
+        "targetSkills": [
+            "mastery-unit-2",
+            "fluency"
+        ],
+        "prerequisites": [
+            "reading-L5-U2-S6-sentences"
+        ],
+        "learningObjectives": [
+            "Confirm mastery of 'or'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Bossy OR Master",
+            "templateData": {
+                "text": "Time for more review! OR you ready?",
+                "audioUrl": "https://example.com/audio/L5-U2-S7-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "quiz_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_1": {
+            "id": "quiz_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Reading",
+            "templateData": {
+                "question": "Read: 'storm'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "storm",
+                        "isCorrect": true,
+                        "label": "⛈️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "stem",
+                        "isCorrect": false,
+                        "label": "🌱"
+                    },
+                    {
+                        "id": 3,
+                        "value": "star",
+                        "isCorrect": false,
+                        "label": "⭐"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/storm.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "quiz_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_2": {
+            "id": "quiz_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spelling",
+            "templateData": {
+                "question": "Spell 'horn'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "horn",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "harn",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "hon",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/horn.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Unit 2 Complete!",
+            "templateData": {
+                "congratsMessage": "On to Bossy ER, IR, UR!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

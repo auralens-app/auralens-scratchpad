@@ -1,0 +1,170 @@
+{
+    "sessionId": "math-K-U1-S2-counting-6-10",
+    "metadata": {
+        "title": "Counting 6 to 10",
+        "topic": "math",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Continuing counting sequence from 6 to 10.",
+        "instructionalGoal": "Number Sense: Recognize and name numbers 6-10.",
+        "targetSkills": [
+            "counting",
+            "number-recognition"
+        ],
+        "prerequisites": [
+            "math-K-U1-S1-counting-1-5"
+        ],
+        "learningObjectives": [
+            "Count objects up to 10",
+            "Identify the numeral for a given quantity (6-10)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Six to Ten",
+            "templateData": {
+                "text": "Six, Seven, Eight, Nine, Ten! More fingers!",
+                "audioUrl": "https://example.com/audio/math-K-U1-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "count_6",
+                    "condition": "always"
+                }
+            ]
+        },
+        "count_6": {
+            "id": "count_6",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Six?",
+            "templateData": {
+                "question": "How many fingers? (Show 6)",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "6",
+                        "isCorrect": true,
+                        "label": "6️⃣"
+                    },
+                    {
+                        "id": 2,
+                        "value": "5",
+                        "isCorrect": false,
+                        "label": "5️⃣"
+                    },
+                    {
+                        "id": 3,
+                        "value": "7",
+                        "isCorrect": false,
+                        "label": "7️⃣"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-6.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "count_8",
+                    "condition": "always"
+                }
+            ]
+        },
+        "count_8": {
+            "id": "count_8",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Eight?",
+            "templateData": {
+                "question": "How many fingers? (Show 8)",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "8",
+                        "isCorrect": true,
+                        "label": "8️⃣"
+                    },
+                    {
+                        "id": 2,
+                        "value": "9",
+                        "isCorrect": false,
+                        "label": "9️⃣"
+                    },
+                    {
+                        "id": 3,
+                        "value": "10",
+                        "isCorrect": false,
+                        "label": "🔟"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-8.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "count_10",
+                    "condition": "always"
+                }
+            ]
+        },
+        "count_10": {
+            "id": "count_10",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Ten?",
+            "templateData": {
+                "question": "How many fingers? (Show 10)",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "10",
+                        "isCorrect": true,
+                        "label": "🔟"
+                    },
+                    {
+                        "id": 2,
+                        "value": "1",
+                        "isCorrect": false,
+                        "label": "1️⃣"
+                    },
+                    {
+                        "id": 3,
+                        "value": "0",
+                        "isCorrect": false,
+                        "label": "0️⃣"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-10.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Perfect 10!",
+            "templateData": {
+                "congratsMessage": "You counted to 10!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

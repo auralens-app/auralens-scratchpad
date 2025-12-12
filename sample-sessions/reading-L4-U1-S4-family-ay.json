@@ -1,0 +1,131 @@
+{
+    "sessionId": "reading-L4-U1-S4-family-ay",
+    "metadata": {
+        "title": "Family 'ay' Words",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "Practicing 'ay' words: hay, way, say, pay, tray.",
+        "instructionalGoal": "Decoding: Read words with 'ay' ending.",
+        "targetSkills": [
+            "vowel-teams",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L4-U1-S3-team-ay"
+        ],
+        "learningObjectives": [
+            "Read 'hay', 'way', 'pay'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Pay the Way",
+            "templateData": {
+                "text": "Which way? Pay for the hay!",
+                "audioUrl": "https://example.com/audio/L4-U1-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_hay",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_hay": {
+            "id": "read_hay",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: hay",
+            "templateData": {
+                "question": "Which picture is 'hay'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "hay",
+                        "isCorrect": true,
+                        "label": "🌾"
+                    },
+                    {
+                        "id": 2,
+                        "value": "hi",
+                        "isCorrect": false,
+                        "label": "👋"
+                    },
+                    {
+                        "id": 3,
+                        "value": "hat",
+                        "isCorrect": false,
+                        "label": "🤠"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/hay.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_tray",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_tray": {
+            "id": "read_tray",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: tray",
+            "templateData": {
+                "question": "Read: 'tray'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "tray",
+                        "isCorrect": true,
+                        "label": "🍽️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "try",
+                        "isCorrect": false,
+                        "label": "🤔"
+                    },
+                    {
+                        "id": 3,
+                        "value": "tree",
+                        "isCorrect": false,
+                        "label": "🌳"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/tray.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Okay!",
+            "templateData": {
+                "congratsMessage": "You know the way!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

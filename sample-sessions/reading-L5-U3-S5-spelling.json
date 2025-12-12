@@ -1,0 +1,127 @@
+{
+    "sessionId": "reading-L5-U3-S5-spelling",
+    "metadata": {
+        "title": "Spelling ER, IR, UR",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Encoding practice. Visual memory is key here.",
+        "instructionalGoal": "Encoding: Spell words with /er/ sounds.",
+        "targetSkills": [
+            "r-controlled",
+            "spelling"
+        ],
+        "prerequisites": [
+            "reading-L5-U3-S4-mix-er-ir-ur"
+        ],
+        "learningObjectives": [
+            "Spell 'girl' (ir)",
+            "Spell 'hurt' (ur)",
+            "Spell 'paper' (er)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Tricky Spelling",
+            "templateData": {
+                "text": "Which one is it? ER, IR, or UR?",
+                "audioUrl": "https://example.com/audio/L5-U3-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "spell_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "spell_1": {
+            "id": "spell_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: Girl",
+            "templateData": {
+                "question": "Spell 'girl'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "girl",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "gurl",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "gerl",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/girl.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "spell_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "spell_2": {
+            "id": "spell_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: Hurt",
+            "templateData": {
+                "question": "Spell 'hurt'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "hurt",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "hert",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "hirt",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/hurt.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "You know it!",
+            "templateData": {
+                "congratsMessage": "Good spelling memory!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

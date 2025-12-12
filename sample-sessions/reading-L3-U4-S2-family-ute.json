@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L3-U4-S2-family-ute",
+    "metadata": {
+        "title": "Family 'ute'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "The '-ute' rime (cute, mute, flute). Note: 'flute' is /oo/ not /yoo/, introducing the slight sound variation.",
+        "instructionalGoal": "Decoding: Read words in the 'ute' family.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L3-U4-S1-magic-e-u"
+        ],
+        "learningObjectives": [
+            "Read 'ute' words (cute, mute, flute)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Playing the Flute",
+            "templateData": {
+                "text": "U-T-E says /oot/ or /yoot/. Cute flute!",
+                "audioUrl": "https://example.com/audio/L3-U4-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_cute",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_cute": {
+            "id": "read_cute",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: cute",
+            "templateData": {
+                "question": "Which picture is 'cute'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "cute",
+                        "isCorrect": true,
+                        "label": "👶"
+                    },
+                    {
+                        "id": 2,
+                        "value": "cut",
+                        "isCorrect": false,
+                        "label": "✂️"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cot",
+                        "isCorrect": false,
+                        "label": "🛏️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/cute.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_flute",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_flute": {
+            "id": "read_flute",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: flute",
+            "templateData": {
+                "question": "Read: 'flute'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "flute",
+                        "isCorrect": true,
+                        "label": "🪈"
+                    },
+                    {
+                        "id": 2,
+                        "value": "flat",
+                        "isCorrect": false,
+                        "label": "🥞"
+                    },
+                    {
+                        "id": 3,
+                        "value": "fly",
+                        "isCorrect": false,
+                        "label": "🪰"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/flute.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Toot Toot!",
+            "templateData": {
+                "congratsMessage": "You can read -ute words!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

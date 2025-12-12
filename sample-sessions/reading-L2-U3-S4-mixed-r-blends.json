@@ -1,0 +1,126 @@
+{
+    "sessionId": "reading-L2-U3-S4-mixed-r-blends",
+    "metadata": {
+        "title": "Mixed R-Blends Read",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Synthesizes all R-blends. Focuses on minimal pairs (grass/glass, brush/bush) to ensure careful reading.",
+        "instructionalGoal": "Fluency: Read mixed R-blend words.",
+        "targetSkills": [
+            "blends",
+            "r-blends",
+            "fluency"
+        ],
+        "prerequisites": [
+            "reading-L2-U3-S3-blends-gr-pr-tr"
+        ],
+        "learningObjectives": [
+            "Read mixed R-blend words (frog, drum, crab, truck)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "R-Blend Mix",
+            "templateData": {
+                "text": "Time to mix it up! Frog, Drum, Crab, and Truck!",
+                "audioUrl": "https://example.com/audio/L2-U3-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_1": {
+            "id": "read_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: crop",
+            "templateData": {
+                "question": "Which word is 'crop'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "crop",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "cop",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "drop",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/crop.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_2": {
+            "id": "read_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: trip",
+            "templateData": {
+                "question": "Which word is 'trip'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "trip",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "tip",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "trap",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/trip.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "R-Blend Pro!",
+            "templateData": {
+                "congratsMessage": "You can read R-blends!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

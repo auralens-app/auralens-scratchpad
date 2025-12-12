@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L2-U2-S1-blends-bl-cl",
+    "metadata": {
+        "title": "Blends 'bl' and 'cl'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "Consonant blends are two letters where BOTH sounds are heard (unlike Digraphs). 'bl' and 'cl' are distinct and common initial clusters.",
+        "instructionalGoal": "Blending: Decode initial L-blends /bl/ and /cl/.",
+        "targetSkills": [
+            "blends",
+            "l-blends",
+            "decoding"
+        ],
+        "prerequisites": [
+            "reading-L2-U1-S7-review"
+        ],
+        "learningObjectives": [
+            "Blend 'b' and 'l' (blue, black)",
+            "Blend 'c' and 'l' (clap, clock)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Blending BL and CL",
+            "templateData": {
+                "text": "Time to blend two sounds! B and L say /bl/. C and L say /cl/. Keep them smooth!",
+                "audioUrl": "https://example.com/audio/L2-U2-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_bl",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_bl": {
+            "id": "practice_bl",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'bl'",
+            "templateData": {
+                "question": "Which word starts with /bl/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "blue",
+                        "isCorrect": true,
+                        "label": "🔵"
+                    },
+                    {
+                        "id": 2,
+                        "value": "glue",
+                        "isCorrect": false,
+                        "label": "🧴"
+                    },
+                    {
+                        "id": 3,
+                        "value": "sue",
+                        "isCorrect": false,
+                        "label": "👩"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/blue.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_cl",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_cl": {
+            "id": "practice_cl",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'cl'",
+            "templateData": {
+                "question": "Which word starts with /cl/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "clock",
+                        "isCorrect": true,
+                        "label": "⏰"
+                    },
+                    {
+                        "id": 2,
+                        "value": "lock",
+                        "isCorrect": false,
+                        "label": "🔒"
+                    },
+                    {
+                        "id": 3,
+                        "value": "sock",
+                        "isCorrect": false,
+                        "label": "🧦"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/clock.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Clap for CL!",
+            "templateData": {
+                "congratsMessage": "You can blend BL and CL!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

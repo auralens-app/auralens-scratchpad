@@ -1,0 +1,232 @@
+{
+    "sessionId": "reading-L3-U5-S7-final-exam",
+    "metadata": {
+        "title": "Level 3 Final Exam",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 600,
+        "maxScore": 300,
+        "passingScore": 200,
+        "pedagogicalRationale": "Comprehensive assessment of all magic E vowels (a_e, i_e, o_e, u_e).",
+        "instructionalGoal": "Course Mastery: Verify acquisition of Level 3 skills.",
+        "targetSkills": [
+            "fluency",
+            "mastery-level-3",
+            "decoding"
+        ],
+        "prerequisites": [
+            "reading-L3-U5-S6-review-game"
+        ],
+        "learningObjectives": [
+            "Review all CVCe words",
+            "Demonstrate mastery of silent E rule"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Level 3 Finale",
+            "templateData": {
+                "text": "You made it to the end of Level 3! Magic E is your friend now.",
+                "audioUrl": "https://example.com/audio/L3-final-intro.mp3",
+                "duration": 45,
+                "awardScoreForCompletion": 30
+            },
+            "transitions": [
+                {
+                    "to": "exam_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "exam_1": {
+            "id": "exam_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Mix 1",
+            "templateData": {
+                "question": "Which word is 'save'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "save",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "safe",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "same",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/save.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "exam_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "exam_2": {
+            "id": "exam_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Mix 2",
+            "templateData": {
+                "question": "Which word is 'time'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "time",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "tame",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "tome",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/time.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "exam_3",
+                    "condition": "always"
+                }
+            ]
+        },
+        "exam_3": {
+            "id": "exam_3",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Mix 3",
+            "templateData": {
+                "question": "Which word is 'joke'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "joke",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "juke",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "Jake",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/joke.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "exam_4",
+                    "condition": "always"
+                }
+            ]
+        },
+        "exam_4": {
+            "id": "exam_4",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Mix 4",
+            "templateData": {
+                "question": "Which word is 'rule'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "rule",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "rile",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "role",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/rule.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "sentence_final",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sentence_final": {
+            "id": "sentence_final",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Grand Sentence",
+            "templateData": {
+                "question": "Read: 'Dave rides his bike home.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "Dave rides his bike home.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "Dave rids his bik hum.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "Dad rides his bike home.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/final-sentence-l3.riv",
+                "timerSeconds": 40,
+                "scoreIfCorrect": 90,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Level 3 Graduated!",
+            "templateData": {
+                "congratsMessage": "You are a Phonics Magician! Level 3 Complete! 🪄",
+                "showFinalScore": true,
+                "showPathTaken": true,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

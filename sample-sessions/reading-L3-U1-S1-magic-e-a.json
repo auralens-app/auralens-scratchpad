@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L3-U1-S1-magic-e-a",
+    "metadata": {
+        "title": "The Magic E: Long A",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Introducing the CVCe pattern. The silent 'e' at the end makes the vowel say its name (Long A).",
+        "instructionalGoal": "Concept: Understand the Magic E rule for 'a'.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "concept-introduction"
+        ],
+        "prerequisites": [
+            "mastery-level-2"
+        ],
+        "learningObjectives": [
+            "Identify the 'a_e' pattern",
+            "Understand that 'e' makes 'a' say its name"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Magic E Arrives",
+            "templateData": {
+                "text": "Meet Magic E! He is silent, but he has power. He makes 'a' say its name! /ay/.",
+                "audioUrl": "https://example.com/audio/L3-U1-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "demo_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_1": {
+            "id": "demo_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Cap to Cape",
+            "templateData": {
+                "question": "This is a cap. Add Magic E... now it is a...?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "cape",
+                        "isCorrect": true,
+                        "label": "🦸"
+                    },
+                    {
+                        "id": 2,
+                        "value": "cop",
+                        "isCorrect": false,
+                        "label": "👮"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cap",
+                        "isCorrect": false,
+                        "label": "🧢"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/cap-cape.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "demo_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_2": {
+            "id": "demo_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Tap to Tape",
+            "templateData": {
+                "question": "This is a tap. Add Magic E... now it is...?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "tape",
+                        "isCorrect": true,
+                        "label": "📼"
+                    },
+                    {
+                        "id": 2,
+                        "value": "top",
+                        "isCorrect": false,
+                        "label": "🔝"
+                    },
+                    {
+                        "id": 3,
+                        "value": "tap",
+                        "isCorrect": false,
+                        "label": "🚰"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/tap-tape.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Magic!",
+            "templateData": {
+                "congratsMessage": "You found the magic!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

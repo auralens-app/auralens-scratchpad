@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L5-U2-S3-family-ort-ore",
+    "metadata": {
+        "title": "Families 'ort' & 'ore'",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "Common 'or' families: -ort (sport, short, fort) and -ore (more, store, score). Note: 'ore' is technically o_e but sounds like 'or'. Grouping them pedagogically.",
+        "instructionalGoal": "Decoding: Read words in 'ort' and 'ore' families.",
+        "targetSkills": [
+            "r-controlled",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L5-U2-S2-family-orn-ork"
+        ],
+        "learningObjectives": [
+            "Read 'sport', 'short'",
+            "Read 'store', 'more'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Sports and Stores",
+            "templateData": {
+                "text": "Do you like sports? Let's go to the store.",
+                "audioUrl": "https://example.com/audio/L5-U2-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_sport",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_sport": {
+            "id": "read_sport",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: sport",
+            "templateData": {
+                "question": "Which picture is 'sport'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "sport",
+                        "isCorrect": true,
+                        "label": "⚽"
+                    },
+                    {
+                        "id": 2,
+                        "value": "spot",
+                        "isCorrect": false,
+                        "label": "⚫"
+                    },
+                    {
+                        "id": 3,
+                        "value": "spurt",
+                        "isCorrect": false,
+                        "label": "💦"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/sport.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_store",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_store": {
+            "id": "read_store",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: store",
+            "templateData": {
+                "question": "Read: 'store'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "store",
+                        "isCorrect": true,
+                        "label": "🏪"
+                    },
+                    {
+                        "id": 2,
+                        "value": "star",
+                        "isCorrect": false,
+                        "label": "⭐"
+                    },
+                    {
+                        "id": 3,
+                        "value": "stir",
+                        "isCorrect": false,
+                        "label": "🥄"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/store.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Good Score!",
+            "templateData": {
+                "congratsMessage": "You score big points!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

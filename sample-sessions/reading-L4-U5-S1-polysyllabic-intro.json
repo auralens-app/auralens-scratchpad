@@ -1,0 +1,134 @@
+{
+    "sessionId": "reading-L4-U5-S1-polysyllabic-intro",
+    "metadata": {
+        "title": "Two-Syllable Words",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Introduction to reading bigger words (compound words) using known vowel teams. Raincoat, sailboat, peanut.",
+        "instructionalGoal": "Decoding: Read two-syllable compound words.",
+        "targetSkills": [
+            "vowel-teams",
+            "polysyllabic",
+            "decoding"
+        ],
+        "prerequisites": [
+            "reading-L4-U4-S7-review"
+        ],
+        "learningObjectives": [
+            "Read 'raincoat'",
+            "Read 'mailbox'",
+            "Read 'peanut'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Big Words",
+            "templateData": {
+                "text": "Let's put words together! Rain + Coat = Raincoat.",
+                "audioUrl": "https://example.com/audio/L4-U5-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "demo_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_1": {
+            "id": "demo_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Raincoat",
+            "templateData": {
+                "question": "This is a 'raincoat'. Find 'raincoat'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "raincoat",
+                        "isCorrect": true,
+                        "label": "🧥"
+                    },
+                    {
+                        "id": 2,
+                        "value": "raincat",
+                        "isCorrect": false,
+                        "label": "😿"
+                    },
+                    {
+                        "id": 3,
+                        "value": "rancoat",
+                        "isCorrect": false,
+                        "label": "❌"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/raincoat.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "demo_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_2": {
+            "id": "demo_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Peanut",
+            "templateData": {
+                "question": "This is a 'peanut'. Find 'peanut'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "peanut",
+                        "isCorrect": true,
+                        "label": "🥜"
+                    },
+                    {
+                        "id": 2,
+                        "value": "penut",
+                        "isCorrect": false,
+                        "label": "❌"
+                    },
+                    {
+                        "id": 3,
+                        "value": "pineut",
+                        "isCorrect": false,
+                        "label": "❌"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/peanut.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Big Reader!",
+            "templateData": {
+                "congratsMessage": "You can read big words!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

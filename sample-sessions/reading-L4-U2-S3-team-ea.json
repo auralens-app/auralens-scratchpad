@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L4-U2-S3-team-ea",
+    "metadata": {
+        "title": "Vowel Team: ea",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "'ea' also says E (leaf, eat, meat). Sometimes says /eh/ (bread), but focusing on Long E first.",
+        "instructionalGoal": "Concept: Understand 'ea' makes Long E sound.",
+        "targetSkills": [
+            "vowel-teams",
+            "long-vowels",
+            "concept-introduction"
+        ],
+        "prerequisites": [
+            "reading-L4-U2-S2-family-eed-eep"
+        ],
+        "learningObjectives": [
+            "Identify the 'ea' digraph",
+            "Read 'ea' as /ee/"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Eat a Leaf",
+            "templateData": {
+                "text": "'ea' says /ee/. Don't eat a leaf!",
+                "audioUrl": "https://example.com/audio/L4-U2-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "demo_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_1": {
+            "id": "demo_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Leaf",
+            "templateData": {
+                "question": "This is a 'leaf'. Find 'leaf'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "leaf",
+                        "isCorrect": true,
+                        "label": "🍃"
+                    },
+                    {
+                        "id": 2,
+                        "value": "left",
+                        "isCorrect": false,
+                        "label": "👈"
+                    },
+                    {
+                        "id": 3,
+                        "value": "life",
+                        "isCorrect": false,
+                        "label": "🧬"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/leaf.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "demo_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_2": {
+            "id": "demo_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Eat",
+            "templateData": {
+                "question": "He likes to 'eat'. Find 'eat'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "eat",
+                        "isCorrect": true,
+                        "label": "🍽️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "at",
+                        "isCorrect": false,
+                        "label": "📍"
+                    },
+                    {
+                        "id": 3,
+                        "value": "ate",
+                        "isCorrect": false,
+                        "label": "😋"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/eat.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Neat!",
+            "templateData": {
+                "congratsMessage": "That was neat!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

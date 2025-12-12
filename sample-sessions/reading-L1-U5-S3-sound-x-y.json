@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L1-U5-S3-sound-x-y",
+    "metadata": {
+        "title": "Sounds 'x' and 'y'",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 180,
+        "maxScore": 100,
+        "passingScore": 60,
+        "pedagogicalRationale": "'x' (ks cluster) and 'y' (consonant y) are less common but vital. Teaching 'x' as an ending sound (box, fox) is standard practice.",
+        "instructionalGoal": "Phoneme Identification: Recognize /x/ (final) and /y/ (initial).",
+        "targetSkills": [
+            "phoneme-identification",
+            "sound-recognition-x",
+            "sound-recognition-y"
+        ],
+        "prerequisites": [
+            "sound-recognition-z"
+        ],
+        "learningObjectives": [
+            "Recognize the /x/ sound (as in box)",
+            "Recognize the /y/ sound"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "X and Y",
+            "templateData": {
+                "text": "X makes the /ks/ sound at the end of box. Y says /y/ /y/ yes.",
+                "audioUrl": "https://example.com/audio/L1-U5-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_x",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_x": {
+            "id": "practice_x",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find /x/ ending",
+            "templateData": {
+                "question": "Which word ends with /x/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "fox",
+                        "isCorrect": true,
+                        "label": "🦊"
+                    },
+                    {
+                        "id": 2,
+                        "value": "dog",
+                        "isCorrect": false,
+                        "label": "🐶"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cat",
+                        "isCorrect": false,
+                        "label": "🐱"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/fox.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_y",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_y": {
+            "id": "practice_y",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find /y/",
+            "templateData": {
+                "question": "Which one starts with /y/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "yoyo",
+                        "isCorrect": true,
+                        "label": "🪀"
+                    },
+                    {
+                        "id": 2,
+                        "value": "ball",
+                        "isCorrect": false,
+                        "label": "⚽"
+                    },
+                    {
+                        "id": 3,
+                        "value": "top",
+                        "isCorrect": false,
+                        "label": "🌪️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/yoyo.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Yes!",
+            "templateData": {
+                "congratsMessage": "X and Y done!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

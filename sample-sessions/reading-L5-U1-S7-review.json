@@ -1,0 +1,128 @@
+{
+    "sessionId": "reading-L5-U1-S7-review",
+    "metadata": {
+        "title": "Unit 1 Review: Bossy AR",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 360,
+        "maxScore": 200,
+        "passingScore": 140,
+        "pedagogicalRationale": "Cumulative review of Unit 1 (ar).",
+        "instructionalGoal": "Mastery: Demonstrate retained knowledge of 'ar' sounds.",
+        "targetSkills": [
+            "mastery-unit-1",
+            "fluency"
+        ],
+        "prerequisites": [
+            "reading-L5-U1-S6-sentences"
+        ],
+        "learningObjectives": [
+            "Confirm mastery of 'ar'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Bossy R Master",
+            "templateData": {
+                "text": "You are a star! Review time.",
+                "audioUrl": "https://example.com/audio/L5-U1-S7-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "quiz_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_1": {
+            "id": "quiz_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Reading",
+            "templateData": {
+                "question": "Read: 'sharp'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "sharp",
+                        "isCorrect": true,
+                        "label": "🔪"
+                    },
+                    {
+                        "id": 2,
+                        "value": "shop",
+                        "isCorrect": false,
+                        "label": "🛒"
+                    },
+                    {
+                        "id": 3,
+                        "value": "shape",
+                        "isCorrect": false,
+                        "label": "🟢"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/sharp.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "quiz_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_2": {
+            "id": "quiz_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spelling",
+            "templateData": {
+                "question": "Spell 'jar'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "jar",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "ja",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "jah",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/jar.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Unit 1 Complete!",
+            "templateData": {
+                "congratsMessage": "On to Bossy OR!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

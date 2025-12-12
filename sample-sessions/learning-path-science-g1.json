@@ -1,0 +1,71 @@
+{
+    "pathId": "learning-path-science-g1",
+    "title": "Science G1: Light, Sound & Life",
+    "topic": "science",
+    "category": "Science",
+    "difficulty": "beginner",
+    "description": "Investigate light and sound, observe patterns in the sky, and learn how plants and animals survive.",
+    "targetAudience": "Grade 1",
+    "educationalContext": {
+        "curriculumGoal": "Introduction to waves (light/sound) and biological patterns.",
+        "pedagogicalApproach": "Inquiry-based learning through observation.",
+        "targetAudience": "Grade 1",
+        "learningOutcome": "Explain light/sound sources, day/night patterns, and animal defenses."
+    },
+    "modules": [
+        {
+            "moduleId": "science-G1-U1-S1-intro-light",
+            "order": 1,
+            "isMandatory": true,
+            "prerequisites": []
+        },
+        {
+            "moduleId": "science-G1-U1-S2-light-sources",
+            "order": 2,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G1-U1-S1-intro-light"
+            ]
+        },
+        {
+            "moduleId": "science-G1-U1-S3-shadows",
+            "order": 3,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G1-U1-S2-light-sources"
+            ]
+        },
+        {
+            "moduleId": "science-G1-U1-S4-intro-sound",
+            "order": 4,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G1-U1-S3-shadows"
+            ]
+        },
+        {
+            "moduleId": "science-G1-U1-S5-vibrations",
+            "order": 5,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G1-U1-S4-intro-sound"
+            ]
+        },
+        {
+            "moduleId": "science-G1-U1-S6-review-game",
+            "order": 6,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G1-U1-S5-vibrations"
+            ]
+        },
+        {
+            "moduleId": "science-G1-U1-S7-unit-test",
+            "order": 7,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G1-U1-S6-review-game"
+            ]
+        }
+    ]
+}

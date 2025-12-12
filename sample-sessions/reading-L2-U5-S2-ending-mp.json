@@ -1,0 +1,128 @@
+{
+    "sessionId": "reading-L2-U5-S2-ending-mp",
+    "metadata": {
+        "title": "Ending Blend 'mp'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "'mp' is a nasal-stop cluster at the end. It modifies the vowel slightly but is distinct. (jump, camp).",
+        "instructionalGoal": "Decoding: Read words with ending /mp/.",
+        "targetSkills": [
+            "ending-blends",
+            "decoding"
+        ],
+        "prerequisites": [
+            "reading-L2-U5-S1-ending-st"
+        ],
+        "learningObjectives": [
+            "Read words ending in 'mp' (jump, lamp)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Ending MP",
+            "templateData": {
+                "text": "M and P say /mp/. Use your lips! Ju-mp. La-mp.",
+                "audioUrl": "https://example.com/audio/L2-U5-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_mp",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_mp": {
+            "id": "practice_mp",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'mp' End",
+            "templateData": {
+                "question": "Which word ends with /mp/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "lamp",
+                        "isCorrect": true,
+                        "label": "🛋️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "lap",
+                        "isCorrect": false,
+                        "label": "🦵"
+                    },
+                    {
+                        "id": 3,
+                        "value": "lamb",
+                        "isCorrect": false,
+                        "label": "🐑"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/lamp.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_mp",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_mp": {
+            "id": "read_mp",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: jump",
+            "templateData": {
+                "question": "Read: 'jump'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "jump",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "jug",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "jam",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/jump.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Big Jump!",
+            "templateData": {
+                "congratsMessage": "You mastered ending MP!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

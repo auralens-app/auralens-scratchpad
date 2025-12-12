@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L5-U3-S1-bossy-er",
+    "metadata": {
+        "title": "Bossy R: er",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "'er' is the most common /er/ spelling. Usually at the end of words (teacher, player) or middle (term, fern).",
+        "instructionalGoal": "Concept: Understand 'er' sound.",
+        "targetSkills": [
+            "r-controlled",
+            "concept-introduction"
+        ],
+        "prerequisites": [
+            "reading-L5-U2-S7-review"
+        ],
+        "learningObjectives": [
+            "Identify the 'er' digraph",
+            "Read 'er' as /er/"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Teacher ER",
+            "templateData": {
+                "text": "'er' says /er/. Like a teacher or a flower.",
+                "audioUrl": "https://example.com/audio/L5-U3-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "demo_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_1": {
+            "id": "demo_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Flower",
+            "templateData": {
+                "question": "This is a 'flower'. Find 'flower'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "flower",
+                        "isCorrect": true,
+                        "label": "🌸"
+                    },
+                    {
+                        "id": 2,
+                        "value": "flow",
+                        "isCorrect": false,
+                        "label": "💧"
+                    },
+                    {
+                        "id": 3,
+                        "value": "floor",
+                        "isCorrect": false,
+                        "label": "🧹"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/flower.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "demo_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_2": {
+            "id": "demo_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Fern",
+            "templateData": {
+                "question": "This is a 'fern'. Find 'fern'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "fern",
+                        "isCorrect": true,
+                        "label": "🌿"
+                    },
+                    {
+                        "id": 2,
+                        "value": "fan",
+                        "isCorrect": false,
+                        "label": "🪭"
+                    },
+                    {
+                        "id": 3,
+                        "value": "fun",
+                        "isCorrect": false,
+                        "label": "😄"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/fern.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Better!",
+            "templateData": {
+                "congratsMessage": "You are a better reader!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

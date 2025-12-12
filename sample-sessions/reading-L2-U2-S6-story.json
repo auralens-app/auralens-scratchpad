@@ -1,0 +1,130 @@
+{
+    "sessionId": "reading-L2-U2-S6-story",
+    "metadata": {
+        "title": "Story: The Blue Flag",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Reading controlled text (decodable story) applies skills in context. Target words: blue, flag, clap, glad.",
+        "instructionalGoal": "Reading Completions: Read sentences with L-blends.",
+        "targetSkills": [
+            "reading-comprehension",
+            "l-blends",
+            "fluency"
+        ],
+        "prerequisites": [
+            "reading-L2-U2-S5-spelling"
+        ],
+        "learningObjectives": [
+            "Read a short story with L-blends",
+            "Answer comprehension questions"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Story Time",
+            "templateData": {
+                "text": "Let's read 'The Blue Flag'. Look for BL and FL words!",
+                "audioUrl": "https://example.com/audio/L2-U2-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "page_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "page_1": {
+            "id": "page_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Page 1",
+            "templateData": {
+                "question": "Read: 'Glen has a blue flag.' What does Glen have?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "A blue flag",
+                        "isCorrect": true,
+                        "label": "🏳️🔵"
+                    },
+                    {
+                        "id": 2,
+                        "value": "A black cat",
+                        "isCorrect": false,
+                        "label": "🐈⬛"
+                    },
+                    {
+                        "id": 3,
+                        "value": "A red hat",
+                        "isCorrect": false,
+                        "label": "🎩🔴"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/story-flag.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "page_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "page_2": {
+            "id": "page_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Page 2",
+            "templateData": {
+                "question": "Read: 'Glen is glad. Clap, Glen, clap!' Why is Glen glad?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "He likes his flag",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "He is sad",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "He is mad",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/story-clap.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Story Finished!",
+            "templateData": {
+                "congratsMessage": "You read the story!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

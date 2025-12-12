@@ -1,0 +1,71 @@
+{
+    "pathId": "learning-path-math-g3",
+    "title": "Math G3: Multiplication",
+    "topic": "math",
+    "category": "Math",
+    "difficulty": "intermediate",
+    "description": "Mastering multiplication and division, introduction to fractions, and area.",
+    "targetAudience": "Grade 3",
+    "educationalContext": {
+        "curriculumGoal": "Multiplication mastery and Fraction introduction.",
+        "pedagogicalApproach": "Conceptual understanding of equal groups.",
+        "targetAudience": "Grade 3",
+        "learningOutcome": "Multiply/divide within 100, understand unit fractions."
+    },
+    "modules": [
+        {
+            "moduleId": "math-G3-U1-S1-intro-multiplication",
+            "order": 1,
+            "isMandatory": true,
+            "prerequisites": []
+        },
+        {
+            "moduleId": "math-G3-U1-S2-arrays",
+            "order": 2,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G3-U1-S1-intro-multiplication"
+            ]
+        },
+        {
+            "moduleId": "math-G3-U1-S3-mult-by-2-5-10",
+            "order": 3,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G3-U1-S2-arrays"
+            ]
+        },
+        {
+            "moduleId": "math-G3-U1-S4-intro-division",
+            "order": 4,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G3-U1-S3-mult-by-2-5-10"
+            ]
+        },
+        {
+            "moduleId": "math-G3-U1-S5-mult-div-relationship",
+            "order": 5,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G3-U1-S4-intro-division"
+            ]
+        },
+        {
+            "moduleId": "math-G3-U1-S6-review-game",
+            "order": 6,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G3-U1-S5-mult-div-relationship"
+            ]
+        },
+        {
+            "moduleId": "math-G3-U1-S7-unit-test",
+            "order": 7,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G3-U1-S6-review-game"
+            ]
+        }
+    ]
+}

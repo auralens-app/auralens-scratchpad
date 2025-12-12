@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L1-U3-S2-sound-c-k",
+    "metadata": {
+        "title": "Sounds 'c' and 'k'",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 180,
+        "maxScore": 100,
+        "passingScore": 60,
+        "pedagogicalRationale": "Introducing the hard /k/ sound represented by distinct letters 'c' and 'k'. This is the first instance of 'two letters, one sound' logic.",
+        "instructionalGoal": "Phoneme Identification: Recognize the /k/ sound and its common spellings.",
+        "targetSkills": [
+            "phoneme-identification",
+            "sound-recognition-k"
+        ],
+        "prerequisites": [
+            "sound-recognition-o"
+        ],
+        "learningObjectives": [
+            "Recognize the /k/ sound",
+            "Identify 'c' and 'k' words"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "The Kicking King",
+            "templateData": {
+                "text": "Meet the Kicking King! Letter K and Letter C both make the same sound: /k/ /k/.",
+                "audioUrl": "https://example.com/audio/L1-U3-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_c",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_c": {
+            "id": "practice_c",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find the 'c'",
+            "templateData": {
+                "question": "Which one starts with /k/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "cat",
+                        "isCorrect": true,
+                        "label": "🐱"
+                    },
+                    {
+                        "id": 2,
+                        "value": "dog",
+                        "isCorrect": false,
+                        "label": "🐶"
+                    },
+                    {
+                        "id": 3,
+                        "value": "mouse",
+                        "isCorrect": false,
+                        "label": "🐭"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/cat.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_k",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_k": {
+            "id": "practice_k",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find the 'k'",
+            "templateData": {
+                "question": "Which one starts with /k/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "king",
+                        "isCorrect": true,
+                        "label": "👑"
+                    },
+                    {
+                        "id": 2,
+                        "value": "fish",
+                        "isCorrect": false,
+                        "label": "🐟"
+                    },
+                    {
+                        "id": 3,
+                        "value": "pig",
+                        "isCorrect": false,
+                        "label": "🐷"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/king.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Cool!",
+            "templateData": {
+                "congratsMessage": "You know C and K!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

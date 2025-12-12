@@ -1,0 +1,71 @@
+{
+    "pathId": "learning-path-math-g1",
+    "title": "Math G1: Operations",
+    "topic": "math",
+    "category": "Math",
+    "difficulty": "beginner",
+    "description": "Addition and subtraction within 20, place value, and measuring lengths.",
+    "targetAudience": "Grade 1",
+    "educationalContext": {
+        "curriculumGoal": "Operations and Algebraic Thinking.",
+        "pedagogicalApproach": "Concrete to abstract progression.",
+        "targetAudience": "Grade 1",
+        "learningOutcome": "Add/subtract within 20, understand tens and ones."
+    },
+    "modules": [
+        {
+            "moduleId": "math-G1-U1-S1-add-within-10",
+            "order": 1,
+            "isMandatory": true,
+            "prerequisites": []
+        },
+        {
+            "moduleId": "math-G1-U1-S2-sub-within-10",
+            "order": 2,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G1-U1-S1-add-within-10"
+            ]
+        },
+        {
+            "moduleId": "math-G1-U1-S3-add-within-20",
+            "order": 3,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G1-U1-S2-sub-within-10"
+            ]
+        },
+        {
+            "moduleId": "math-G1-U1-S4-sub-within-20",
+            "order": 4,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G1-U1-S3-add-within-20"
+            ]
+        },
+        {
+            "moduleId": "math-G1-U1-S5-word-problems",
+            "order": 5,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G1-U1-S4-sub-within-20"
+            ]
+        },
+        {
+            "moduleId": "math-G1-U1-S6-review-game",
+            "order": 6,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G1-U1-S5-word-problems"
+            ]
+        },
+        {
+            "moduleId": "math-G1-U1-S7-unit-test",
+            "order": 7,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G1-U1-S6-review-game"
+            ]
+        }
+    ]
+}

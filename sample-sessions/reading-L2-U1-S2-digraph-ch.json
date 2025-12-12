@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L2-U1-S2-digraph-ch",
+    "metadata": {
+        "title": "Digraph 'ch'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "'ch' is a stop digraph (affricate). It is distinct from 'sh' (which is continuous). Comparing 'ship' vs 'chip' is a classic minimal pair exercise.",
+        "instructionalGoal": "Digraph Recognition: Identify and produce the /ch/ sound.",
+        "targetSkills": [
+            "digraphs",
+            "phoneme-identification",
+            "discrimination"
+        ],
+        "prerequisites": [
+            "reading-L2-U1-S1-digraph-sh"
+        ],
+        "learningObjectives": [
+            "Recognize the 'ch' digraph sound",
+            "Distinguish 'ch' from 'sh'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Chopping Ch",
+            "templateData": {
+                "text": "C and H make a chopping sound. /ch/ /ch/ chop! Like a train, /ch/ /ch/ choo choo!",
+                "audioUrl": "https://example.com/audio/L2-U1-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_start",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_start": {
+            "id": "practice_start",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Starts with 'ch'",
+            "templateData": {
+                "question": "Which word starts with /ch/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "chip",
+                        "isCorrect": true,
+                        "label": "🥔"
+                    },
+                    {
+                        "id": 2,
+                        "value": "ship",
+                        "isCorrect": false,
+                        "label": "🚢"
+                    },
+                    {
+                        "id": 3,
+                        "value": "sip",
+                        "isCorrect": false,
+                        "label": "🥤"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/chip.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_discrimination",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_discrimination": {
+            "id": "practice_discrimination",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Ch or Sh?",
+            "templateData": {
+                "question": "Listen: 'shop'. Is it /ch/ or /sh/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "sh",
+                        "isCorrect": true,
+                        "label": "shh"
+                    },
+                    {
+                        "id": 2,
+                        "value": "ch",
+                        "isCorrect": false,
+                        "label": "choo"
+                    },
+                    {
+                        "id": 3,
+                        "value": "s",
+                        "isCorrect": false,
+                        "label": "sss"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/shop-listen.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Champion!",
+            "templateData": {
+                "congratsMessage": "You are a /ch/ champion!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

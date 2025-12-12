@@ -1,0 +1,129 @@
+{
+    "sessionId": "reading-L3-U2-S2-family-ike",
+    "metadata": {
+        "title": "Family 'ike'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "The '-ike' rime (bike, like, hike). Very high frequency.",
+        "instructionalGoal": "Decoding: Read words in the 'ike' family.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L3-U2-S1-magic-e-i"
+        ],
+        "learningObjectives": [
+            "Read 'ike' words (bike, like, hike)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "I Like to Bike",
+            "templateData": {
+                "text": "I-K-E says /ike/. I like my bike!",
+                "audioUrl": "https://example.com/audio/L3-U2-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_bike",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_bike": {
+            "id": "read_bike",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: bike",
+            "templateData": {
+                "question": "Which picture is a 'bike'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "bike",
+                        "isCorrect": true,
+                        "label": "🚲"
+                    },
+                    {
+                        "id": 2,
+                        "value": "bake",
+                        "isCorrect": false,
+                        "label": "🧁"
+                    },
+                    {
+                        "id": 3,
+                        "value": "back",
+                        "isCorrect": false,
+                        "label": "🔙"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/bike.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_hike",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_hike": {
+            "id": "read_hike",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: hike",
+            "templateData": {
+                "question": "Read: 'hike'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "hike",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "hide",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "hack",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/hike.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Nice Hike!",
+            "templateData": {
+                "congratsMessage": "You can read -ike words!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

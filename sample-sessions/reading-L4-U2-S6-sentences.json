@@ -1,0 +1,126 @@
+{
+    "sessionId": "reading-L4-U2-S6-sentences",
+    "metadata": {
+        "title": "Reading Sentences: EE/EA",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Contextualizing ee/ea words.",
+        "instructionalGoal": "Fluency: Read sentences with Long E teams.",
+        "targetSkills": [
+            "reading-comprehension",
+            "fluency",
+            "vowel-teams"
+        ],
+        "prerequisites": [
+            "reading-L4-U2-S5-discrimination"
+        ],
+        "learningObjectives": [
+            "Read sentences like 'The sheep sleeps'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Sentence Time",
+            "templateData": {
+                "text": "Read about the green tree and the sheep.",
+                "audioUrl": "https://example.com/audio/L4-U2-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_1": {
+            "id": "read_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Green Tree",
+            "templateData": {
+                "question": "Read: 'I see a green tree.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "I see a green tree.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "I saw a grin tray.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "I see a grain three.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/green-tree.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_2": {
+            "id": "read_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Sheep Sleep",
+            "templateData": {
+                "question": "Read: 'The sheep likes to sleep.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "The sheep likes to sleep.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "The ship licks the slip.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "The shop looks to slap.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/sheep-sleep.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "You Read It!",
+            "templateData": {
+                "congratsMessage": "You read all the sentences!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

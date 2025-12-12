@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L4-U2-S1-team-ee",
+    "metadata": {
+        "title": "Vowel Team: ee",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "'ee' says E. Very common high-frequency words (see, tree, bee).",
+        "instructionalGoal": "Concept: Understand 'ee' makes Long E sound.",
+        "targetSkills": [
+            "vowel-teams",
+            "long-vowels",
+            "concept-introduction"
+        ],
+        "prerequisites": [
+            "reading-L4-U1-S7-review"
+        ],
+        "learningObjectives": [
+            "Identify the 'ee' digraph",
+            "Read 'ee' as /ee/"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Double E",
+            "templateData": {
+                "text": "Two E's make a big E sound! Eaaaasy.",
+                "audioUrl": "https://example.com/audio/L4-U2-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "demo_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_1": {
+            "id": "demo_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "See",
+            "templateData": {
+                "question": "This is 'see'. Find 'see'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "see",
+                        "isCorrect": true,
+                        "label": "👀"
+                    },
+                    {
+                        "id": 2,
+                        "value": "sea",
+                        "isCorrect": false,
+                        "label": "🌊"
+                    },
+                    {
+                        "id": 3,
+                        "value": "set",
+                        "isCorrect": false,
+                        "label": "📐"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/see.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "demo_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_2": {
+            "id": "demo_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Bee",
+            "templateData": {
+                "question": "This is a 'bee'. Find 'bee'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "bee",
+                        "isCorrect": true,
+                        "label": "🐝"
+                    },
+                    {
+                        "id": 2,
+                        "value": "be",
+                        "isCorrect": false,
+                        "label": "🫵"
+                    },
+                    {
+                        "id": 3,
+                        "value": "bay",
+                        "isCorrect": false,
+                        "label": "🏖️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/bee.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Sweet!",
+            "templateData": {
+                "congratsMessage": "You found the bees!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

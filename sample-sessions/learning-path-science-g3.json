@@ -1,0 +1,71 @@
+{
+    "pathId": "learning-path-science-g3",
+    "title": "Science G3: Forces & Life",
+    "topic": "science",
+    "category": "Science",
+    "difficulty": "intermediate",
+    "description": "Explore balanced/unbalanced forces, magnets, life cycles of organisms, and weather patterns.",
+    "targetAudience": "Grade 3",
+    "educationalContext": {
+        "curriculumGoal": "Cause and effect relationships in forces and life.",
+        "pedagogicalApproach": "Predicting outcomes and observing patterns.",
+        "targetAudience": "Grade 3",
+        "learningOutcome": "Predict motion, compare life cycles, describe climate."
+    },
+    "modules": [
+        {
+            "moduleId": "science-G3-U1-S1-intro-forces",
+            "order": 1,
+            "isMandatory": true,
+            "prerequisites": []
+        },
+        {
+            "moduleId": "science-G3-U1-S2-pushes-pulls",
+            "order": 2,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G3-U1-S1-intro-forces"
+            ]
+        },
+        {
+            "moduleId": "science-G3-U1-S3-balanced-forces",
+            "order": 3,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G3-U1-S2-pushes-pulls"
+            ]
+        },
+        {
+            "moduleId": "science-G3-U1-S4-magnets",
+            "order": 4,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G3-U1-S3-balanced-forces"
+            ]
+        },
+        {
+            "moduleId": "science-G3-U1-S5-patterns-of-motion",
+            "order": 5,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G3-U1-S4-magnets"
+            ]
+        },
+        {
+            "moduleId": "science-G3-U1-S6-review-game",
+            "order": 6,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G3-U1-S5-patterns-of-motion"
+            ]
+        },
+        {
+            "moduleId": "science-G3-U1-S7-unit-test",
+            "order": 7,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G3-U1-S6-review-game"
+            ]
+        }
+    ]
+}

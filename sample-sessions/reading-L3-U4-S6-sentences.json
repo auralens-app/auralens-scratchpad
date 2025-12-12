@@ -1,0 +1,126 @@
+{
+    "sessionId": "reading-L3-U4-S6-sentences",
+    "metadata": {
+        "title": "Reading Sentences: U",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Contextualizing Long U words in sentences.",
+        "instructionalGoal": "Fluency: Read sentences with Long U words.",
+        "targetSkills": [
+            "reading-comprehension",
+            "fluency",
+            "cvce"
+        ],
+        "prerequisites": [
+            "reading-L3-U4-S5-discrimination"
+        ],
+        "learningObjectives": [
+            "Read sentences like 'The cute mule plays'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Sentence Time",
+            "templateData": {
+                "text": "Let's read about a cute mule named Pete!",
+                "audioUrl": "https://example.com/audio/L3-U4-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_1": {
+            "id": "read_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Cute Mule",
+            "templateData": {
+                "question": "Read: 'The mule is cute.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "The mule is cute.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "The mole is cut.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "The meal is cat.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/mule-cute.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_2": {
+            "id": "read_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Pete's Flute",
+            "templateData": {
+                "question": "Read: 'Pete has a flute.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "Pete has a flute.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "Pet has a flat.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "Pat has a float.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/pete-flute.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "You Read It!",
+            "templateData": {
+                "congratsMessage": "You are reading long U and E sentences!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

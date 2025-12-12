@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L2-U1-S1-digraph-sh",
+    "metadata": {
+        "title": "Digraph 'sh'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "Digraphs introduce the concept that two letters can make ONE new sound. 'sh' is a continuous sound, easy to hold and identify (s-h-h-h).",
+        "instructionalGoal": "Digraph Recognition: Identify and produce the /sh/ sound.",
+        "targetSkills": [
+            "digraphs",
+            "phoneme-identification",
+            "decoding"
+        ],
+        "prerequisites": [
+            "mastery-level-1"
+        ],
+        "learningObjectives": [
+            "Recognize the 'sh' digraph sound",
+            "Read words with initial and final 'sh' (ship, fish)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Quiet Sheep",
+            "templateData": {
+                "text": "When S and H get together, they say /shhh/! Like a quiet sheep. /sh/ /sh/ ship.",
+                "audioUrl": "https://example.com/audio/L2-U1-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_start",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_start": {
+            "id": "practice_start",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Starts with 'sh'",
+            "templateData": {
+                "question": "Which word starts with /sh/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "ship",
+                        "isCorrect": true,
+                        "label": "🚢"
+                    },
+                    {
+                        "id": 2,
+                        "value": "sip",
+                        "isCorrect": false,
+                        "label": "🥤"
+                    },
+                    {
+                        "id": 3,
+                        "value": "hip",
+                        "isCorrect": false,
+                        "label": "🦵"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/ship.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_end",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_end": {
+            "id": "practice_end",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Ends with 'sh'",
+            "templateData": {
+                "question": "Which word ends with /sh/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "fish",
+                        "isCorrect": true,
+                        "label": "🐟"
+                    },
+                    {
+                        "id": 2,
+                        "value": "fit",
+                        "isCorrect": false,
+                        "label": "💪"
+                    },
+                    {
+                        "id": 3,
+                        "value": "fin",
+                        "isCorrect": false,
+                        "label": "🦈"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/fish.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Super 'sh'!",
+            "templateData": {
+                "congratsMessage": "You mastered /sh/!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

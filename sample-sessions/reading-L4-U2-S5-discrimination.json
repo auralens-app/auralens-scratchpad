@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L4-U2-S5-discrimination",
+    "metadata": {
+        "title": "EE vs EA",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Distinguishing 'ee' vs 'ea' spelling. This is pure memorization as they sound identical. Focus on common words: see/sea, meet/meat.",
+        "instructionalGoal": "Orthography: Choose between ee and ea.",
+        "targetSkills": [
+            "vowel-teams",
+            "spelling",
+            "homophones"
+        ],
+        "prerequisites": [
+            "reading-L4-U2-S4-family-ea"
+        ],
+        "learningObjectives": [
+            "Distinguish 'see' vs 'sea'",
+            "Distinguish 'meet' vs 'meat'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Which Spell?",
+            "templateData": {
+                "text": "EE or EA? They sound the same! Look at the pictures.",
+                "audioUrl": "https://example.com/audio/L4-U2-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "sort_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sort_1": {
+            "id": "sort_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "See vs Sea",
+            "templateData": {
+                "question": "Which one is the ocean (sea)?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "sea",
+                        "isCorrect": true,
+                        "label": "🌊"
+                    },
+                    {
+                        "id": 2,
+                        "value": "see",
+                        "isCorrect": false,
+                        "label": "👀"
+                    },
+                    {
+                        "id": 3,
+                        "value": "say",
+                        "isCorrect": false,
+                        "label": "🗣️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/sea.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "sort_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sort_2": {
+            "id": "sort_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Meet vs Meat",
+            "templateData": {
+                "question": "Which one do you eat (meat)?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "meat",
+                        "isCorrect": true,
+                        "label": "🥩"
+                    },
+                    {
+                        "id": 2,
+                        "value": "meet",
+                        "isCorrect": false,
+                        "label": "🤝"
+                    },
+                    {
+                        "id": 3,
+                        "value": "met",
+                        "isCorrect": false,
+                        "label": "👋"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/meat.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Tricky Tricky!",
+            "templateData": {
+                "congratsMessage": "Homophones are tricky, but you got it!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

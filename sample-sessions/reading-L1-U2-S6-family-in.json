@@ -1,0 +1,130 @@
+{
+    "sessionId": "reading-L1-U2-S6-family-in",
+    "metadata": {
+        "title": "The 'in' Word Family",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "learningObjectives": [
+            "Read words in the 'in' family (bin, fin, pin, win)",
+            "Distinguish 'in' words from 'it' words"
+        ],
+        "pedagogicalRationale": "Contrasting 'in' and 'it' families sharpens final sound discrimination. This session ensures students aren't just looking at the first letter.",
+        "instructionalGoal": "Decoding & Discrimination: Read 'in' words and distinguish from 'it' words.",
+        "targetSkills": [
+            "decoding",
+            "word-family-in",
+            "discrimination"
+        ],
+        "prerequisites": [
+            "word-family-it"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "The 'in' Family",
+            "templateData": {
+                "text": "Let's meet the 'in' family. Bin, Fin, and Pin!",
+                "audioUrl": "https://example.com/audio/L1-U2-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "word_bin",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_bin": {
+            "id": "word_bin",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read it: bin",
+            "templateData": {
+                "question": "Which picture is a 'bin'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "bin",
+                        "isCorrect": true,
+                        "label": "🗑️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "pin",
+                        "isCorrect": false,
+                        "label": "📍"
+                    },
+                    {
+                        "id": 3,
+                        "value": "tin",
+                        "isCorrect": false,
+                        "label": "🥫"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/bin.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "word_fin",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_fin": {
+            "id": "word_fin",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read it: fin",
+            "templateData": {
+                "question": "Which word is 'fin'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "fin",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "fit",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "fan",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/fin.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "You Win!",
+            "templateData": {
+                "congratsMessage": "You know the 'in' family!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

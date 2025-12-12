@@ -1,0 +1,169 @@
+{
+    "sessionId": "math-G1-U1-S6-review-game",
+    "metadata": {
+        "title": "Math Dash",
+        "topic": "math",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 200,
+        "passingScore": 140,
+        "pedagogicalRationale": "Fluency practice for addition and subtraction facts.",
+        "instructionalGoal": "Fluency: Quick recall of facts.",
+        "targetSkills": [
+            "fluency",
+            "operations"
+        ],
+        "prerequisites": [
+            "math-G1-U1-S5-word-problems"
+        ],
+        "learningObjectives": [
+            "Rapidly solve + and - problems"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Math Dash",
+            "templateData": {
+                "text": "Answer fast! Plus and Minus!",
+                "audioUrl": "https://example.com/audio/math-G1-U1-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "q1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "q1": {
+            "id": "q1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "4 + 4",
+            "templateData": {
+                "question": "4 + 4?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "8",
+                        "isCorrect": true,
+                        "label": "8"
+                    },
+                    {
+                        "id": 2,
+                        "value": "6",
+                        "isCorrect": false,
+                        "label": "6"
+                    },
+                    {
+                        "id": 3,
+                        "value": "9",
+                        "isCorrect": false,
+                        "label": "9"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-plus.riv",
+                "timerSeconds": 10,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "q2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "q2": {
+            "id": "q2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "9 - 2",
+            "templateData": {
+                "question": "9 - 2?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "7",
+                        "isCorrect": true,
+                        "label": "7"
+                    },
+                    {
+                        "id": 2,
+                        "value": "6",
+                        "isCorrect": false,
+                        "label": "6"
+                    },
+                    {
+                        "id": 3,
+                        "value": "8",
+                        "isCorrect": false,
+                        "label": "8"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-minus.riv",
+                "timerSeconds": 10,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "q3",
+                    "condition": "always"
+                }
+            ]
+        },
+        "q3": {
+            "id": "q3",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "10 + 10",
+            "templateData": {
+                "question": "10 + 10?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "20",
+                        "isCorrect": true,
+                        "label": "20"
+                    },
+                    {
+                        "id": 2,
+                        "value": "100",
+                        "isCorrect": false,
+                        "label": "100"
+                    },
+                    {
+                        "id": 3,
+                        "value": "15",
+                        "isCorrect": false,
+                        "label": "15"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-plus.riv",
+                "timerSeconds": 10,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "So Fast!",
+            "templateData": {
+                "congratsMessage": "Math Dash Champion!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

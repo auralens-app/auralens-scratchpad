@@ -1,0 +1,126 @@
+{
+    "sessionId": "reading-L5-U1-S6-sentences",
+    "metadata": {
+        "title": "Reading Sentences: AR",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Contextualizing 'ar' words.",
+        "instructionalGoal": "Fluency: Read sentences with Bossy R (ar).",
+        "targetSkills": [
+            "reading-comprehension",
+            "fluency",
+            "r-controlled"
+        ],
+        "prerequisites": [
+            "reading-L5-U1-S5-spelling"
+        ],
+        "learningObjectives": [
+            "Read sentences like 'The car is far'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Sentence Time",
+            "templateData": {
+                "text": "Read about the car and the star.",
+                "audioUrl": "https://example.com/audio/L5-U1-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_1": {
+            "id": "read_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Far Car",
+            "templateData": {
+                "question": "Read: 'The car is far.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "The car is far.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "The cat is fat.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "The care is fair.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/car-far.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_2": {
+            "id": "read_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Dark Park",
+            "templateData": {
+                "question": "Read: 'It is dark in the park.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "It is dark in the park.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "It is duck in the peck.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "It is back in the pack.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/dark-park.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "You Read It!",
+            "templateData": {
+                "congratsMessage": "You read Bossy R words!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

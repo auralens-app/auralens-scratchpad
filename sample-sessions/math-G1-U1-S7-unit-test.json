@@ -1,0 +1,168 @@
+{
+    "sessionId": "math-G1-U1-S7-unit-test",
+    "metadata": {
+        "title": "Operations Test",
+        "topic": "math",
+        "difficulty": "intermediate",
+        "estimatedDuration": 600,
+        "maxScore": 300,
+        "passingScore": 200,
+        "pedagogicalRationale": "Assessment of addition and subtraction within 20.",
+        "instructionalGoal": "Assessment: Mastery of simple operations.",
+        "targetSkills": [
+            "mastery-operations"
+        ],
+        "prerequisites": [
+            "math-G1-U1-S6-review-game"
+        ],
+        "learningObjectives": [
+            "Demonstrate addition/subtraction skill"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Unit 1 Test",
+            "templateData": {
+                "text": "Show your addition and subtraction skills!",
+                "audioUrl": "https://example.com/audio/math-G1-U1-S7-intro.mp3",
+                "duration": 45,
+                "awardScoreForCompletion": 30
+            },
+            "transitions": [
+                {
+                    "to": "q1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "q1": {
+            "id": "q1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "6 + 3",
+            "templateData": {
+                "question": "What is 6 + 3?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "9",
+                        "isCorrect": true,
+                        "label": "9"
+                    },
+                    {
+                        "id": 2,
+                        "value": "8",
+                        "isCorrect": false,
+                        "label": "8"
+                    },
+                    {
+                        "id": 3,
+                        "value": "7",
+                        "isCorrect": false,
+                        "label": "7"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-plus.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "q2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "q2": {
+            "id": "q2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "18 - 8",
+            "templateData": {
+                "question": "What is 18 - 8?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "10",
+                        "isCorrect": true,
+                        "label": "10"
+                    },
+                    {
+                        "id": 2,
+                        "value": "8",
+                        "isCorrect": false,
+                        "label": "8"
+                    },
+                    {
+                        "id": 3,
+                        "value": "18",
+                        "isCorrect": false,
+                        "label": "18"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-minus.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "q3",
+                    "condition": "always"
+                }
+            ]
+        },
+        "q3": {
+            "id": "q3",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Problem",
+            "templateData": {
+                "question": "I have 5 cats. 2 run away. How many stay?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "3",
+                        "isCorrect": true,
+                        "label": "3"
+                    },
+                    {
+                        "id": 2,
+                        "value": "7",
+                        "isCorrect": false,
+                        "label": "7"
+                    },
+                    {
+                        "id": 3,
+                        "value": "2",
+                        "isCorrect": false,
+                        "label": "2"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-story-cat.riv",
+                "timerSeconds": 40,
+                "scoreIfCorrect": 90,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Operations Master!",
+            "templateData": {
+                "congratsMessage": "You mastered addition and subtraction!",
+                "showFinalScore": true,
+                "showPathTaken": true,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

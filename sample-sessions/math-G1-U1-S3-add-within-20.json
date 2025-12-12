@@ -1,0 +1,170 @@
+{
+    "sessionId": "math-G1-U1-S3-add-within-20",
+    "metadata": {
+        "title": "Adding to 20",
+        "topic": "math",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Extending addition to sums up to 20.",
+        "instructionalGoal": "Operations: Add numbers with sum up to 20.",
+        "targetSkills": [
+            "addition",
+            "operations"
+        ],
+        "prerequisites": [
+            "math-G1-U1-S2-sub-within-10"
+        ],
+        "learningObjectives": [
+            "Solve 10 + 5",
+            "Solve 12 + 4"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Adding More",
+            "templateData": {
+                "text": "Let's add bigger numbers! 10 plus 2 is 12.",
+                "audioUrl": "https://example.com/audio/math-G1-U1-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "add_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "add_1": {
+            "id": "add_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "10 + 2",
+            "templateData": {
+                "question": "What is 10 + 2?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "12",
+                        "isCorrect": true,
+                        "label": "12"
+                    },
+                    {
+                        "id": 2,
+                        "value": "20",
+                        "isCorrect": false,
+                        "label": "20"
+                    },
+                    {
+                        "id": 3,
+                        "value": "11",
+                        "isCorrect": false,
+                        "label": "11"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-plus.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "add_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "add_2": {
+            "id": "add_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "15 + 3",
+            "templateData": {
+                "question": "What is 15 + 3?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "18",
+                        "isCorrect": true,
+                        "label": "18"
+                    },
+                    {
+                        "id": 2,
+                        "value": "17",
+                        "isCorrect": false,
+                        "label": "17"
+                    },
+                    {
+                        "id": 3,
+                        "value": "19",
+                        "isCorrect": false,
+                        "label": "19"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-plus.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "add_3",
+                    "condition": "always"
+                }
+            ]
+        },
+        "add_3": {
+            "id": "add_3",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "19 + 1",
+            "templateData": {
+                "question": "What is 19 + 1?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "20",
+                        "isCorrect": true,
+                        "label": "20"
+                    },
+                    {
+                        "id": 2,
+                        "value": "19",
+                        "isCorrect": false,
+                        "label": "19"
+                    },
+                    {
+                        "id": 3,
+                        "value": "21",
+                        "isCorrect": false,
+                        "label": "21"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-plus.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Big Numbers!",
+            "templateData": {
+                "congratsMessage": "You can add up to 20!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

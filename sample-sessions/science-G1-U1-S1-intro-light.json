@@ -1,0 +1,132 @@
+{
+    "sessionId": "science-G1-U1-S1-intro-light",
+    "metadata": {
+        "title": "What is Light?",
+        "topic": "science",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Understanding that we need light to see.",
+        "instructionalGoal": "Concept: Light allows vision.",
+        "targetSkills": [
+            "observation",
+            "light"
+        ],
+        "prerequisites": [
+            "science-K-U1-S7-unit-test"
+        ],
+        "learningObjectives": [
+            "Understand we need light to see",
+            "Identify dark vs light"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Let There Be Light",
+            "templateData": {
+                "text": "Can you see in the dark? No! We need light to see things.",
+                "audioUrl": "https://example.com/audio/science-G1-U1-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "dark_room",
+                    "condition": "always"
+                }
+            ]
+        },
+        "dark_room": {
+            "id": "dark_room",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Dark Room",
+            "templateData": {
+                "question": "Imagine a room with no windows and lights off. Can you see?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "no",
+                        "isCorrect": true,
+                        "label": "No"
+                    },
+                    {
+                        "id": 2,
+                        "value": "yes",
+                        "isCorrect": false,
+                        "label": "Yes"
+                    },
+                    {
+                        "id": 3,
+                        "value": "maybe",
+                        "isCorrect": false,
+                        "label": "Maybe"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/science-dark-room.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "light_helps",
+                    "condition": "always"
+                }
+            ]
+        },
+        "light_helps": {
+            "id": "light_helps",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "What gives light?",
+            "templateData": {
+                "question": "Which one gives us light to see?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "sun",
+                        "isCorrect": true,
+                        "label": "☀️ Sun"
+                    },
+                    {
+                        "id": 2,
+                        "value": "rock",
+                        "isCorrect": false,
+                        "label": "🪨 Rock"
+                    },
+                    {
+                        "id": 3,
+                        "value": "chair",
+                        "isCorrect": false,
+                        "label": "🪑 Chair"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/science-sun.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Bright Idea!",
+            "templateData": {
+                "congratsMessage": "You found the light!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

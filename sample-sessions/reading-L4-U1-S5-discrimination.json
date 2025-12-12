@@ -1,0 +1,126 @@
+{
+    "sessionId": "reading-L4-U1-S5-discrimination",
+    "metadata": {
+        "title": "AI vs AY",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Teaching the positioning rule: 'ai' in the middle, 'ay' at the end. Spelling focus.",
+        "instructionalGoal": "Orthography: Choose between ai and ay.",
+        "targetSkills": [
+            "vowel-teams",
+            "spelling"
+        ],
+        "prerequisites": [
+            "reading-L4-U1-S4-family-ay"
+        ],
+        "learningObjectives": [
+            "Use 'ai' for middle sounds (rain)",
+            "Use 'ay' for end sounds (play)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Middle or End?",
+            "templateData": {
+                "text": "If you hear A in the middle, use AI. At the end, use AY.",
+                "audioUrl": "https://example.com/audio/L4-U1-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "quiz_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_1": {
+            "id": "quiz_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: Rain",
+            "templateData": {
+                "question": "Is it 'rain' or 'rayn'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "rain",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "rayn",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "ran",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/rain.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "quiz_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_2": {
+            "id": "quiz_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: Play",
+            "templateData": {
+                "question": "Is it 'plai' or 'play'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "play",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "plai",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "plae",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/play.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Good Spelling!",
+            "templateData": {
+                "congratsMessage": "You know the rule!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

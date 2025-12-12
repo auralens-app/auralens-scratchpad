@@ -1,0 +1,168 @@
+{
+    "sessionId": "math-K-U1-S1-counting-1-5",
+    "metadata": {
+        "title": "Counting 1 to 5",
+        "topic": "math",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Introduction to numbers 1 through 5 using visual aids.",
+        "instructionalGoal": "Number Sense: Recognize and name numbers 1-5.",
+        "targetSkills": [
+            "counting",
+            "number-recognition"
+        ],
+        "prerequisites": [],
+        "learningObjectives": [
+            "Count objects up to 5",
+            "Identify the numeral for a given quantity"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Let's Count!",
+            "templateData": {
+                "text": "One, Two, Three, Four, Five! Let's count some fingers.",
+                "audioUrl": "https://example.com/audio/math-K-U1-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "count_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "count_1": {
+            "id": "count_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "One or Two?",
+            "templateData": {
+                "question": "How many fingers? (Show 1)",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "1",
+                        "isCorrect": true,
+                        "label": "1️⃣"
+                    },
+                    {
+                        "id": 2,
+                        "value": "2",
+                        "isCorrect": false,
+                        "label": "2️⃣"
+                    },
+                    {
+                        "id": 3,
+                        "value": "3",
+                        "isCorrect": false,
+                        "label": "3️⃣"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-1.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "count_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "count_2": {
+            "id": "count_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Three or Four?",
+            "templateData": {
+                "question": "How many fingers? (Show 3)",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "3",
+                        "isCorrect": true,
+                        "label": "3️⃣"
+                    },
+                    {
+                        "id": 2,
+                        "value": "4",
+                        "isCorrect": false,
+                        "label": "4️⃣"
+                    },
+                    {
+                        "id": 3,
+                        "value": "5",
+                        "isCorrect": false,
+                        "label": "5️⃣"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-3.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "count_3",
+                    "condition": "always"
+                }
+            ]
+        },
+        "count_3": {
+            "id": "count_3",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Five?",
+            "templateData": {
+                "question": "How many fingers? (Show 5)",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "5",
+                        "isCorrect": true,
+                        "label": "5️⃣"
+                    },
+                    {
+                        "id": 2,
+                        "value": "2",
+                        "isCorrect": false,
+                        "label": "2️⃣"
+                    },
+                    {
+                        "id": 3,
+                        "value": "4",
+                        "isCorrect": false,
+                        "label": "4️⃣"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-5.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "High Five!",
+            "templateData": {
+                "congratsMessage": "You can count to 5!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

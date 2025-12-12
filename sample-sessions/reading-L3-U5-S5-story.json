@@ -1,0 +1,130 @@
+{
+    "sessionId": "reading-L3-U5-S5-story",
+    "metadata": {
+        "title": "Story: The Huge Cake",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Reading controlled text with mixed CVCe words. Target words: huge, cake, Mike, home, ate.",
+        "instructionalGoal": "Reading Comprehension: Read a story with mixed CVCe words.",
+        "targetSkills": [
+            "reading-comprehension",
+            "fluency",
+            "cvce"
+        ],
+        "prerequisites": [
+            "reading-L3-U5-S4-mixed-spelling"
+        ],
+        "learningObjectives": [
+            "Read a short story with CVCe words",
+            "Answer comprehension questions"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Story Time",
+            "templateData": {
+                "text": "Mike has a surprise! Let's read about it.",
+                "audioUrl": "https://example.com/audio/L3-U5-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "page_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "page_1": {
+            "id": "page_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Page 1",
+            "templateData": {
+                "question": "Read: 'Mike made a huge cake at home.' What did Mike make?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "A huge cake",
+                        "isCorrect": true,
+                        "label": "🎂"
+                    },
+                    {
+                        "id": 2,
+                        "value": "A huge snake",
+                        "isCorrect": false,
+                        "label": "🐍"
+                    },
+                    {
+                        "id": 3,
+                        "value": "A red kite",
+                        "isCorrect": false,
+                        "label": "🪁"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/mike-cake.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "page_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "page_2": {
+            "id": "page_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Page 2",
+            "templateData": {
+                "question": "Read: 'He ate five bites. Yum!' How much did he eat?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "Five bites",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "Nine bites",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "One bite",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/story-bites.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "The End!",
+            "templateData": {
+                "congratsMessage": "Yum! That was a good story.",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

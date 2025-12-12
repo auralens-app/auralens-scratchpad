@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L5-U5-S5-discrimination",
+    "metadata": {
+        "title": "AW or OO?",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Distinguishing between /aw/ and /oo/. Ensuring students don't confuse the two dominant vowel sounds of this unit.",
+        "instructionalGoal": "Discrimination: Switch between /aw/ and /oo/.",
+        "targetSkills": [
+            "complex-vowels",
+            "discrimination"
+        ],
+        "prerequisites": [
+            "reading-L5-U5-S4-family-oon-ook"
+        ],
+        "learningObjectives": [
+            "Distinguish 'saw' vs 'zoo'",
+            "Distinguish 'paw' vs 'poo' (polite version!)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Mix it Up",
+            "templateData": {
+                "text": "AW or OO? Listen carefully!",
+                "audioUrl": "https://example.com/audio/L5-U5-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "pair_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "pair_1": {
+            "id": "pair_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Saw vs Zoo",
+            "templateData": {
+                "question": "Which word is 'zoo'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "zoo",
+                        "isCorrect": true,
+                        "label": "🦁"
+                    },
+                    {
+                        "id": 2,
+                        "value": "saw",
+                        "isCorrect": false,
+                        "label": "🪚"
+                    },
+                    {
+                        "id": 3,
+                        "value": "so",
+                        "isCorrect": false,
+                        "label": "🤷"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/zoo.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "pair_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "pair_2": {
+            "id": "pair_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Law vs Loose",
+            "templateData": {
+                "question": "Which word is 'law'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "law",
+                        "isCorrect": true,
+                        "label": "⚖️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "loose",
+                        "isCorrect": false,
+                        "label": "👟"
+                    },
+                    {
+                        "id": 3,
+                        "value": "low",
+                        "isCorrect": false,
+                        "label": "⬇️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/law.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Good Ears!",
+            "templateData": {
+                "congratsMessage": "You can hear /aw/ and /oo/!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

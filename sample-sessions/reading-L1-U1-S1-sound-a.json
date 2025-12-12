@@ -1,0 +1,165 @@
+{
+    "sessionId": "reading-L1-U1-S1-sound-a",
+    "metadata": {
+        "title": "Short 'a' Sound",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 180,
+        "maxScore": 100,
+        "passingScore": 60,
+        "learningObjectives": [
+            "Recognize the short 'a' sound",
+            "Identify words starting with 'a'"
+        ],
+        "pedagogicalRationale": "Teaching the short 'a' sound first provides a high-frequency vowel anchor. It is distinct and allows for immediate construction of simple VC and CVC words when combined with consonants.",
+        "instructionalGoal": "Phoneme Isolation: Isolate and recognize the initial and medial /a/ sound.",
+        "targetSkills": [
+            "phoneme-isolation",
+            "sound-recognition-a"
+        ],
+        "prerequisites": []
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Meet Letter A",
+            "templateData": {
+                "text": "This is the letter A. It makes the sound /a/ like in apple. /a/ /a/ apple.",
+                "audioUrl": "https://example.com/audio/L1-U1-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_1": {
+            "id": "practice_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find the 'a' sound",
+            "templateData": {
+                "question": "Which picture starts with the /a/ sound?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "apple",
+                        "isCorrect": true,
+                        "label": "🍎"
+                    },
+                    {
+                        "id": 2,
+                        "value": "ball",
+                        "isCorrect": false,
+                        "label": "⚽"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cat",
+                        "isCorrect": false,
+                        "label": "🐱"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/apple.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_2": {
+            "id": "practice_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Listen for 'a'",
+            "templateData": {
+                "question": "Which word has the /a/ sound in the middle?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "cat",
+                        "isCorrect": true,
+                        "label": "🐱"
+                    },
+                    {
+                        "id": 2,
+                        "value": "dog",
+                        "isCorrect": false,
+                        "label": "🐶"
+                    },
+                    {
+                        "id": 3,
+                        "value": "pig",
+                        "isCorrect": false,
+                        "label": "🐷"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/cat.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_3",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_3": {
+            "id": "practice_3",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Match the Sound",
+            "templateData": {
+                "question": "What sound does the letter A make?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "/a/ as in ant",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "/b/ as in bat",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "/c/ as in cup",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/ant.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Great Job!",
+            "templateData": {
+                "congratsMessage": "You learned the /a/ sound!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

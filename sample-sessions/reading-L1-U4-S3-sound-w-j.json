@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L1-U4-S3-sound-w-j",
+    "metadata": {
+        "title": "Sounds 'w' and 'j'",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 180,
+        "maxScore": 100,
+        "passingScore": 60,
+        "pedagogicalRationale": "Glides 'w' and affricate 'j' complete the core consonant set needed for many beginner books.",
+        "instructionalGoal": "Phoneme Identification: Verify recognition of /w/ and /j/.",
+        "targetSkills": [
+            "phoneme-identification",
+            "sound-recognition-w",
+            "sound-recognition-j"
+        ],
+        "prerequisites": [
+            "sound-recognition-l"
+        ],
+        "learningObjectives": [
+            "Recognize the /w/ sound",
+            "Recognize the /j/ sound"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "W and J",
+            "templateData": {
+                "text": "W is for win, /w/ /w/ win. J is for jump, /j/ /j/ jump!",
+                "audioUrl": "https://example.com/audio/L1-U4-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_w",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_w": {
+            "id": "practice_w",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'w'",
+            "templateData": {
+                "question": "Which picture starts with /w/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "web",
+                        "isCorrect": true,
+                        "label": "🕸️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "bed",
+                        "isCorrect": false,
+                        "label": "🛏️"
+                    },
+                    {
+                        "id": 3,
+                        "value": "dog",
+                        "isCorrect": false,
+                        "label": "🐶"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/web.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_j",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_j": {
+            "id": "practice_j",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'j'",
+            "templateData": {
+                "question": "Which one starts with /j/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "jet",
+                        "isCorrect": true,
+                        "label": "✈️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "net",
+                        "isCorrect": false,
+                        "label": "🥅"
+                    },
+                    {
+                        "id": 3,
+                        "value": "yacht",
+                        "isCorrect": false,
+                        "label": "🛥️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/jet.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Wow!",
+            "templateData": {
+                "congratsMessage": "W and J are done!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

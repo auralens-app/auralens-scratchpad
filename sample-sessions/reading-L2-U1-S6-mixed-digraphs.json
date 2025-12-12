@@ -1,0 +1,162 @@
+{
+    "sessionId": "reading-L2-U1-S6-mixed-digraphs",
+    "metadata": {
+        "title": "Mixed Digraphs",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Interleaving practice of all introduced digraphs (sh, ch, th, wh, ck) strengthens retention and discrimination skills.",
+        "instructionalGoal": "Fluency: Quickly identify and decode mixed digraphs.",
+        "targetSkills": [
+            "digraphs",
+            "decoding",
+            "fluency"
+        ],
+        "prerequisites": [
+            "reading-L2-U1-S5-digraph-ck"
+        ],
+        "learningObjectives": [
+            "Read mixed digraph words",
+            "Sort words by digraph"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Digraph Party",
+            "templateData": {
+                "text": "The H brothers and CK are having a party! Let's read with all of them.",
+                "audioUrl": "https://example.com/audio/L2-U1-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "sort_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sort_1": {
+            "id": "sort_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Sort it: Shop",
+            "templateData": {
+                "question": "Which digraph is in 'shop'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "sh",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "ch",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "th",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/shop.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "sort_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sort_2": {
+            "id": "sort_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Sort it: Which",
+            "templateData": {
+                "question": "Which digraph is in 'which'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "wh",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "th",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "sh",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/which.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_sentence",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_sentence": {
+            "id": "read_sentence",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Sentence Reading",
+            "templateData": {
+                "question": "Read: 'The duck is on the ship.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "The duck is on the ship.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "The buck is on the shop.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "The luck is on the sheep.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/duck-ship.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 50,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Party Time!",
+            "templateData": {
+                "congratsMessage": "You rocked the Digraph Party!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L2-U4-S2-blends-sm-sn",
+    "metadata": {
+        "title": "Blends 'sm' and 'sn'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "'sm' and 'sn' blend 's' with nasals. These are distinct and common clusters.",
+        "instructionalGoal": "Blending: Decode initial S-blends /sm/ and /sn/.",
+        "targetSkills": [
+            "blends",
+            "s-blends"
+        ],
+        "prerequisites": [
+            "reading-L2-U4-S1-blends-sc-sk"
+        ],
+        "learningObjectives": [
+            "Blend 's' and 'm' (smile, smell)",
+            "Blend 's' and 'n' (snap, snip)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Smiling SM and Snapping SN",
+            "templateData": {
+                "text": "S and M smile! /sm/. S and N snap! /sn/.",
+                "audioUrl": "https://example.com/audio/L2-U4-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_sm",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_sm": {
+            "id": "practice_sm",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'sm'",
+            "templateData": {
+                "question": "Which word starts with /sm/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "smell",
+                        "isCorrect": true,
+                        "label": "👃"
+                    },
+                    {
+                        "id": 2,
+                        "value": "spell",
+                        "isCorrect": false,
+                        "label": "✍️"
+                    },
+                    {
+                        "id": 3,
+                        "value": "sell",
+                        "isCorrect": false,
+                        "label": "💰"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/smell.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_sn",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_sn": {
+            "id": "practice_sn",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'sn'",
+            "templateData": {
+                "question": "Which word starts with /sn/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "snap",
+                        "isCorrect": true,
+                        "label": "🫰"
+                    },
+                    {
+                        "id": 2,
+                        "value": "slap",
+                        "isCorrect": false,
+                        "label": "👋"
+                    },
+                    {
+                        "id": 3,
+                        "value": "sap",
+                        "isCorrect": false,
+                        "label": "🌲"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/snap.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Smiley!",
+            "templateData": {
+                "congratsMessage": "SM and SN mastered!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

@@ -1,0 +1,128 @@
+{
+    "sessionId": "reading-L3-U1-S7-review",
+    "metadata": {
+        "title": "Unit 1 Review: Long A",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 360,
+        "maxScore": 200,
+        "passingScore": 140,
+        "pedagogicalRationale": "Cumulative review of all Long A concepts (ake, ame, ate, ade, ape). Mastery check.",
+        "instructionalGoal": "Mastery: Demonstrate retained knowledge of Long A.",
+        "targetSkills": [
+            "mastery-unit-1",
+            "fluency"
+        ],
+        "prerequisites": [
+            "reading-L3-U1-S6-sentences"
+        ],
+        "learningObjectives": [
+            "Confirm mastery of 'a_e' rule"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Long A Master",
+            "templateData": {
+                "text": "Time to show your magic! Let's review Long A.",
+                "audioUrl": "https://example.com/audio/L3-U1-S7-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "quiz_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_1": {
+            "id": "quiz_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Match",
+            "templateData": {
+                "question": "Which picture is a 'snake'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "snake",
+                        "isCorrect": true,
+                        "label": "🐍"
+                    },
+                    {
+                        "id": 2,
+                        "value": "snack",
+                        "isCorrect": false,
+                        "label": "🥨"
+                    },
+                    {
+                        "id": 3,
+                        "value": "sack",
+                        "isCorrect": false,
+                        "label": "💰"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/snake.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "quiz_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_2": {
+            "id": "quiz_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spelling",
+            "templateData": {
+                "question": "Spell 'gate'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "gate",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "gat",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "gait",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/gate.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Unit 1 Complete!",
+            "templateData": {
+                "congratsMessage": "You mastered Long A! On to Long I!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

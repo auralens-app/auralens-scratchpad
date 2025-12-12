@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L3-U4-S3-family-ube-une",
+    "metadata": {
+        "title": "Families 'ube' & 'une'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "Mixing 'ube' (cube, tube) and 'une' (tune, June, dune).",
+        "instructionalGoal": "Decoding: Read words in 'ube' and 'une' families.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L3-U4-S2-family-ute"
+        ],
+        "learningObjectives": [
+            "Read 'ube' words (cube, tube)",
+            "Read 'une' words (dune, tune)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Tube and Tune",
+            "templateData": {
+                "text": "A cube, a tube, and a tune!",
+                "audioUrl": "https://example.com/audio/L3-U4-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_cube",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_cube": {
+            "id": "read_cube",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: cube",
+            "templateData": {
+                "question": "Which picture is a 'cube'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "cube",
+                        "isCorrect": true,
+                        "label": "🧊"
+                    },
+                    {
+                        "id": 2,
+                        "value": "club",
+                        "isCorrect": false,
+                        "label": "♣️"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cap",
+                        "isCorrect": false,
+                        "label": "🧢"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/cube.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_tune",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_tune": {
+            "id": "read_tune",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: tune",
+            "templateData": {
+                "question": "Read: 'tune'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "tune",
+                        "isCorrect": true,
+                        "label": "🎵"
+                    },
+                    {
+                        "id": 2,
+                        "value": "ton",
+                        "isCorrect": false,
+                        "label": "⚖️"
+                    },
+                    {
+                        "id": 3,
+                        "value": "ten",
+                        "isCorrect": false,
+                        "label": "🔟"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/tune.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "In Tune!",
+            "templateData": {
+                "congratsMessage": "You know your U's!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

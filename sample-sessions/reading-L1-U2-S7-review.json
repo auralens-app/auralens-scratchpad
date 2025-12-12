@@ -1,0 +1,165 @@
+{
+    "sessionId": "reading-L1-U2-S7-review",
+    "metadata": {
+        "title": "Unit 2 Review: Short 'i' Party",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 360,
+        "maxScore": 200,
+        "passingScore": 140,
+        "learningObjectives": [
+            "Review all Unit 2 concepts: /i/, /f/, /n/, /b/, /d/",
+            "Read mixed words from Unit 1 and Unit 2"
+        ],
+        "pedagogicalRationale": "This cumulative review integrates Unit 1 and Unit 2. Reading 'bat' vs 'bit' requires attention to the medial vowel, a critical step in mastering CVC reading.",
+        "instructionalGoal": "Mastery & Integration: Integrate new Unit 2 skills with Unit 1 knowledge.",
+        "targetSkills": [
+            "fluency",
+            "mastery-unit-2",
+            "vowel-discrimination"
+        ],
+        "prerequisites": [
+            "word-family-in"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Unit 2 Party!",
+            "templateData": {
+                "text": "You finished Unit 2! Let's mix it up with all our friends. Cat, Pig, Bat, and Fish!",
+                "audioUrl": "https://example.com/audio/L1-U2-S7-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "vowel_check",
+                    "condition": "always"
+                }
+            ]
+        },
+        "vowel_check": {
+            "id": "vowel_check",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Vowel Check",
+            "templateData": {
+                "question": "I say 'pit'. What vowel do you hear?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "i",
+                        "isCorrect": true,
+                        "label": "i"
+                    },
+                    {
+                        "id": 2,
+                        "value": "a",
+                        "isCorrect": false,
+                        "label": "a"
+                    },
+                    {
+                        "id": 3,
+                        "value": "o",
+                        "isCorrect": false,
+                        "label": "o"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/pit.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "word_scramble",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_scramble": {
+            "id": "word_scramble",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Mix",
+            "templateData": {
+                "question": "Which word is 'fan'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "fan",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "fin",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "pan",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/fan.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 50,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "sentence_read",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sentence_read": {
+            "id": "sentence_read",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Sentence Reading",
+            "templateData": {
+                "question": "Read: 'The cat sat in the bin.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "The cat sat in the bin.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "The bat sat in the tin.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "The cat sat on the mat.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/cat-in-bin.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 50,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Unit 2 Mastered!",
+            "templateData": {
+                "congratsMessage": "You master Short 'a' AND Short 'i'! Wow!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

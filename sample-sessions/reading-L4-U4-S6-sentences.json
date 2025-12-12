@@ -1,0 +1,126 @@
+{
+    "sessionId": "reading-L4-U4-S6-sentences",
+    "metadata": {
+        "title": "Reading Sentences: I & U",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Contextualizing light/pie/blue/new words.",
+        "instructionalGoal": "Fluency: Read sentences with Long I and U teams.",
+        "targetSkills": [
+            "reading-comprehension",
+            "fluency",
+            "vowel-teams"
+        ],
+        "prerequisites": [
+            "reading-L4-U4-S5-mixed-practice"
+        ],
+        "learningObjectives": [
+            "Read sentences like 'The night is blue'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Sentence Time",
+            "templateData": {
+                "text": "Read about the moon at night.",
+                "audioUrl": "https://example.com/audio/L4-U4-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_1": {
+            "id": "read_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Bright Light",
+            "templateData": {
+                "question": "Read: 'The light is bright at night.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "The light is bright at night.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "The lit is bit at nit.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "The late is bate at nate.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/night-light.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_2": {
+            "id": "read_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Blue Glue",
+            "templateData": {
+                "question": "Read: 'The new glue is blue.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "The new glue is blue.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "The now glow is blow.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "The new glee is bee.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/blue-glue.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "You Read It!",
+            "templateData": {
+                "congratsMessage": "You read them all.",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

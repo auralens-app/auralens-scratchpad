@@ -1,0 +1,127 @@
+{
+    "sessionId": "reading-L3-U5-S1-mix-a-i",
+    "metadata": {
+        "title": "Mix: Long A & I",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Reviewing and discriminating between Long A (cake) and Long I (kite).",
+        "instructionalGoal": "Discrimination: Distinguish a_e and i_e words.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "discrimination"
+        ],
+        "prerequisites": [
+            "reading-L3-U4-S7-review"
+        ],
+        "learningObjectives": [
+            "Sort words into 'a_e' and 'i_e' groups",
+            "Read mixed a_e/i_e words"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "A vs I Mix",
+            "templateData": {
+                "text": "Let's mix Short A and Short I! Cake or Kite?",
+                "audioUrl": "https://example.com/audio/L3-U5-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "sort_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sort_1": {
+            "id": "sort_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Sort: Lake",
+            "templateData": {
+                "question": "Does 'lake' have Long A or I?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "Long A",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "Long I",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "Short A",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/lake.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "sort_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sort_2": {
+            "id": "sort_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Sort: Nine",
+            "templateData": {
+                "question": "Does 'nine' have Long A or I?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "Long I",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "Long A",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "Short I",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/nine.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Good Sorting!",
+            "templateData": {
+                "congratsMessage": "You sorted A and I!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

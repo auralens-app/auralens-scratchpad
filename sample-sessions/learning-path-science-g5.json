@@ -1,0 +1,71 @@
+{
+    "pathId": "learning-path-science-g5",
+    "title": "Science G5: Matter & Universe",
+    "topic": "science",
+    "category": "Science",
+    "difficulty": "advanced",
+    "description": "Explore the particle nature of matter, energy flow in ecosystems, and Earth's place in the universe.",
+    "targetAudience": "Grade 5",
+    "educationalContext": {
+        "curriculumGoal": "Microscopic matter and macroscopic systems.",
+        "pedagogicalApproach": "Scale and proportion reasoning.",
+        "targetAudience": "Grade 5",
+        "learningOutcome": "Model particles, trace energy flow, describe gravity."
+    },
+    "modules": [
+        {
+            "moduleId": "science-G5-U1-S1-matter-small",
+            "order": 1,
+            "isMandatory": true,
+            "prerequisites": []
+        },
+        {
+            "moduleId": "science-G5-U1-S2-properties-matter",
+            "order": 2,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G5-U1-S1-matter-small"
+            ]
+        },
+        {
+            "moduleId": "science-G5-U1-S3-mixing-substances",
+            "order": 3,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G5-U1-S2-properties-matter"
+            ]
+        },
+        {
+            "moduleId": "science-G5-U1-S4-conservation-matter",
+            "order": 4,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G5-U1-S3-mixing-substances"
+            ]
+        },
+        {
+            "moduleId": "science-G5-U1-S5-mystery-powder",
+            "order": 5,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G5-U1-S4-conservation-matter"
+            ]
+        },
+        {
+            "moduleId": "science-G5-U1-S6-review-game",
+            "order": 6,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G5-U1-S5-mystery-powder"
+            ]
+        },
+        {
+            "moduleId": "science-G5-U1-S7-unit-test",
+            "order": 7,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G5-U1-S6-review-game"
+            ]
+        }
+    ]
+}

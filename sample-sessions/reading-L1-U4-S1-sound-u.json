@@ -1,0 +1,94 @@
+{
+    "sessionId": "reading-L1-U4-S1-sound-u",
+    "metadata": {
+        "title": "Short 'u' Sound",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 180,
+        "maxScore": 100,
+        "passingScore": 60,
+        "pedagogicalRationale": "Short 'u' (/uh/) is often challenging but essential. Articulating it clearly helps prevent confusion with 'a' or 'o'.",
+        "instructionalGoal": "Phoneme Isolation: Recognize the /u/ sound.",
+        "targetSkills": [
+            "phoneme-isolation",
+            "sound-recognition-u"
+        ],
+        "prerequisites": [
+            "mastery-unit-3"
+        ],
+        "learningObjectives": [
+            "Recognize the short 'u' sound",
+            "Identify words starting with 'u'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Letter U",
+            "templateData": {
+                "text": "This is U. It says /u/ like up. Point UP! /u/ /u/ up.",
+                "audioUrl": "https://example.com/audio/L1-U4-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_1": {
+            "id": "practice_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find /u/",
+            "templateData": {
+                "question": "Which one starts with /u/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "umbrella",
+                        "isCorrect": true,
+                        "label": "☂️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "apple",
+                        "isCorrect": false,
+                        "label": "🍎"
+                    },
+                    {
+                        "id": 3,
+                        "value": "igloo",
+                        "isCorrect": false,
+                        "label": "🏠"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/umbrella.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Thumbs Up!",
+            "templateData": {
+                "congratsMessage": "You know U!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

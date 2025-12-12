@@ -1,0 +1,168 @@
+{
+    "sessionId": "science-K-U1-S1-five-senses-intro",
+    "metadata": {
+        "title": "My Five Senses",
+        "topic": "science",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Introduction to the concept of sensing the world.",
+        "instructionalGoal": "Observation: Name the five senses.",
+        "targetSkills": [
+            "observation",
+            "five-senses"
+        ],
+        "prerequisites": [],
+        "learningObjectives": [
+            "Identify the five senses",
+            "Relate body parts to senses (eyes sees, ears hear)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Sensing the World",
+            "templateData": {
+                "text": "We use our body to learn about the world. Eyes see. Ears hear. Nose smells. Tongue tastes. Hands touch.",
+                "audioUrl": "https://example.com/audio/science-K-U1-S1-intro.mp3",
+                "duration": 40,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "sense_see",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sense_see": {
+            "id": "sense_see",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Seeing",
+            "templateData": {
+                "question": "What do we use to see?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "eyes",
+                        "isCorrect": true,
+                        "label": "👀 Eyes"
+                    },
+                    {
+                        "id": 2,
+                        "value": "ears",
+                        "isCorrect": false,
+                        "label": "👂 Ears"
+                    },
+                    {
+                        "id": 3,
+                        "value": "hand",
+                        "isCorrect": false,
+                        "label": "🖐️ Hand"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/science-eyes.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "sense_hear",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sense_hear": {
+            "id": "sense_hear",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Hearing",
+            "templateData": {
+                "question": "What do we use to hear music?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "ears",
+                        "isCorrect": true,
+                        "label": "👂 Ears"
+                    },
+                    {
+                        "id": 2,
+                        "value": "nose",
+                        "isCorrect": false,
+                        "label": "👃 Nose"
+                    },
+                    {
+                        "id": 3,
+                        "value": "mouth",
+                        "isCorrect": false,
+                        "label": "👄 Mouth"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/science-ears.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "sense_touch",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sense_touch": {
+            "id": "sense_touch",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Touching",
+            "templateData": {
+                "question": "What do we use to touch and feel?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "hand",
+                        "isCorrect": true,
+                        "label": "🖐️ Hands"
+                    },
+                    {
+                        "id": 2,
+                        "value": "eyes",
+                        "isCorrect": false,
+                        "label": "👀 Eyes"
+                    },
+                    {
+                        "id": 3,
+                        "value": "ear",
+                        "isCorrect": false,
+                        "label": "👂 Ear"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/science-hands.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Super Senses!",
+            "templateData": {
+                "congratsMessage": "You know your senses!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

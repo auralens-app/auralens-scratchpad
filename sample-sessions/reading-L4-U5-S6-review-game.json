@@ -1,0 +1,207 @@
+{
+    "sessionId": "reading-L4-U5-S6-review-game",
+    "metadata": {
+        "title": "Level 4 Review Game",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 200,
+        "passingScore": 140,
+        "pedagogicalRationale": "Fun, fast-paced review of Level 4 content before the final exam.",
+        "instructionalGoal": "Fluency: Rapid retrieval of vowel team words.",
+        "targetSkills": [
+            "fluency",
+            "vowel-teams"
+        ],
+        "prerequisites": [
+            "reading-L4-U5-S5-story"
+        ],
+        "learningObjectives": [
+            "Rapidly identify vowel team words"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Team Game",
+            "templateData": {
+                "text": "Go Team! Find the words fast.",
+                "audioUrl": "https://example.com/audio/L4-U5-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "game_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "game_1": {
+            "id": "game_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find Rain",
+            "templateData": {
+                "question": "Quick! Find 'rain'!",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "rain",
+                        "isCorrect": true,
+                        "label": "🌧️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "ran",
+                        "isCorrect": false,
+                        "label": "🏃"
+                    },
+                    {
+                        "id": 3,
+                        "value": "run",
+                        "isCorrect": false,
+                        "label": "👟"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/rain.riv",
+                "timerSeconds": 10,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "game_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "game_2": {
+            "id": "game_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find Sheep",
+            "templateData": {
+                "question": "Quick! Find 'sheep'!",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "sheep",
+                        "isCorrect": true,
+                        "label": "🐑"
+                    },
+                    {
+                        "id": 2,
+                        "value": "shop",
+                        "isCorrect": false,
+                        "label": "🛒"
+                    },
+                    {
+                        "id": 3,
+                        "value": "shape",
+                        "isCorrect": false,
+                        "label": "📐"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/sheep.riv",
+                "timerSeconds": 10,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "game_3",
+                    "condition": "always"
+                }
+            ]
+        },
+        "game_3": {
+            "id": "game_3",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find Boat",
+            "templateData": {
+                "question": "Quick! Find 'boat'!",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "boat",
+                        "isCorrect": true,
+                        "label": "⛵"
+                    },
+                    {
+                        "id": 2,
+                        "value": "bat",
+                        "isCorrect": false,
+                        "label": "🦇"
+                    },
+                    {
+                        "id": 3,
+                        "value": "boot",
+                        "isCorrect": false,
+                        "label": "👢"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/boat.riv",
+                "timerSeconds": 10,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "game_4",
+                    "condition": "always"
+                }
+            ]
+        },
+        "game_4": {
+            "id": "game_4",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find Night",
+            "templateData": {
+                "question": "Quick! Find 'night'!",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "night",
+                        "isCorrect": true,
+                        "label": "🌙"
+                    },
+                    {
+                        "id": 2,
+                        "value": "net",
+                        "isCorrect": false,
+                        "label": "🕸️"
+                    },
+                    {
+                        "id": 3,
+                        "value": "not",
+                        "isCorrect": false,
+                        "label": "🚫"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/night.riv",
+                "timerSeconds": 10,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "You are Fast!",
+            "templateData": {
+                "congratsMessage": "Vowel Team Champion!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

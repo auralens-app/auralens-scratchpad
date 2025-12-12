@@ -1,0 +1,71 @@
+{
+    "pathId": "learning-path-math-k",
+    "title": "Math K: Early Numbers",
+    "topic": "math",
+    "category": "Math",
+    "difficulty": "beginner",
+    "description": "Learn to count, recognize numbers, identifying shapes, and simple addition.",
+    "targetAudience": "Preschool and Kindergarten",
+    "educationalContext": {
+        "curriculumGoal": "Foundational number sense and geometry.",
+        "pedagogicalApproach": "Visual counting and shape recognition.",
+        "targetAudience": "Grade K",
+        "learningOutcome": "Count to 10, identify basic 2D shapes, compare groups."
+    },
+    "modules": [
+        {
+            "moduleId": "math-K-U1-S1-counting-1-5",
+            "order": 1,
+            "isMandatory": true,
+            "prerequisites": []
+        },
+        {
+            "moduleId": "math-K-U1-S2-counting-6-10",
+            "order": 2,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-K-U1-S1-counting-1-5"
+            ]
+        },
+        {
+            "moduleId": "math-K-U1-S3-recognize-numbers",
+            "order": 3,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-K-U1-S2-counting-6-10"
+            ]
+        },
+        {
+            "moduleId": "math-K-U1-S4-count-objects",
+            "order": 4,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-K-U1-S3-recognize-numbers"
+            ]
+        },
+        {
+            "moduleId": "math-K-U1-S5-writing-numbers",
+            "order": 5,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-K-U1-S4-count-objects"
+            ]
+        },
+        {
+            "moduleId": "math-K-U1-S6-review-game",
+            "order": 6,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-K-U1-S5-writing-numbers"
+            ]
+        },
+        {
+            "moduleId": "math-K-U1-S7-unit-test",
+            "order": 7,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-K-U1-S6-review-game"
+            ]
+        }
+    ]
+}

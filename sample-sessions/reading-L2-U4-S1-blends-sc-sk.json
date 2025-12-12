@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L2-U4-S1-blends-sc-sk",
+    "metadata": {
+        "title": "Blends 'sc' and 'sk'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "'s' blends are unique because 's' is a fricative that blends smoothly. 'sc' and 'sk' make the same sound /sk/. We introduce them together.",
+        "instructionalGoal": "Blending: Decode initial S-blends /sc/ and /sk/.",
+        "targetSkills": [
+            "blends",
+            "s-blends",
+            "decoding"
+        ],
+        "prerequisites": [
+            "reading-L2-U3-S7-review"
+        ],
+        "learningObjectives": [
+            "Blend 's' and 'c' (scan, scat)",
+            "Blend 's' and 'k' (skip, skin)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Sliding SC and SK",
+            "templateData": {
+                "text": "S-C and S-K make the same sound! /sk/ /sk/ scan. /sk/ /sk/ skip.",
+                "audioUrl": "https://example.com/audio/L2-U4-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_sc",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_sc": {
+            "id": "practice_sc",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'sc'",
+            "templateData": {
+                "question": "Which word starts with /sc/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "scan",
+                        "isCorrect": true,
+                        "label": "📄"
+                    },
+                    {
+                        "id": 2,
+                        "value": "can",
+                        "isCorrect": false,
+                        "label": "🥫"
+                    },
+                    {
+                        "id": 3,
+                        "value": "pan",
+                        "isCorrect": false,
+                        "label": "🍳"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/scan.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_sk",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_sk": {
+            "id": "practice_sk",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'sk'",
+            "templateData": {
+                "question": "Which word starts with /sk/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "skip",
+                        "isCorrect": true,
+                        "label": "🏃"
+                    },
+                    {
+                        "id": 2,
+                        "value": "sip",
+                        "isCorrect": false,
+                        "label": "🥤"
+                    },
+                    {
+                        "id": 3,
+                        "value": "tip",
+                        "isCorrect": false,
+                        "label": "💡"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/skip.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Super SK!",
+            "templateData": {
+                "congratsMessage": "SC and SK mastered!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

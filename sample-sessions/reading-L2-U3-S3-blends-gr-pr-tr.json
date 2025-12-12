@@ -1,0 +1,130 @@
+{
+    "sessionId": "reading-L2-U3-S3-blends-gr-pr-tr",
+    "metadata": {
+        "title": "Blends 'gr', 'pr', 'tr'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Grouping 'gr', 'pr', 'tr' covers the remaining stops. 'tr' often sounds like 'chr', requiring careful listening.",
+        "instructionalGoal": "Blending: Decode initial R-blends /gr/, /pr/, /tr/.",
+        "targetSkills": [
+            "blends",
+            "r-blends"
+        ],
+        "prerequisites": [
+            "reading-L2-U3-S2-blends-dr-fr"
+        ],
+        "learningObjectives": [
+            "Blend 'g' and 'r' (green, grass)",
+            "Blend 'p' and 'r' (prop, press)",
+            "Blend 't' and 'r' (truck, trip)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Rolling Rs",
+            "templateData": {
+                "text": "GR, PR, and TR. Let's roll! /gr/ grass. /pr/ prop. /tr/ truck.",
+                "audioUrl": "https://example.com/audio/L2-U3-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_gr",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_gr": {
+            "id": "practice_gr",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'gr'",
+            "templateData": {
+                "question": "Which word starts with /gr/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "grass",
+                        "isCorrect": true,
+                        "label": "🌿"
+                    },
+                    {
+                        "id": 2,
+                        "value": "glass",
+                        "isCorrect": false,
+                        "label": "🥃"
+                    },
+                    {
+                        "id": 3,
+                        "value": "gas",
+                        "isCorrect": false,
+                        "label": "⛽"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/grass.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_tr",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_tr": {
+            "id": "practice_tr",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'tr'",
+            "templateData": {
+                "question": "Which word is 'truck'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "truck",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "tuck",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "duck",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/truck.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Great Job!",
+            "templateData": {
+                "congratsMessage": "GR, PR, TR mastered!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

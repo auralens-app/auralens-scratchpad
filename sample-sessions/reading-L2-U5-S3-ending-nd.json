@@ -1,0 +1,128 @@
+{
+    "sessionId": "reading-L2-U5-S3-ending-nd",
+    "metadata": {
+        "title": "Ending Blend 'nd'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "'nd' is extremely common (and, hand). The nasal /n/ bleeds into the /d/.",
+        "instructionalGoal": "Decoding: Read words with ending /nd/.",
+        "targetSkills": [
+            "ending-blends",
+            "decoding"
+        ],
+        "prerequisites": [
+            "reading-L2-U5-S2-ending-mp"
+        ],
+        "learningObjectives": [
+            "Read words ending in 'nd' (hand, sand)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Ending ND",
+            "templateData": {
+                "text": "N and D suggest the end! Ha-nd. Sa-nd.",
+                "audioUrl": "https://example.com/audio/L2-U5-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_nd",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_nd": {
+            "id": "practice_nd",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'nd' End",
+            "templateData": {
+                "question": "Which word ends with /nd/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "hand",
+                        "isCorrect": true,
+                        "label": "✋"
+                    },
+                    {
+                        "id": 2,
+                        "value": "ham",
+                        "isCorrect": false,
+                        "label": "🍖"
+                    },
+                    {
+                        "id": 3,
+                        "value": "hat",
+                        "isCorrect": false,
+                        "label": "🎩"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/hand.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_nd",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_nd": {
+            "id": "read_nd",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: send",
+            "templateData": {
+                "question": "Read: 'send'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "send",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "set",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "sad",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/send.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Grand!",
+            "templateData": {
+                "congratsMessage": "You mastered ending ND!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

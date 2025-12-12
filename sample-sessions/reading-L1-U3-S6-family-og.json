@@ -1,0 +1,130 @@
+{
+    "sessionId": "reading-L1-U3-S6-family-og",
+    "metadata": {
+        "title": "The 'og' Word Family",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "'og' endings (dog, log) provide great practice in articulating the final hard /g/. Comparing 'dog' and 'dot' refines final consonant discrimination.",
+        "instructionalGoal": "Decoding & Discrimination: Read 'og' words and distinguish from 'ot'.",
+        "targetSkills": [
+            "decoding",
+            "word-family-og",
+            "discrimination"
+        ],
+        "prerequisites": [
+            "word-family-ot"
+        ],
+        "learningObjectives": [
+            "Read words in the 'og' family (dog, log, fog, hog)",
+            "Distinguish 'og' words from 'ot' words"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "The 'og' Family",
+            "templateData": {
+                "text": "Meet the 'og' family. Dog, Log, and Hog lives here!",
+                "audioUrl": "https://example.com/audio/L1-U3-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "word_dog",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_dog": {
+            "id": "word_dog",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read it: dog",
+            "templateData": {
+                "question": "Which picture is a 'dog'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "dog",
+                        "isCorrect": true,
+                        "label": "🐶"
+                    },
+                    {
+                        "id": 2,
+                        "value": "cat",
+                        "isCorrect": false,
+                        "label": "🐱"
+                    },
+                    {
+                        "id": 3,
+                        "value": "pig",
+                        "isCorrect": false,
+                        "label": "🐷"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/dog.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "word_log",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_log": {
+            "id": "word_log",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read it: log",
+            "templateData": {
+                "question": "Which word is 'log'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "log",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "lot",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "leg",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/log.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Top Dog!",
+            "templateData": {
+                "congratsMessage": "You know the 'og' family!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

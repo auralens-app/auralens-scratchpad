@@ -1,0 +1,129 @@
+{
+    "sessionId": "reading-L1-U5-S5-family-et",
+    "metadata": {
+        "title": "The 'et' Word Family",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "The 'et' family (net, jet, wet, vet) incorporates many of the newly learned consonants. High utility for early readers.",
+        "instructionalGoal": "Decoding: Read 'et' family words.",
+        "targetSkills": [
+            "decoding",
+            "word-family-et"
+        ],
+        "prerequisites": [
+            "vc-blending"
+        ],
+        "learningObjectives": [
+            "Read words in the 'et' family (net, jet, wet, vet)",
+            "Match 'et' words to pictures"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "The 'et' Family",
+            "templateData": {
+                "text": "The 'et' family is wet! Meet Jet, Vet, and Net.",
+                "audioUrl": "https://example.com/audio/L1-U5-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "word_jet",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_jet": {
+            "id": "word_jet",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read it: jet",
+            "templateData": {
+                "question": "Which picture is a 'jet'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "jet",
+                        "isCorrect": true,
+                        "label": "✈️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "net",
+                        "isCorrect": false,
+                        "label": "🥅"
+                    },
+                    {
+                        "id": 3,
+                        "value": "pet",
+                        "isCorrect": false,
+                        "label": "🐕"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/jet.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "word_net",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_net": {
+            "id": "word_net",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read it: net",
+            "templateData": {
+                "question": "Which word is 'net'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "net",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "nut",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "not",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/net.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "You bet!",
+            "templateData": {
+                "congratsMessage": "You can read 'et' words!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

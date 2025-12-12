@@ -1,0 +1,168 @@
+{
+    "sessionId": "reading-L1-U1-S2-sound-m-s",
+    "metadata": {
+        "title": "Sounds 'm' and 's'",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 180,
+        "maxScore": 100,
+        "passingScore": 60,
+        "learningObjectives": [
+            "Recognize the /m/ sound",
+            "Recognize the /s/ sound"
+        ],
+        "pedagogicalRationale": "Introducing continuous consonants 'm' and 's' allows for easier blending practice later, as these sounds can be sustained without distortion.",
+        "instructionalGoal": "Phoneme Identification: Recognize /m/ and /s/ in initial positions.",
+        "targetSkills": [
+            "phoneme-identification",
+            "sound-recognition-m",
+            "sound-recognition-s"
+        ],
+        "prerequisites": [
+            "sound-recognition-a"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Meet m and s",
+            "templateData": {
+                "text": "Let's meet two more friends. M makes the /mmm/ sound, and S makes the /sss/ sound.",
+                "audioUrl": "https://example.com/audio/L1-U1-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_m",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_m": {
+            "id": "practice_m",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find the 'm' sound",
+            "templateData": {
+                "question": "Which one starts with /m/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "moon",
+                        "isCorrect": true,
+                        "label": "🌙"
+                    },
+                    {
+                        "id": 2,
+                        "value": "sun",
+                        "isCorrect": false,
+                        "label": "☀️"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cat",
+                        "isCorrect": false,
+                        "label": "🐱"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/moon.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_s",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_s": {
+            "id": "practice_s",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find the 's' sound",
+            "templateData": {
+                "question": "Which one starts with /s/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "snake",
+                        "isCorrect": true,
+                        "label": "🐍"
+                    },
+                    {
+                        "id": 2,
+                        "value": "monkey",
+                        "isCorrect": false,
+                        "label": "🐵"
+                    },
+                    {
+                        "id": 3,
+                        "value": "apple",
+                        "isCorrect": false,
+                        "label": "🍎"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/snake.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_mix",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_mix": {
+            "id": "practice_mix",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Listen carefully",
+            "templateData": {
+                "question": "I am thinking of a word that starts with /m/. Is it map, tap, or sap?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "map",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "tap",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "sap",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/map.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Well Done!",
+            "templateData": {
+                "congratsMessage": "You know /m/ and /s/!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

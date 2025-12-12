@@ -1,0 +1,302 @@
+{
+    "pathId": "reading-path-level-1",
+    "title": "Level 1: Phonics & Word Families",
+    "category": "reading",
+    "difficulty": "beginner",
+    "description": "A comprehensive synthetic phonics course taking beginners from letter sounds to reading CVC sentences.",
+    "tags": [
+        "phonics",
+        "reading",
+        "cvc",
+        "beginner"
+    ],
+    "type": "static",
+    "published": true,
+    "createdAt": "2025-12-08T12:00:00Z",
+    "educationalContext": {
+        "curriculumGoal": "Foundational Reading Skills",
+        "pedagogicalApproach": "Synthetic Phonics",
+        "targetAudience": "Early Readers (Ages 4-7)",
+        "learningOutcome": "By the end of this path, students will be able to decode CVC words involving all short vowels and read simple decodable sentences with fluency."
+    },
+    "modules": [
+        {
+            "moduleId": "reading-L1-U1-S1-sound-a",
+            "order": 1,
+            "isMandatory": true,
+            "prerequisites": []
+        },
+        {
+            "moduleId": "reading-L1-U1-S2-sound-m-s",
+            "order": 2,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U1-S1-sound-a"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U1-S3-sound-t-p",
+            "order": 3,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U1-S2-sound-m-s"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U1-S4-blending-am-at",
+            "order": 4,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U1-S3-sound-t-p"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U1-S5-family-at",
+            "order": 5,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U1-S4-blending-am-at"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U1-S6-family-am",
+            "order": 6,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U1-S5-family-at"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U1-S7-review",
+            "order": 7,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U1-S6-family-am"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U2-S1-sound-i",
+            "order": 8,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U1-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U2-S2-sound-f-n",
+            "order": 9,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U2-S1-sound-i"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U2-S3-sound-d-b",
+            "order": 10,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U2-S2-sound-f-n"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U2-S4-blending-it-in",
+            "order": 11,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U2-S3-sound-d-b"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U2-S5-family-it",
+            "order": 12,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U2-S4-blending-it-in"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U2-S6-family-in",
+            "order": 13,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U2-S5-family-it"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U2-S7-review",
+            "order": 14,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U2-S6-family-in"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U3-S1-sound-o",
+            "order": 15,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U2-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U3-S2-sound-c-k",
+            "order": 16,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U3-S1-sound-o"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U3-S3-sound-g-h",
+            "order": 17,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U3-S2-sound-c-k"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U3-S4-blending-ot-og",
+            "order": 18,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U3-S3-sound-g-h"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U3-S5-family-ot",
+            "order": 19,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U3-S4-blending-ot-og"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U3-S6-family-og",
+            "order": 20,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U3-S5-family-ot"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U3-S7-review",
+            "order": 21,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U3-S6-family-og"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U4-S1-sound-u",
+            "order": 22,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U3-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U4-S2-sound-r-l",
+            "order": 23,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U4-S1-sound-u"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U4-S3-sound-w-j",
+            "order": 24,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U4-S2-sound-r-l"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U4-S4-blending-ug-un",
+            "order": 25,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U4-S3-sound-w-j"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U4-S5-family-ug",
+            "order": 26,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U4-S4-blending-ug-un"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U4-S6-family-un",
+            "order": 27,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U4-S5-family-ug"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U4-S7-review",
+            "order": 28,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U4-S6-family-un"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U5-S1-sound-e",
+            "order": 29,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U4-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U5-S2-sound-v-z",
+            "order": 30,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U5-S1-sound-e"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U5-S3-sound-x-y",
+            "order": 31,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U5-S2-sound-v-z"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U5-S4-blending-et-en",
+            "order": 32,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U5-S3-sound-x-y"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U5-S5-family-et",
+            "order": 33,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U5-S4-blending-et-en"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U5-S6-family-en",
+            "order": 34,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U5-S5-family-et"
+            ]
+        },
+        {
+            "moduleId": "reading-L1-U5-S7-final-exam",
+            "order": 35,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L1-U5-S6-family-en"
+            ]
+        }
+    ]
+}

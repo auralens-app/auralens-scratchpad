@@ -1,0 +1,129 @@
+{
+    "sessionId": "reading-L1-U4-S5-family-ug",
+    "metadata": {
+        "title": "The 'ug' Word Family",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "The 'ug' family leverages the clear vowel /u/ and hard /g/. It builds on previous consonants b, r, j, m.",
+        "instructionalGoal": "Decoding: Read 'ug' family words (bug, rug, jug, mug).",
+        "targetSkills": [
+            "decoding",
+            "word-family-ug"
+        ],
+        "prerequisites": [
+            "vc-blending"
+        ],
+        "learningObjectives": [
+            "Read words in the 'ug' family (bug, rug, jug, mug)",
+            "Match 'ug' words to pictures"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "The 'ug' Family",
+            "templateData": {
+                "text": "Welcome to the 'ug' house. Look at that Bug on the Rug!",
+                "audioUrl": "https://example.com/audio/L1-U4-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "word_bug",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_bug": {
+            "id": "word_bug",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read it: bug",
+            "templateData": {
+                "question": "Which picture is a 'bug'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "bug",
+                        "isCorrect": true,
+                        "label": "🐛"
+                    },
+                    {
+                        "id": 2,
+                        "value": "rug",
+                        "isCorrect": false,
+                        "label": "🧶"
+                    },
+                    {
+                        "id": 3,
+                        "value": "mug",
+                        "isCorrect": false,
+                        "label": "☕"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/bug.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "word_rug",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_rug": {
+            "id": "word_rug",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read it: rug",
+            "templateData": {
+                "question": "Which word is 'rug'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "rug",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "rag",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "rat",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/rug.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Snug as a Bug!",
+            "templateData": {
+                "congratsMessage": "You read 'ug' words!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

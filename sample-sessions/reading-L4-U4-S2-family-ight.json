@@ -1,0 +1,131 @@
+{
+    "sessionId": "reading-L4-U4-S2-family-ight",
+    "metadata": {
+        "title": "Family 'ight'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "The '-ight' family is very common: light, night, fight, right, tight, sight.",
+        "instructionalGoal": "Decoding: Read '-ight' words.",
+        "targetSkills": [
+            "vowel-teams",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L4-U4-S1-team-igh"
+        ],
+        "learningObjectives": [
+            "Read 'right', 'tight', 'fight'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Right and Tight",
+            "templateData": {
+                "text": "Hold on tight! Do it right!",
+                "audioUrl": "https://example.com/audio/L4-U4-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_right",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_right": {
+            "id": "read_right",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: right",
+            "templateData": {
+                "question": "Which arrow points 'right'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "right",
+                        "isCorrect": true,
+                        "label": "➡️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "left",
+                        "isCorrect": false,
+                        "label": "⬅️"
+                    },
+                    {
+                        "id": 3,
+                        "value": "rat",
+                        "isCorrect": false,
+                        "label": "🐀"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/right.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_fight",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_fight": {
+            "id": "read_fight",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: fight",
+            "templateData": {
+                "question": "Read: 'fight'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "fight",
+                        "isCorrect": true,
+                        "label": "🥊"
+                    },
+                    {
+                        "id": 2,
+                        "value": "fit",
+                        "isCorrect": false,
+                        "label": "💪"
+                    },
+                    {
+                        "id": 3,
+                        "value": "fat",
+                        "isCorrect": false,
+                        "label": "🍔"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/fight.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "All Right!",
+            "templateData": {
+                "congratsMessage": "You got it all right!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

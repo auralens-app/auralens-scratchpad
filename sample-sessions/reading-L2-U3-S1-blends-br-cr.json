@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L2-U3-S1-blends-br-cr",
+    "metadata": {
+        "title": "Blends 'br' and 'cr'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "R-blends are slightly harder than L-blends due to the 'r' articulation. 'br' and 'cr' are distinct stops.",
+        "instructionalGoal": "Blending: Decode initial R-blends /br/ and /cr/.",
+        "targetSkills": [
+            "blends",
+            "r-blends",
+            "decoding"
+        ],
+        "prerequisites": [
+            "reading-L2-U2-S7-review"
+        ],
+        "learningObjectives": [
+            "Blend 'b' and 'r' (brown, brick)",
+            "Blend 'c' and 'r' (crab, crop)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Blending BR and CR",
+            "templateData": {
+                "text": "B and R say /br/ like brown. C and R say /cr/ like crab.",
+                "audioUrl": "https://example.com/audio/L2-U3-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_br",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_br": {
+            "id": "practice_br",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'br'",
+            "templateData": {
+                "question": "Which word starts with /br/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "brick",
+                        "isCorrect": true,
+                        "label": "🧱"
+                    },
+                    {
+                        "id": 2,
+                        "value": "stick",
+                        "isCorrect": false,
+                        "label": "🥢"
+                    },
+                    {
+                        "id": 3,
+                        "value": "kick",
+                        "isCorrect": false,
+                        "label": "🦵"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/brick.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_cr",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_cr": {
+            "id": "practice_cr",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'cr'",
+            "templateData": {
+                "question": "Which picture is a 'crab'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "crab",
+                        "isCorrect": true,
+                        "label": "🦀"
+                    },
+                    {
+                        "id": 2,
+                        "value": "cat",
+                        "isCorrect": false,
+                        "label": "🐱"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cab",
+                        "isCorrect": false,
+                        "label": "🚕"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/crab.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Brave!",
+            "templateData": {
+                "congratsMessage": "BR and CR mastered!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

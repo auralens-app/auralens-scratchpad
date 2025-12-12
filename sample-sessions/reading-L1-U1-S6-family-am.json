@@ -1,0 +1,165 @@
+{
+    "sessionId": "reading-L1-U1-S6-family-am",
+    "metadata": {
+        "title": "The 'am' Word Family",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "learningObjectives": [
+            "Read words in the 'am' family (Sam, ham, jam)",
+            "Distinguish 'am' words from 'at' words"
+        ],
+        "pedagogicalRationale": "Reinforcing the onset-rime concept with a second family ('am') confirms the pattern. Comparing 'am' vs 'at' words requires the student to attend to the final sound, refining their discrimination skills.",
+        "instructionalGoal": "Decoding & Discrimination: Read CVC words and distinguish between similar rimes.",
+        "targetSkills": [
+            "decoding",
+            "word-family-am",
+            "discrimination"
+        ],
+        "prerequisites": [
+            "word-family-at"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "The 'am' Family",
+            "templateData": {
+                "text": "Now let's meet the 'am' family. This is Sam. Sam likes ham and jam!",
+                "audioUrl": "https://example.com/audio/L1-U1-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "word_jam",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_jam": {
+            "id": "word_jam",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read it: jam",
+            "templateData": {
+                "question": "Which jar has 'jam'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "jam",
+                        "isCorrect": true,
+                        "label": "🍓"
+                    },
+                    {
+                        "id": 2,
+                        "value": "ham",
+                        "isCorrect": false,
+                        "label": "🍖"
+                    },
+                    {
+                        "id": 3,
+                        "value": "ram",
+                        "isCorrect": false,
+                        "label": "🐏"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/jam.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "word_ham",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_ham": {
+            "id": "word_ham",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read it: ham",
+            "templateData": {
+                "question": "Which word is 'ham'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "ham",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "hat",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "hot",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/ham.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "sentence_sam",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sentence_sam": {
+            "id": "sentence_sam",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read the sentence",
+            "templateData": {
+                "question": "Complete the sentence: Sam likes ___.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "jam",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "cat",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "sat",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/sam-likes-jam.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Yummy!",
+            "templateData": {
+                "congratsMessage": "You read the 'am' family words!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

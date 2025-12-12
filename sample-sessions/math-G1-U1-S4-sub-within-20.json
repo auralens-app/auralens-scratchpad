@@ -1,0 +1,170 @@
+{
+    "sessionId": "math-G1-U1-S4-sub-within-20",
+    "metadata": {
+        "title": "Subtracting from 20",
+        "topic": "math",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Extending subtraction to numbers within 20.",
+        "instructionalGoal": "Operations: Subtract within 20.",
+        "targetSkills": [
+            "subtraction",
+            "operations"
+        ],
+        "prerequisites": [
+            "math-G1-U1-S3-add-within-20"
+        ],
+        "learningObjectives": [
+            "The concept of 'teen' numbers minus single digits",
+            "15 - 5"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Taking from 20",
+            "templateData": {
+                "text": "Let's subtract from bigger numbers. 15 take away 5 is 10.",
+                "audioUrl": "https://example.com/audio/math-G1-U1-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "sub_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sub_1": {
+            "id": "sub_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "15 - 5",
+            "templateData": {
+                "question": "What is 15 - 5?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "10",
+                        "isCorrect": true,
+                        "label": "10"
+                    },
+                    {
+                        "id": 2,
+                        "value": "5",
+                        "isCorrect": false,
+                        "label": "5"
+                    },
+                    {
+                        "id": 3,
+                        "value": "20",
+                        "isCorrect": false,
+                        "label": "20"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-minus.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "sub_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sub_2": {
+            "id": "sub_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "12 - 2",
+            "templateData": {
+                "question": "What is 12 - 2?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "10",
+                        "isCorrect": true,
+                        "label": "10"
+                    },
+                    {
+                        "id": 2,
+                        "value": "12",
+                        "isCorrect": false,
+                        "label": "12"
+                    },
+                    {
+                        "id": 3,
+                        "value": "14",
+                        "isCorrect": false,
+                        "label": "14"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-minus.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "sub_3",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sub_3": {
+            "id": "sub_3",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "20 - 10",
+            "templateData": {
+                "question": "What is 20 - 10?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "10",
+                        "isCorrect": true,
+                        "label": "10"
+                    },
+                    {
+                        "id": 2,
+                        "value": "20",
+                        "isCorrect": false,
+                        "label": "20"
+                    },
+                    {
+                        "id": 3,
+                        "value": "0",
+                        "isCorrect": false,
+                        "label": "0"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-minus.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Subtraction Pro!",
+            "templateData": {
+                "congratsMessage": "You can subtract from 20!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

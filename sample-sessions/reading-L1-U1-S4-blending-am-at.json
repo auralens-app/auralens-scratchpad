@@ -1,0 +1,163 @@
+{
+    "sessionId": "reading-L1-U1-S4-blending-am-at",
+    "metadata": {
+        "title": "Blending 'am' and 'at'",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 240,
+        "maxScore": 120,
+        "passingScore": 80,
+        "learningObjectives": [
+            "Blend /a/ and /m/ to make 'am'",
+            "Blend /a/ and /t/ to make 'at'"
+        ],
+        "pedagogicalRationale": "Explicit blending instruction is critical. Moving from individual sounds to VC (Vowel-Consonant) blends is the first step towards reading CVC words. Transitioning from continuous (/am/) into stops (/at/) scaffolds the difficulty.",
+        "instructionalGoal": "Blending: Synthesize isolated phonemes into syllables/words.",
+        "targetSkills": [
+            "blending",
+            "vc-blending"
+        ],
+        "prerequisites": [
+            "sound-recognition-a",
+            "sound-recognition-m",
+            "sound-recognition-t"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Let's Blend!",
+            "templateData": {
+                "text": "Now let's push sounds together. If we take /a/ and /m/... a... m... am!",
+                "audioUrl": "https://example.com/audio/L1-U1-S4-intro.mp3",
+                "duration": 40,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_am",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_am": {
+            "id": "practice_am",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Blend it: am",
+            "templateData": {
+                "question": "What word is /a/ ... /m/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "am",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "at",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "as",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/blend-am.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_at",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_at": {
+            "id": "practice_at",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Blend it: at",
+            "templateData": {
+                "question": "What word is /a/ ... /t/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "at",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "it",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "am",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/blend-at.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "listening_check",
+                    "condition": "always"
+                }
+            ]
+        },
+        "listening_check": {
+            "id": "listening_check",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Which one did you hear?",
+            "templateData": {
+                "question": "Listen closely: 'am'. Which one is 'am'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "am",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "at",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "ap",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/listen.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 50,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Blending Master!",
+            "templateData": {
+                "congratsMessage": "You can blend sounds together!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

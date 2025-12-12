@@ -1,0 +1,71 @@
+{
+    "pathId": "learning-path-math-g2",
+    "title": "Math G2: Big Numbers",
+    "topic": "math",
+    "category": "Math",
+    "difficulty": "intermediate",
+    "description": "Addition and subtraction within 100, length measurement, and introduction to multiplication concepts.",
+    "targetAudience": "Grade 2",
+    "educationalContext": {
+        "curriculumGoal": "Operations with multi-digit numbers.",
+        "pedagogicalApproach": "Place value understanding for operations.",
+        "targetAudience": "Grade 2",
+        "learningOutcome": "Add/subtract within 100, measure length, simple arrays."
+    },
+    "modules": [
+        {
+            "moduleId": "math-G2-U1-S1-add-within-100",
+            "order": 1,
+            "isMandatory": true,
+            "prerequisites": []
+        },
+        {
+            "moduleId": "math-G2-U1-S2-sub-within-100",
+            "order": 2,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G2-U1-S1-add-within-100"
+            ]
+        },
+        {
+            "moduleId": "math-G2-U1-S3-word-problems-100",
+            "order": 3,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G2-U1-S2-sub-within-100"
+            ]
+        },
+        {
+            "moduleId": "math-G2-U1-S4-add-three-numbers",
+            "order": 4,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G2-U1-S3-word-problems-100"
+            ]
+        },
+        {
+            "moduleId": "math-G2-U1-S5-regrouping-intro",
+            "order": 5,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G2-U1-S4-add-three-numbers"
+            ]
+        },
+        {
+            "moduleId": "math-G2-U1-S6-review-game",
+            "order": 6,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G2-U1-S5-regrouping-intro"
+            ]
+        },
+        {
+            "moduleId": "math-G2-U1-S7-unit-test",
+            "order": 7,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G2-U1-S6-review-game"
+            ]
+        }
+    ]
+}

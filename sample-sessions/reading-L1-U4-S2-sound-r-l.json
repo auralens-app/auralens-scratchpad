@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L1-U4-S2-sound-r-l",
+    "metadata": {
+        "title": "Sounds 'r' and 'l'",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 180,
+        "maxScore": 100,
+        "passingScore": 60,
+        "pedagogicalRationale": "Liquid sounds 'r' and 'l' are continuous and very common. They blend easily but can be tricky to articulate for some.",
+        "instructionalGoal": "Phoneme Identification: Recognize /r/ and /l/.",
+        "targetSkills": [
+            "phoneme-identification",
+            "sound-recognition-r",
+            "sound-recognition-l"
+        ],
+        "prerequisites": [
+            "sound-recognition-u"
+        ],
+        "learningObjectives": [
+            "Recognize the /r/ sound",
+            "Recognize the /l/ sound"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Roaring R and Loud L",
+            "templateData": {
+                "text": "R says /rrr/ like a lion. L says /lll/ like la la la.",
+                "audioUrl": "https://example.com/audio/L1-U4-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_r",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_r": {
+            "id": "practice_r",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'r'",
+            "templateData": {
+                "question": "Which one starts with /r/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "rat",
+                        "isCorrect": true,
+                        "label": "🐀"
+                    },
+                    {
+                        "id": 2,
+                        "value": "cat",
+                        "isCorrect": false,
+                        "label": "🐱"
+                    },
+                    {
+                        "id": 3,
+                        "value": "bat",
+                        "isCorrect": false,
+                        "label": "🦇"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/rat.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_l",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_l": {
+            "id": "practice_l",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'l'",
+            "templateData": {
+                "question": "Which one starts with /l/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "log",
+                        "isCorrect": true,
+                        "label": "🪵"
+                    },
+                    {
+                        "id": 2,
+                        "value": "dog",
+                        "isCorrect": false,
+                        "label": "🐶"
+                    },
+                    {
+                        "id": 3,
+                        "value": "hog",
+                        "isCorrect": false,
+                        "label": "🐗"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/log.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Lovely!",
+            "templateData": {
+                "congratsMessage": "You found R and L!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

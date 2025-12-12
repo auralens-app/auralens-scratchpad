@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L5-U2-S4-discrimination",
+    "metadata": {
+        "title": "AR vs OR",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Distinguishing between AR (car) and OR (fork).",
+        "instructionalGoal": "Discrimination: Switch between /ar/ and /or/.",
+        "targetSkills": [
+            "r-controlled",
+            "discrimination"
+        ],
+        "prerequisites": [
+            "reading-L5-U2-S3-family-ort-ore"
+        ],
+        "learningObjectives": [
+            "Distinguish 'farm' vs 'form'",
+            "Distinguish 'barn' vs 'born'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "AR or OR?",
+            "templateData": {
+                "text": "AR says /ar/. OR says /or/. Which one is it?",
+                "audioUrl": "https://example.com/audio/L5-U2-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "pair_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "pair_1": {
+            "id": "pair_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Farm vs Form",
+            "templateData": {
+                "question": "Which word is 'farm'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "farm",
+                        "isCorrect": true,
+                        "label": "🚜"
+                    },
+                    {
+                        "id": 2,
+                        "value": "form",
+                        "isCorrect": false,
+                        "label": "📄"
+                    },
+                    {
+                        "id": 3,
+                        "value": "firm",
+                        "isCorrect": false,
+                        "label": "🧱"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/farm.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "pair_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "pair_2": {
+            "id": "pair_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Barn vs Born",
+            "templateData": {
+                "question": "Which word is 'born'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "born",
+                        "isCorrect": true,
+                        "label": "🐣"
+                    },
+                    {
+                        "id": 2,
+                        "value": "barn",
+                        "isCorrect": false,
+                        "label": "🛖"
+                    },
+                    {
+                        "id": 3,
+                        "value": "burn",
+                        "isCorrect": false,
+                        "label": "🔥"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/born.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Good Picking!",
+            "templateData": {
+                "congratsMessage": "You can hear the difference!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

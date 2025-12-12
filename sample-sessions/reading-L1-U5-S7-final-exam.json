@@ -1,0 +1,165 @@
+{
+    "sessionId": "reading-L1-U5-S7-final-exam",
+    "metadata": {
+        "title": "Level 1 Final Exam",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 600,
+        "maxScore": 300,
+        "passingScore": 200,
+        "pedagogicalRationale": "A comprehensive assessment of all 5 short vowels. This session tests flexibility in vowel switching (bat -> bet -> bit -> bot -> but).",
+        "instructionalGoal": "Course Mastery: Verify acquisition of all Level 1 skills.",
+        "targetSkills": [
+            "fluency",
+            "mastery-level-1",
+            "vowel-discrimination"
+        ],
+        "prerequisites": [
+            "word-family-en"
+        ],
+        "learningObjectives": [
+            "Review all Short Vowel concepts",
+            "Read mixed CVC words from all units"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Grand Finale!",
+            "templateData": {
+                "text": "You made it to the end of Level 1! Let's show everything you know!",
+                "audioUrl": "https://example.com/audio/L1-final-intro.mp3",
+                "duration": 45,
+                "awardScoreForCompletion": 30
+            },
+            "transitions": [
+                {
+                    "to": "vowel_mix",
+                    "condition": "always"
+                }
+            ]
+        },
+        "vowel_mix": {
+            "id": "vowel_mix",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Vowel Power",
+            "templateData": {
+                "question": "Which word has the /o/ sound?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "pot",
+                        "isCorrect": true,
+                        "label": "🍲"
+                    },
+                    {
+                        "id": 2,
+                        "value": "pet",
+                        "isCorrect": false,
+                        "label": "🐕"
+                    },
+                    {
+                        "id": 3,
+                        "value": "pat",
+                        "isCorrect": false,
+                        "label": "👋"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/vowel-mix.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 50,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "word_mix",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_mix": {
+            "id": "word_mix",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Master",
+            "templateData": {
+                "question": "Read the word: 'gum'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "gum",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "gem",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "gam",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/gum.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 50,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "sentence_final",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sentence_final": {
+            "id": "sentence_final",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Grand Sentence",
+            "templateData": {
+                "question": "Read: 'The red hen sat on the box.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "The red hen sat on the box.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "The red pen is in the box.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "The wet hen ran to the fox.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/final-sentence.riv",
+                "timerSeconds": 40,
+                "scoreIfCorrect": 70,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Course Graduated!",
+            "templateData": {
+                "congratsMessage": "You are a Reading Star! Level 1 Complete! 🌟",
+                "showFinalScore": true,
+                "showPathTaken": true,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

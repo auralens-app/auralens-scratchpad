@@ -1,0 +1,94 @@
+{
+    "sessionId": "reading-L1-U5-S1-sound-e",
+    "metadata": {
+        "title": "Short 'e' Sound",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 180,
+        "maxScore": 100,
+        "passingScore": 60,
+        "pedagogicalRationale": "Short 'e' is often the hardest short vowel to distinguish from 'i' or 'a'. Introducing it last allows students to use elimination strategies.",
+        "instructionalGoal": "Phoneme Isolation: Recognize the /e/ sound.",
+        "targetSkills": [
+            "phoneme-isolation",
+            "sound-recognition-e"
+        ],
+        "prerequisites": [
+            "mastery-unit-4"
+        ],
+        "learningObjectives": [
+            "Recognize the short 'e' sound",
+            "Identify words starting with 'e'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Letter E",
+            "templateData": {
+                "text": "This is E. It says /e/ like egg. /e/ /e/ egg.",
+                "audioUrl": "https://example.com/audio/L1-U5-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_1": {
+            "id": "practice_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find /e/",
+            "templateData": {
+                "question": "Which one starts with /e/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "elephant",
+                        "isCorrect": true,
+                        "label": "🐘"
+                    },
+                    {
+                        "id": 2,
+                        "value": "apple",
+                        "isCorrect": false,
+                        "label": "🍎"
+                    },
+                    {
+                        "id": 3,
+                        "value": "igloo",
+                        "isCorrect": false,
+                        "label": "🏠"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/elephant.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Excellent E!",
+            "templateData": {
+                "congratsMessage": "You found E!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

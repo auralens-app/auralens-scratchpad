@@ -1,0 +1,129 @@
+{
+    "sessionId": "reading-L2-U1-S4-digraph-wh",
+    "metadata": {
+        "title": "Digraph 'wh'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "'wh' is often pronounced similarly to 'w' in many dialects, but visual identification is key for reading question words (what, when, where).",
+        "instructionalGoal": "Digraph Recognition: Identify 'wh'.",
+        "targetSkills": [
+            "digraphs",
+            "phoneme-identification"
+        ],
+        "prerequisites": [
+            "reading-L2-U1-S3-digraph-th"
+        ],
+        "learningObjectives": [
+            "Recognize the 'wh' digraph",
+            "Identify 'wh' words (whip, whale)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Whistling Wh",
+            "templateData": {
+                "text": "W and H make a windy sound. /wh/ /wh/ whale. /wh/ /wh/ whistle.",
+                "audioUrl": "https://example.com/audio/L2-U1-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_start",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_start": {
+            "id": "practice_start",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Starts with 'wh'",
+            "templateData": {
+                "question": "Which word starts with /wh/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "whale",
+                        "isCorrect": true,
+                        "label": "🐋"
+                    },
+                    {
+                        "id": 2,
+                        "value": "sail",
+                        "isCorrect": false,
+                        "label": "⛵"
+                    },
+                    {
+                        "id": 3,
+                        "value": "tail",
+                        "isCorrect": false,
+                        "label": "🐕"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/whale.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "discrimination_w",
+                    "condition": "always"
+                }
+            ]
+        },
+        "discrimination_w": {
+            "id": "discrimination_w",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Wh or W?",
+            "templateData": {
+                "question": "Look at the word: '___ip' (whip). What goes in the blank?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "wh",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "th",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "ch",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/whip-spell.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "What a win!",
+            "templateData": {
+                "congratsMessage": "You mastered /wh/!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

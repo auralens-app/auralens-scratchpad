@@ -1,0 +1,130 @@
+{
+    "sessionId": "reading-L3-U4-S4-magic-e-e",
+    "metadata": {
+        "title": "Magic E: Long E",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Introducing the CVCe pattern for 'e'. This is rare in English (mostly names like Pete, or words like these, theme, gene).",
+        "instructionalGoal": "Concept: Understand the Magic E rule for 'e'.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "concept-introduction"
+        ],
+        "prerequisites": [
+            "reading-L3-U4-S3-family-ube-une"
+        ],
+        "learningObjectives": [
+            "Identify the 'e_e' pattern",
+            "Read words like 'Pete' and 'these'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Magic E for E",
+            "templateData": {
+                "text": "Magic E makes 'e' say /ee/. Meet Pete!",
+                "audioUrl": "https://example.com/audio/L3-U4-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_pete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_pete": {
+            "id": "read_pete",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: Pete",
+            "templateData": {
+                "question": "This is Pete. Read 'Pete'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "Pete",
+                        "isCorrect": true,
+                        "label": "👦"
+                    },
+                    {
+                        "id": 2,
+                        "value": "pet",
+                        "isCorrect": false,
+                        "label": "🐶"
+                    },
+                    {
+                        "id": 3,
+                        "value": "pat",
+                        "isCorrect": false,
+                        "label": "👋"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/pete.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_these",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_these": {
+            "id": "read_these",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: these",
+            "templateData": {
+                "question": "Read: 'these'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "these",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "them",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "this",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/these.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Pete is Sweet!",
+            "templateData": {
+                "congratsMessage": "You found the Magic E!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

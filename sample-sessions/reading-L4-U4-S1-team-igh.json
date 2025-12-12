@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L4-U4-S1-team-igh",
+    "metadata": {
+        "title": "Vowel Team: igh",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "'igh' says Long I. It is a trigraph (3 letters, 1 sound). Words: high, night, light.",
+        "instructionalGoal": "Concept: Understand 'igh' makes Long I sound.",
+        "targetSkills": [
+            "vowel-teams",
+            "long-vowels",
+            "concept-introduction"
+        ],
+        "prerequisites": [
+            "reading-L4-U3-S7-review"
+        ],
+        "learningObjectives": [
+            "Identify the 'igh' trigraph",
+            "Read 'igh' as /eye/"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "High in the Night",
+            "templateData": {
+                "text": "'igh' says /eye/. Look high in the night!",
+                "audioUrl": "https://example.com/audio/L4-U4-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "demo_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_1": {
+            "id": "demo_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Night",
+            "templateData": {
+                "question": "This is 'night'. Find 'night'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "night",
+                        "isCorrect": true,
+                        "label": "🌙"
+                    },
+                    {
+                        "id": 2,
+                        "value": "nit",
+                        "isCorrect": false,
+                        "label": "🐜"
+                    },
+                    {
+                        "id": 3,
+                        "value": "net",
+                        "isCorrect": false,
+                        "label": "🕸️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/night.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "demo_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_2": {
+            "id": "demo_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Light",
+            "templateData": {
+                "question": "Turn on the 'light'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "light",
+                        "isCorrect": true,
+                        "label": "💡"
+                    },
+                    {
+                        "id": 2,
+                        "value": "lit",
+                        "isCorrect": false,
+                        "label": "🔥"
+                    },
+                    {
+                        "id": 3,
+                        "value": "lot",
+                        "isCorrect": false,
+                        "label": "🅿️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/light.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Bright!",
+            "templateData": {
+                "congratsMessage": "You are bright!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

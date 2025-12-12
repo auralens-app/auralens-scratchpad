@@ -1,0 +1,35 @@
+{
+    "sessionId": "reading-beg-sentences-001",
+    "metadata": {
+        "title": "Reading Simple Sentences",
+        "topic": "Reading",
+        "difficulty": "beginner",
+        "estimatedDuration": 400,
+        "maxScore": 100,
+        "passingScore": 60,
+        "description": "Combine phonics and sight words to read full sentences.",
+        "learningObjectives": [
+            "Read left to right",
+            "Understand punctuation basics (period)",
+            "Comprehend simple stories"
+        ],
+        "tags": [
+            "reading",
+            "sentences",
+            "beginner"
+        ]
+    },
+    "sections": {
+        "story": {
+            "id": "story",
+            "template": "TextOnlyTemplate",
+            "title": "The Big Red Dog",
+            "templateData": {
+                "text": "Read this story:\n\nSam has a dog.\nThe dog is red.\nSam runs with the dog.\nThe dog is fast.\n\nGreat job!",
+                "awardScoreForCompletion": 100
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "story"
+}

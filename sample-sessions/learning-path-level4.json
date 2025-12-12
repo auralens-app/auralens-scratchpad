@@ -1,0 +1,295 @@
+{
+    "pathId": "learning-path-level4",
+    "title": "Level 4: Vowel Teams",
+    "topic": "phonics",
+    "category": "Reading",
+    "difficulty": "intermediate",
+    "description": "Master vowel teams (rain, sheep, boat, light, blue). Two vowels walking!",
+    "targetAudience": "Developing readers who know Silent E (Level 3).",
+    "educationalContext": {
+        "curriculumGoal": "Mastery of common vowel digraphs.",
+        "pedagogicalApproach": "Grouping by long vowel sound.",
+        "targetAudience": "Grade 1-2",
+        "learningOutcome": "Fluency with vowel team words and simple compound words."
+    },
+    "modules": [
+        {
+            "moduleId": "reading-L4-U1-S1-team-ai",
+            "order": 1,
+            "isMandatory": true,
+            "prerequisites": []
+        },
+        {
+            "moduleId": "reading-L4-U1-S2-family-ail-ain",
+            "order": 2,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U1-S1-team-ai"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U1-S3-team-ay",
+            "order": 3,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U1-S2-family-ail-ain"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U1-S4-family-ay",
+            "order": 4,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U1-S3-team-ay"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U1-S5-discrimination",
+            "order": 5,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U1-S4-family-ay"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U1-S6-sentences",
+            "order": 6,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U1-S5-discrimination"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U1-S7-review",
+            "order": 7,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U1-S6-sentences"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U2-S1-team-ee",
+            "order": 8,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U1-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U2-S2-family-eed-eep",
+            "order": 9,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U2-S1-team-ee"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U2-S3-team-ea",
+            "order": 10,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U2-S2-family-eed-eep"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U2-S4-family-ea",
+            "order": 11,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U2-S3-team-ea"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U2-S5-discrimination",
+            "order": 12,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U2-S4-family-ea"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U2-S6-sentences",
+            "order": 13,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U2-S5-discrimination"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U2-S7-review",
+            "order": 14,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U2-S6-sentences"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U3-S1-team-oa",
+            "order": 15,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U2-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U3-S2-family-oat-oad",
+            "order": 16,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U3-S1-team-oa"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U3-S3-team-ow",
+            "order": 17,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U3-S2-family-oat-oad"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U3-S4-family-ow",
+            "order": 18,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U3-S3-team-ow"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U3-S5-discrimination",
+            "order": 19,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U3-S4-family-ow"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U3-S6-sentences",
+            "order": 20,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U3-S5-discrimination"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U3-S7-review",
+            "order": 21,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U3-S6-sentences"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U4-S1-team-igh",
+            "order": 22,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U3-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U4-S2-family-ight",
+            "order": 23,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U4-S1-team-igh"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U4-S3-team-ie",
+            "order": 24,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U4-S2-family-ight"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U4-S4-team-ue-ew",
+            "order": 25,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U4-S3-team-ie"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U4-S5-mixed-practice",
+            "order": 26,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U4-S4-team-ue-ew"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U4-S6-sentences",
+            "order": 27,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U4-S5-mixed-practice"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U4-S7-review",
+            "order": 28,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U4-S6-sentences"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U5-S1-polysyllabic-intro",
+            "order": 29,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U4-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U5-S2-compound-teams",
+            "order": 30,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U5-S1-polysyllabic-intro"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U5-S3-mix-a-e",
+            "order": 31,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U5-S2-compound-teams"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U5-S4-mix-o-i-u",
+            "order": 32,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U5-S3-mix-a-e"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U5-S5-story",
+            "order": 33,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U5-S4-mix-o-i-u"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U5-S6-review-game",
+            "order": 34,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U5-S5-story"
+            ]
+        },
+        {
+            "moduleId": "reading-L4-U5-S7-final-exam",
+            "order": 35,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L4-U5-S6-review-game"
+            ]
+        }
+    ]
+}

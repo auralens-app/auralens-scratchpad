@@ -1,0 +1,125 @@
+{
+    "sessionId": "reading-L2-U3-S7-review",
+    "metadata": {
+        "title": "Unit 3 Review: R-Blends",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 360,
+        "maxScore": 200,
+        "passingScore": 140,
+        "pedagogicalRationale": "Cumulative review of all R-blends. Confirms student is ready for S-blends.",
+        "instructionalGoal": "Mastery: Demonstrate retained knowledge of R-blends.",
+        "targetSkills": [
+            "mastery-unit-3",
+            "fluency"
+        ],
+        "prerequisites": [
+            "reading-L2-U3-S6-discrimination"
+        ],
+        "learningObjectives": [
+            "Confirm mastery of br, cr, dr, fr, gr, pr, tr"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "R-Blend Master",
+            "templateData": {
+                "text": "You are unstoppable! Let's review our R-Blend friends.",
+                "audioUrl": "https://example.com/audio/L2-U3-S7-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "quiz_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_1": {
+            "id": "quiz_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Reading",
+            "templateData": {
+                "question": "Read: 'The green frog swims.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "The green frog swims.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "The grand flag spins.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "The green fog sits.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/frog-swims.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 50,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "quiz_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_2": {
+            "id": "quiz_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Missing Letter",
+            "templateData": {
+                "question": "What is missing? '_rick' (brick)",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "b",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "d",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "t",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/brick-spell.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Unit 3 Complete!",
+            "templateData": {
+                "congratsMessage": "You are an R-Blend Master! On to S-Blends!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

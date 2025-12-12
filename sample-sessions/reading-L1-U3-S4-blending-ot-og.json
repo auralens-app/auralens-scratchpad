@@ -1,0 +1,128 @@
+{
+    "sessionId": "reading-L1-U3-S4-blending-ot-og",
+    "metadata": {
+        "title": "Blending 'ot' and 'og'",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 240,
+        "maxScore": 120,
+        "passingScore": 80,
+        "pedagogicalRationale": "Connecting the open /o/ with stop /t/ and hard /g/ creates clear rimes. The mouth movement from Open->Closed helps kinesthetic learners.",
+        "instructionalGoal": "Blending: Synthesize /o/ + C into rimes.",
+        "targetSkills": [
+            "blending",
+            "vc-blending"
+        ],
+        "prerequisites": [
+            "sound-recognition-o",
+            "sound-recognition-t",
+            "sound-recognition-g"
+        ],
+        "learningObjectives": [
+            "Blend /o/ and /t/ to make 'ot'",
+            "Blend /o/ and /g/ to make 'og'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Blending O",
+            "templateData": {
+                "text": "Let's blend with O. /o/ ... /t/ ... ot! /o/ ... /g/ ... og!",
+                "audioUrl": "https://example.com/audio/L1-U3-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_ot",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_ot": {
+            "id": "practice_ot",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Blend: ot",
+            "templateData": {
+                "question": "What is /o/ ... /t/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "ot",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "it",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "at",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/blend-ot.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_og",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_og": {
+            "id": "practice_og",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Blend: og",
+            "templateData": {
+                "question": "What is /o/ ... /g/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "og",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "ot",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "ag",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/blend-og.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Blending Wizard!",
+            "templateData": {
+                "congratsMessage": "You can blend with O!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

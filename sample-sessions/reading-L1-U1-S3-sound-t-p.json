@@ -1,0 +1,169 @@
+{
+    "sessionId": "reading-L1-U1-S3-sound-t-p",
+    "metadata": {
+        "title": "Sounds 't' and 'p'",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 180,
+        "maxScore": 100,
+        "passingScore": 60,
+        "learningObjectives": [
+            "Recognize the /t/ sound",
+            "Recognize the /p/ sound"
+        ],
+        "pedagogicalRationale": "Adding stop consonants 't' and 'p' introduces distinct, percussive sounds that contrast with the continuous 'm' and 's', enabling the construction of a wide variety of CVC words (at, pat, tap).",
+        "instructionalGoal": "Phoneme Identification: Recognize /t/ and /p/ in initial and final positions.",
+        "targetSkills": [
+            "phoneme-identification",
+            "sound-recognition-t",
+            "sound-recognition-p"
+        ],
+        "prerequisites": [
+            "sound-recognition-m",
+            "sound-recognition-s"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Tapping T and Popping P",
+            "templateData": {
+                "text": "Meet T and P. T goes /t/ like a ticking clock. P goes /p/ like popping popcorn.",
+                "audioUrl": "https://example.com/audio/L1-U1-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_t",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_t": {
+            "id": "practice_t",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find the 't' sound",
+            "templateData": {
+                "question": "Which one starts with /t/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "tiger",
+                        "isCorrect": true,
+                        "label": "🐯"
+                    },
+                    {
+                        "id": 2,
+                        "value": "pig",
+                        "isCorrect": false,
+                        "label": "🐷"
+                    },
+                    {
+                        "id": 3,
+                        "value": "snake",
+                        "isCorrect": false,
+                        "label": "🐍"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/tiger.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_p",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_p": {
+            "id": "practice_p",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find the 'p' sound",
+            "templateData": {
+                "question": "Which one starts with /p/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "pizza",
+                        "isCorrect": true,
+                        "label": "🍕"
+                    },
+                    {
+                        "id": 2,
+                        "value": "tiger",
+                        "isCorrect": false,
+                        "label": "🐯"
+                    },
+                    {
+                        "id": 3,
+                        "value": "mouse",
+                        "isCorrect": false,
+                        "label": "🐭"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/pizza.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_mix",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_mix": {
+            "id": "practice_mix",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Ending Sounds",
+            "templateData": {
+                "question": "Which word ends with /p/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "cup",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "cat",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "can",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/cup.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Session Complete",
+            "templateData": {
+                "congratsMessage": "You can hear /t/ and /p/!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

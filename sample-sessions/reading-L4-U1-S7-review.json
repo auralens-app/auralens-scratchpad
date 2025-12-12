@@ -1,0 +1,128 @@
+{
+    "sessionId": "reading-L4-U1-S7-review",
+    "metadata": {
+        "title": "Unit 1 Review: Long A Teams",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 360,
+        "maxScore": 200,
+        "passingScore": 140,
+        "pedagogicalRationale": "Cumulative review of Unit 1 (ai, ay).",
+        "instructionalGoal": "Mastery: Demonstrate retained knowledge of Long A teams.",
+        "targetSkills": [
+            "mastery-unit-1",
+            "fluency"
+        ],
+        "prerequisites": [
+            "reading-L4-U1-S6-sentences"
+        ],
+        "learningObjectives": [
+            "Confirm mastery of 'ai' and 'ay'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Long A Team Master",
+            "templateData": {
+                "text": "You are amazing! Let's review AI and AY.",
+                "audioUrl": "https://example.com/audio/L4-U1-S7-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "quiz_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_1": {
+            "id": "quiz_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Reading",
+            "templateData": {
+                "question": "Read: 'brain'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "brain",
+                        "isCorrect": true,
+                        "label": "🧠"
+                    },
+                    {
+                        "id": 2,
+                        "value": "bran",
+                        "isCorrect": false,
+                        "label": "🥣"
+                    },
+                    {
+                        "id": 3,
+                        "value": "bray",
+                        "isCorrect": false,
+                        "label": "🐴"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/brain.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "quiz_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_2": {
+            "id": "quiz_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spelling",
+            "templateData": {
+                "question": "Spell 'stay'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "stay",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "stai",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "stey",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/stay.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Unit 1 Complete!",
+            "templateData": {
+                "congratsMessage": "On to Long E Teams!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

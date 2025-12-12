@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L4-U3-S2-family-oat-oad",
+    "metadata": {
+        "title": "Families 'oat' & 'oad'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "Common 'oa' families: -oat (goat, coat, float) and -oad (road, toad, load).",
+        "instructionalGoal": "Decoding: Read words in 'oat' and 'oad' families.",
+        "targetSkills": [
+            "vowel-teams",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L4-U3-S1-team-oa"
+        ],
+        "learningObjectives": [
+            "Read 'goat', 'coat'",
+            "Read 'road', 'toad'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Goat on the Road",
+            "templateData": {
+                "text": "A goat in a coat on the road!",
+                "audioUrl": "https://example.com/audio/L4-U3-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_goat",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_goat": {
+            "id": "read_goat",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: goat",
+            "templateData": {
+                "question": "Read: 'goat'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "goat",
+                        "isCorrect": true,
+                        "label": "🐐"
+                    },
+                    {
+                        "id": 2,
+                        "value": "got",
+                        "isCorrect": false,
+                        "label": "👍"
+                    },
+                    {
+                        "id": 3,
+                        "value": "gate",
+                        "isCorrect": false,
+                        "label": "🚪"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/goat.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_road",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_road": {
+            "id": "read_road",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: road",
+            "templateData": {
+                "question": "Read: 'road'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "road",
+                        "isCorrect": true,
+                        "label": "🛣️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "rod",
+                        "isCorrect": false,
+                        "label": "🎣"
+                    },
+                    {
+                        "id": 3,
+                        "value": "red",
+                        "isCorrect": false,
+                        "label": "🔴"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/road.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Toadally Awesome!",
+            "templateData": {
+                "congratsMessage": "You read words with OA!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

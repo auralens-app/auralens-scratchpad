@@ -1,0 +1,126 @@
+{
+    "sessionId": "reading-L3-U1-S6-sentences",
+    "metadata": {
+        "title": "Reading Sentences",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Reading sentences contextualizes the words. Mixing CVC and CVCe in sentences builds cognitive flexibility.",
+        "instructionalGoal": "Fluency: Read sentences with Long A words.",
+        "targetSkills": [
+            "reading-comprehension",
+            "fluency",
+            "cvce"
+        ],
+        "prerequisites": [
+            "reading-L3-U1-S5-discrimination"
+        ],
+        "learningObjectives": [
+            "Read sentences like 'Jane made a cake'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Sentence Time",
+            "templateData": {
+                "text": "Let's read full sentences about Jane and Dave!",
+                "audioUrl": "https://example.com/audio/L3-U1-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_1": {
+            "id": "read_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Jane's Cake",
+            "templateData": {
+                "question": "Read: 'Jane made a cake.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "Jane made a cake.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "Jan had a cat.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "Jane made a cap.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/jane-cake.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_2": {
+            "id": "read_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Dave's Game",
+            "templateData": {
+                "question": "Read: 'Dave is late for the game.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "Dave is late for the game.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "Dave is at the gate.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "Dad is late for the gum.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/dave-game.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "You Read It!",
+            "templateData": {
+                "congratsMessage": "You are reading long A sentences!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L3-U3-S5-discrimination",
+    "metadata": {
+        "title": "Short O vs Long O",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Critical skill: distinguishing between short 'o' and long 'o'. Minimal pairs: hop/hope, not/note, rob/robe.",
+        "instructionalGoal": "Discrimination: Switch between short 'o' and long 'o'.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "discrimination"
+        ],
+        "prerequisites": [
+            "reading-L3-U3-S4-family-ome-ope"
+        ],
+        "learningObjectives": [
+            "Distinguish 'hop' from 'hope'",
+            "Distinguish 'rob' from 'robe'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "O vs O",
+            "templateData": {
+                "text": "Is it Short O /ah/ like pot? Or Long O /oh/ like pope?",
+                "audioUrl": "https://example.com/audio/L3-U3-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "pair_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "pair_1": {
+            "id": "pair_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Hop or Hope?",
+            "templateData": {
+                "question": "Which word is 'hope'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "hope",
+                        "isCorrect": true,
+                        "label": "🤞"
+                    },
+                    {
+                        "id": 2,
+                        "value": "hop",
+                        "isCorrect": false,
+                        "label": "🐇"
+                    },
+                    {
+                        "id": 3,
+                        "value": "hip",
+                        "isCorrect": false,
+                        "label": "🦴"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/hop-hope.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "pair_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "pair_2": {
+            "id": "pair_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Rob or Robe?",
+            "templateData": {
+                "question": "Which word is 'robe'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "robe",
+                        "isCorrect": true,
+                        "label": "👘"
+                    },
+                    {
+                        "id": 2,
+                        "value": "rob",
+                        "isCorrect": false,
+                        "label": "💰"
+                    },
+                    {
+                        "id": 3,
+                        "value": "rib",
+                        "isCorrect": false,
+                        "label": "🍖"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/rob-robe.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Great Listening!",
+            "templateData": {
+                "congratsMessage": "You can hear Short and Long O!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

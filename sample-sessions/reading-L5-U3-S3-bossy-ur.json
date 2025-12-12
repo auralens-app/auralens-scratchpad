@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L5-U3-S3-bossy-ur",
+    "metadata": {
+        "title": "Bossy R: ur",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "'ur' also says /er/. Usually in the middle (hurt, turn, burn).",
+        "instructionalGoal": "Concept: Understand 'ur' sound.",
+        "targetSkills": [
+            "r-controlled",
+            "concept-introduction"
+        ],
+        "prerequisites": [
+            "reading-L5-U3-S2-bossy-ir"
+        ],
+        "learningObjectives": [
+            "Identify the 'ur' digraph",
+            "Read 'ur' as /er/"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Nurse Turtle",
+            "templateData": {
+                "text": "'ur' says /er/. The turtle is a nurse.",
+                "audioUrl": "https://example.com/audio/L5-U3-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "demo_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_1": {
+            "id": "demo_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Turtle",
+            "templateData": {
+                "question": "This is a 'turtle'. Find 'turtle'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "turtle",
+                        "isCorrect": true,
+                        "label": "🐢"
+                    },
+                    {
+                        "id": 2,
+                        "value": "tortoise",
+                        "isCorrect": false,
+                        "label": "🐢"
+                    },
+                    {
+                        "id": 3,
+                        "value": "tootle",
+                        "isCorrect": false,
+                        "label": "❌"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/turtle.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "demo_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_2": {
+            "id": "demo_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Burn",
+            "templateData": {
+                "question": "The fire will 'burn'. Find 'burn'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "burn",
+                        "isCorrect": true,
+                        "label": "🔥"
+                    },
+                    {
+                        "id": 2,
+                        "value": "barn",
+                        "isCorrect": false,
+                        "label": "🛖"
+                    },
+                    {
+                        "id": 3,
+                        "value": "born",
+                        "isCorrect": false,
+                        "label": "🐣"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/burn.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Turn it up!",
+            "templateData": {
+                "congratsMessage": "You learned 'ur'!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

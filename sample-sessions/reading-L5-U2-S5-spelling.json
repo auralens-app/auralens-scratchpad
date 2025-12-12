@@ -1,0 +1,125 @@
+{
+    "sessionId": "reading-L5-U2-S5-spelling",
+    "metadata": {
+        "title": "Spelling OR Words",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Encoding practice for 'or' words.",
+        "instructionalGoal": "Encoding: Spell words with 'or'.",
+        "targetSkills": [
+            "r-controlled",
+            "spelling"
+        ],
+        "prerequisites": [
+            "reading-L5-U2-S4-discrimination"
+        ],
+        "learningObjectives": [
+            "Spell 'fort', 'corn', 'scorch'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Spell with OR",
+            "templateData": {
+                "text": "Let's spell using OR/RE.",
+                "audioUrl": "https://example.com/audio/L5-U2-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "spell_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "spell_1": {
+            "id": "spell_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: Fork",
+            "templateData": {
+                "question": "Spell 'fork'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "fork",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "fark",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "frok",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/fork.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "spell_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "spell_2": {
+            "id": "spell_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: More",
+            "templateData": {
+                "question": "Spell 'more'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "more",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "mor",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "moar",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/more.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "You did it!",
+            "templateData": {
+                "congratsMessage": "More spelling power!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

@@ -1,0 +1,126 @@
+{
+    "sessionId": "reading-L1-U4-S7-review",
+    "metadata": {
+        "title": "Unit 4 Review: Short 'u' Party",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 360,
+        "maxScore": 200,
+        "passingScore": 140,
+        "pedagogicalRationale": "Cumulative review of Unit 4 target sounds (u, r, l, w, j) and families (ug, un). Essential for consolidating liquid and glide consonants.",
+        "instructionalGoal": "Mastery: Demonstrate retained knowledge of Unit 4 concepts.",
+        "targetSkills": [
+            "fluency",
+            "mastery-unit-4"
+        ],
+        "prerequisites": [
+            "word-family-un"
+        ],
+        "learningObjectives": [
+            "Review Unit 4 concepts: /u/, /r/, /l/, /w/, /j/",
+            "Read mixed words"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Unit 4 Party!",
+            "templateData": {
+                "text": "Unit 4 is done! Let's run and jump in the sun with a bug on a rug!",
+                "audioUrl": "https://example.com/audio/L1-U4-S7-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "sound_check",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sound_check": {
+            "id": "sound_check",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Sound Check",
+            "templateData": {
+                "question": "Which letter says /j/ like jump?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "J",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "G",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "Y",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/letter-j.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "sentence_match",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sentence_match": {
+            "id": "sentence_match",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Sentence Match",
+            "templateData": {
+                "question": "Read: 'The bug is on the rug.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "The bug is on the rug.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "The dog is on the log.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "The pig is in the mud.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/bug-on-rug.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 50,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Unit 4 Complete!",
+            "templateData": {
+                "congratsMessage": "Short 'u' Mastered!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

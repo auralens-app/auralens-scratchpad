@@ -1,0 +1,130 @@
+{
+    "sessionId": "science-G4-U1-S1-energy-motion",
+    "metadata": {
+        "title": "Energy & Speed",
+        "topic": "science",
+        "difficulty": "advanced",
+        "estimatedDuration": 360,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Relationship between speed and energy.",
+        "instructionalGoal": "Concept: Faster means more energy.",
+        "targetSkills": [
+            "energy",
+            "physics"
+        ],
+        "prerequisites": [],
+        "learningObjectives": [
+            "Understand energy is the ability to do work",
+            "Relate speed to energy"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Moving Fast",
+            "templateData": {
+                "text": "Energy makes things move. The faster something moves, the more energy it has.",
+                "audioUrl": "https://example.com/audio/science-G4-U1-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "ball_compare",
+                    "condition": "always"
+                }
+            ]
+        },
+        "ball_compare": {
+            "id": "ball_compare",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Ball Energy",
+            "templateData": {
+                "question": "Which ball has more energy?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "fast",
+                        "isCorrect": true,
+                        "label": "Fast Ball ⚾💨"
+                    },
+                    {
+                        "id": 2,
+                        "value": "slow",
+                        "isCorrect": false,
+                        "label": "Slow Ball ⚾"
+                    },
+                    {
+                        "id": 3,
+                        "value": "stopped",
+                        "isCorrect": false,
+                        "label": "Stopped Ball ⚾"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/science-ball.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "car_crash",
+                    "condition": "always"
+                }
+            ]
+        },
+        "car_crash": {
+            "id": "car_crash",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Impact",
+            "templateData": {
+                "question": "Which car would make a bigger dent if it hit a wall?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "fast",
+                        "isCorrect": true,
+                        "label": "Fast Car 🏎️💨"
+                    },
+                    {
+                        "id": 2,
+                        "value": "slow",
+                        "isCorrect": false,
+                        "label": "Slow Car 🚙"
+                    },
+                    {
+                        "id": 3,
+                        "value": "parked",
+                        "isCorrect": false,
+                        "label": "Parked Car 🚗"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/science-car.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "High Energy!",
+            "templateData": {
+                "congratsMessage": "You have a lot of energy!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

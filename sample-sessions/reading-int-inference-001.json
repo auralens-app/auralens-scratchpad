@@ -1,0 +1,34 @@
+{
+    "sessionId": "reading-int-inference-001",
+    "metadata": {
+        "title": "Making Inferences",
+        "topic": "Reading",
+        "difficulty": "intermediate",
+        "estimatedDuration": 500,
+        "maxScore": 100,
+        "passingScore": 70,
+        "description": "Read between the lines to understand what isn't explicitly stated.",
+        "learningObjectives": [
+            "Use clues + background knowledge",
+            "Draw conclusions from text"
+        ],
+        "tags": [
+            "reading",
+            "critical-thinking",
+            "intermediate"
+        ]
+    },
+    "sections": {
+        "exercise": {
+            "id": "exercise",
+            "template": "TextOnlyTemplate",
+            "title": "What's Happening?",
+            "templateData": {
+                "text": "Passage:\n'Look at the dark clouds,' said Mom. She grabbed an umbrella from the closet and put on her rain boots.\n\nInference Question:\nWhat is Mom expecting to happen?\n\n(The text never says 'rain', but you know it!)",
+                "awardScoreForCompletion": 100
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "exercise"
+}

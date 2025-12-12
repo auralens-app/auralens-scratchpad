@@ -1,0 +1,295 @@
+{
+    "pathId": "learning-path-level3",
+    "title": "Level 3: Silent E",
+    "topic": "phonics",
+    "category": "Reading",
+    "difficulty": "intermediate",
+    "description": "Master the 'Magic E' rule to read long vowels (cake, bike, home, cube).",
+    "targetAudience": "Beginning readers who know blends and digraphs (Level 2).",
+    "educationalContext": {
+        "curriculumGoal": "Mastery of the CVCe pattern (Silent E).",
+        "pedagogicalApproach": "Contrastive analysis of short vs long vowels.",
+        "targetAudience": "Grade 1",
+        "learningOutcome": "Fluency with CVCe words and sentences."
+    },
+    "modules": [
+        {
+            "moduleId": "reading-L3-U1-S1-magic-e-a",
+            "order": 1,
+            "isMandatory": true,
+            "prerequisites": []
+        },
+        {
+            "moduleId": "reading-L3-U1-S2-family-ake",
+            "order": 2,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U1-S1-magic-e-a"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U1-S3-family-ame",
+            "order": 3,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U1-S2-family-ake"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U1-S4-family-ate",
+            "order": 4,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U1-S3-family-ame"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U1-S5-discrimination",
+            "order": 5,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U1-S4-family-ate"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U1-S6-sentences",
+            "order": 6,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U1-S5-discrimination"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U1-S7-review",
+            "order": 7,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U1-S6-sentences"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U2-S1-magic-e-i",
+            "order": 8,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U1-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U2-S2-family-ike",
+            "order": 9,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U2-S1-magic-e-i"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U2-S3-family-ide",
+            "order": 10,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U2-S2-family-ike"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U2-S4-family-ime-ive",
+            "order": 11,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U2-S3-family-ide"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U2-S5-discrimination",
+            "order": 12,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U2-S4-family-ime-ive"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U2-S6-sentences",
+            "order": 13,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U2-S5-discrimination"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U2-S7-review",
+            "order": 14,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U2-S6-sentences"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U3-S1-magic-e-o",
+            "order": 15,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U2-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U3-S2-family-one",
+            "order": 16,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U3-S1-magic-e-o"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U3-S3-family-ose",
+            "order": 17,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U3-S2-family-one"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U3-S4-family-ome-ope",
+            "order": 18,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U3-S3-family-ose"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U3-S5-discrimination",
+            "order": 19,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U3-S4-family-ome-ope"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U3-S6-sentences",
+            "order": 20,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U3-S5-discrimination"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U3-S7-review",
+            "order": 21,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U3-S6-sentences"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U4-S1-magic-e-u",
+            "order": 22,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U3-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U4-S2-family-ute",
+            "order": 23,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U4-S1-magic-e-u"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U4-S3-family-ube-une",
+            "order": 24,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U4-S2-family-ute"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U4-S4-magic-e-e",
+            "order": 25,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U4-S3-family-ube-une"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U4-S5-discrimination",
+            "order": 26,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U4-S4-magic-e-e"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U4-S6-sentences",
+            "order": 27,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U4-S5-discrimination"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U4-S7-review",
+            "order": 28,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U4-S6-sentences"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U5-S1-mix-a-i",
+            "order": 29,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U4-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U5-S2-mix-o-u",
+            "order": 30,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U5-S1-mix-a-i"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U5-S3-short-long-challenge",
+            "order": 31,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U5-S2-mix-o-u"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U5-S4-mixed-spelling",
+            "order": 32,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U5-S3-short-long-challenge"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U5-S5-story",
+            "order": 33,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U5-S4-mixed-spelling"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U5-S6-review-game",
+            "order": 34,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U5-S5-story"
+            ]
+        },
+        {
+            "moduleId": "reading-L3-U5-S7-final-exam",
+            "order": 35,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L3-U5-S6-review-game"
+            ]
+        }
+    ]
+}

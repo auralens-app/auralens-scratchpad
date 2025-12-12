@@ -1,0 +1,128 @@
+{
+    "sessionId": "reading-L2-U2-S7-review",
+    "metadata": {
+        "title": "Unit 2 Review: L-Blends",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 360,
+        "maxScore": 200,
+        "passingScore": 140,
+        "pedagogicalRationale": "Review of all L-blends. Ensures student can reliably identify and read them before moving to R-blends.",
+        "instructionalGoal": "Mastery: Demonstrate retained knowledge of L-blends.",
+        "targetSkills": [
+            "mastery-unit-2",
+            "fluency"
+        ],
+        "prerequisites": [
+            "reading-L2-U2-S6-story"
+        ],
+        "learningObjectives": [
+            "Confirm mastery of bl, cl, fl, gl, pl, sl"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "L-Blend Master",
+            "templateData": {
+                "text": "You are doing great! Let's review our L-Blend friends.",
+                "audioUrl": "https://example.com/audio/L2-U2-S7-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "quiz_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_1": {
+            "id": "quiz_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Picture Match",
+            "templateData": {
+                "question": "Which picture is a 'plug'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "plug",
+                        "isCorrect": true,
+                        "label": "🔌"
+                    },
+                    {
+                        "id": 2,
+                        "value": "slug",
+                        "isCorrect": false,
+                        "label": "🐌"
+                    },
+                    {
+                        "id": 3,
+                        "value": "rug",
+                        "isCorrect": false,
+                        "label": "🧶"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/plug.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "quiz_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_2": {
+            "id": "quiz_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Reading",
+            "templateData": {
+                "question": "Read: 'The clam is glad.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "The clam is glad.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "The clock is sad.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "The crab is mad.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/clam.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 50,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Review Complete!",
+            "templateData": {
+                "congratsMessage": "You did it! Ready for Unit 3!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

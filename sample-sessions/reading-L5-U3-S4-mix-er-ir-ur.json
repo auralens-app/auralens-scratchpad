@@ -1,0 +1,131 @@
+{
+    "sessionId": "reading-L5-U3-S4-mix-er-ir-ur",
+    "metadata": {
+        "title": "Mix: er, ir, ur",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Practicing all three /er/ spellings. Focus on visual memory (spelling) since they sound the same.",
+        "instructionalGoal": "Decoding: Read mixed /er/ words.",
+        "targetSkills": [
+            "r-controlled",
+            "decoding"
+        ],
+        "prerequisites": [
+            "reading-L5-U3-S3-bossy-ur"
+        ],
+        "learningObjectives": [
+            "Read 'letter', 'skirt', 'hurt'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Three Ways to Say ER",
+            "templateData": {
+                "text": "ER, IR, UR. They all sound the same! Let's read.",
+                "audioUrl": "https://example.com/audio/L5-U3-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_1": {
+            "id": "read_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Letter",
+            "templateData": {
+                "question": "Read: 'letter'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "letter",
+                        "isCorrect": true,
+                        "label": "✉️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "litter",
+                        "isCorrect": false,
+                        "label": "🚮"
+                    },
+                    {
+                        "id": 3,
+                        "value": "later",
+                        "isCorrect": false,
+                        "label": "🕒"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/letter.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_2": {
+            "id": "read_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Skirt",
+            "templateData": {
+                "question": "Read: 'skirt'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "skirt",
+                        "isCorrect": true,
+                        "label": "👗"
+                    },
+                    {
+                        "id": 2,
+                        "value": "shirt",
+                        "isCorrect": false,
+                        "label": "👕"
+                    },
+                    {
+                        "id": 3,
+                        "value": "skate",
+                        "isCorrect": false,
+                        "label": "⛸️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/skirt.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Super Reader!",
+            "templateData": {
+                "congratsMessage": "You read them all.",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

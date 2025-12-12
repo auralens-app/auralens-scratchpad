@@ -1,0 +1,125 @@
+{
+    "sessionId": "reading-L5-U1-S5-spelling",
+    "metadata": {
+        "title": "Spelling AR Words",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Encoding practice for 'ar' words.",
+        "instructionalGoal": "Encoding: Spell words with 'ar'.",
+        "targetSkills": [
+            "r-controlled",
+            "spelling"
+        ],
+        "prerequisites": [
+            "reading-L5-U1-S4-discrimination"
+        ],
+        "learningObjectives": [
+            "Spell 'park', 'star', 'barn'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Write with R",
+            "templateData": {
+                "text": "Time to spell! Don't forget the R.",
+                "audioUrl": "https://example.com/audio/L5-U1-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "spell_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "spell_1": {
+            "id": "spell_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: Park",
+            "templateData": {
+                "question": "Spell 'park'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "park",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "pak",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "parc",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/park.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "spell_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "spell_2": {
+            "id": "spell_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: Barn",
+            "templateData": {
+                "question": "Spell 'barn'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "barn",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "ban",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "bran",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/barn.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Star Speller!",
+            "templateData": {
+                "congratsMessage": "You spell like a star!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

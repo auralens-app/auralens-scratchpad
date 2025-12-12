@@ -1,0 +1,130 @@
+{
+    "sessionId": "reading-L3-U2-S4-family-ime-ive",
+    "metadata": {
+        "title": "Families 'ime' & 'ive'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "Mixing 'ime' (time, dime) and 'ive' (five, dive). 'v' is a common ending for long I words.",
+        "instructionalGoal": "Decoding: Read words in 'ime' and 'ive' families.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L3-U2-S3-family-ide"
+        ],
+        "learningObjectives": [
+            "Read 'ime' words (time, dime)",
+            "Read 'ive' words (five, dive)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Time to Dive",
+            "templateData": {
+                "text": "What time is it? It's five! Time to dive!",
+                "audioUrl": "https://example.com/audio/L3-U2-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_five",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_five": {
+            "id": "read_five",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: five",
+            "templateData": {
+                "question": "Which number is 'five'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "five",
+                        "isCorrect": true,
+                        "label": "5️⃣"
+                    },
+                    {
+                        "id": 2,
+                        "value": "fine",
+                        "isCorrect": false,
+                        "label": "👌"
+                    },
+                    {
+                        "id": 3,
+                        "value": "fire",
+                        "isCorrect": false,
+                        "label": "🔥"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/five.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_time",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_time": {
+            "id": "read_time",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: time",
+            "templateData": {
+                "question": "Read: 'time'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "time",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "tim",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "tame",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/time.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "High Five!",
+            "templateData": {
+                "congratsMessage": "High five! You read them all.",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

@@ -1,0 +1,71 @@
+{
+    "pathId": "learning-path-science-k",
+    "title": "Science K: The World Around Us",
+    "topic": "science",
+    "category": "Science",
+    "difficulty": "beginner",
+    "description": "Explore the five senses, weather, plants, animals, and how things move.",
+    "targetAudience": "Kindergarten",
+    "educationalContext": {
+        "curriculumGoal": "Observation and description of the natural world.",
+        "pedagogicalApproach": "Hands-on observation and sensory exploration.",
+        "targetAudience": "Grade K",
+        "learningOutcome": "Use senses to observe, describe weather, plants, and animals."
+    },
+    "modules": [
+        {
+            "moduleId": "science-K-U1-S1-five-senses-intro",
+            "order": 1,
+            "isMandatory": true,
+            "prerequisites": []
+        },
+        {
+            "moduleId": "science-K-U1-S2-sense-sight",
+            "order": 2,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-K-U1-S1-five-senses-intro"
+            ]
+        },
+        {
+            "moduleId": "science-K-U1-S3-sense-hearing",
+            "order": 3,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-K-U1-S2-sense-sight"
+            ]
+        },
+        {
+            "moduleId": "science-K-U1-S4-sense-touch",
+            "order": 4,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-K-U1-S3-sense-hearing"
+            ]
+        },
+        {
+            "moduleId": "science-K-U1-S5-smell-taste",
+            "order": 5,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-K-U1-S4-sense-touch"
+            ]
+        },
+        {
+            "moduleId": "science-K-U1-S6-review-game",
+            "order": 6,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-K-U1-S5-smell-taste"
+            ]
+        },
+        {
+            "moduleId": "science-K-U1-S7-unit-test",
+            "order": 7,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-K-U1-S6-review-game"
+            ]
+        }
+    ]
+}

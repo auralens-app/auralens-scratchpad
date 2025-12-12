@@ -1,0 +1,131 @@
+{
+    "sessionId": "reading-L4-U5-S3-mix-a-e",
+    "metadata": {
+        "title": "Mix: A & E Teams",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Reviewing ai, ay, ee, ea together.",
+        "instructionalGoal": "Discrimination: Distinguish all Long A and Long E teams.",
+        "targetSkills": [
+            "vowel-teams",
+            "discrimination"
+        ],
+        "prerequisites": [
+            "reading-L4-U5-S2-compound-teams"
+        ],
+        "learningObjectives": [
+            "Sort words by vowel sound (A vs E)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "A and E Mix",
+            "templateData": {
+                "text": "Let's mix A and E! Train, sheep, play, eat.",
+                "audioUrl": "https://example.com/audio/L4-U5-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "sort_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sort_1": {
+            "id": "sort_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Sort: Train",
+            "templateData": {
+                "question": "Is 'train' Long A or E?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "Long A",
+                        "isCorrect": true,
+                        "label": "🅰️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "Long E",
+                        "isCorrect": false,
+                        "label": "📧"
+                    },
+                    {
+                        "id": 3,
+                        "value": "Short A",
+                        "isCorrect": false,
+                        "label": "🍎"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/train.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "sort_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sort_2": {
+            "id": "sort_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Sort: Leaf",
+            "templateData": {
+                "question": "Is 'leaf' Long A or E?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "Long E",
+                        "isCorrect": true,
+                        "label": "📧"
+                    },
+                    {
+                        "id": 2,
+                        "value": "Long A",
+                        "isCorrect": false,
+                        "label": "🅰️"
+                    },
+                    {
+                        "id": 3,
+                        "value": "Short E",
+                        "isCorrect": false,
+                        "label": "🥚"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/leaf.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Good Sorting!",
+            "templateData": {
+                "congratsMessage": "You know your vowels!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

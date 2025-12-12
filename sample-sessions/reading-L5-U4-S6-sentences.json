@@ -1,0 +1,126 @@
+{
+    "sessionId": "reading-L5-U4-S6-sentences",
+    "metadata": {
+        "title": "Reading Sentences: Diphthongs",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Contextualizing /ou/ and /oy/ words.",
+        "instructionalGoal": "Fluency: Read sentences with diphthongs.",
+        "targetSkills": [
+            "reading-comprehension",
+            "fluency",
+            "diphthongs"
+        ],
+        "prerequisites": [
+            "reading-L5-U4-S5-discrimination"
+        ],
+        "learningObjectives": [
+            "Read sentences like 'The boy found a coin'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Sentence Time",
+            "templateData": {
+                "text": "Read about the boy and the cow.",
+                "audioUrl": "https://example.com/audio/L5-U4-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_1": {
+            "id": "read_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Cow Town",
+            "templateData": {
+                "question": "Read: 'The brown cow is in town.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "The brown cow is in town.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "The bran caw is in ton.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "The barn coo is in tun.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/brown-cow.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_2": {
+            "id": "read_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Boy Coin",
+            "templateData": {
+                "question": "Read: 'The boy found a coin.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "The boy found a coin.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "The bay fand a can.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "The bee fond a con.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/boy-coin.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "You Read It!",
+            "templateData": {
+                "congratsMessage": "You read tricky sounds!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

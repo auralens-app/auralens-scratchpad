@@ -1,0 +1,71 @@
+{
+    "pathId": "learning-path-science-g2",
+    "title": "Science G2: Matter & Habitats",
+    "topic": "science",
+    "category": "Science",
+    "difficulty": "intermediate",
+    "description": "Examine properties of matter (solids/liquids), plant diversity, and how land shapes change.",
+    "targetAudience": "Grade 2",
+    "educationalContext": {
+        "curriculumGoal": "Introduction to states of matter and biodiversity.",
+        "pedagogicalApproach": "Categorization and comparative observation.",
+        "targetAudience": "Grade 2",
+        "learningOutcome": "Classify matter, describe habitats, engineering design."
+    },
+    "modules": [
+        {
+            "moduleId": "science-G2-U1-S1-properties-intro",
+            "order": 1,
+            "isMandatory": true,
+            "prerequisites": []
+        },
+        {
+            "moduleId": "science-G2-U1-S2-solids-liquids",
+            "order": 2,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G2-U1-S1-properties-intro"
+            ]
+        },
+        {
+            "moduleId": "science-G2-U1-S3-classify-matter",
+            "order": 3,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G2-U1-S2-solids-liquids"
+            ]
+        },
+        {
+            "moduleId": "science-G2-U1-S4-reversible-changes",
+            "order": 4,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G2-U1-S3-classify-matter"
+            ]
+        },
+        {
+            "moduleId": "science-G2-U1-S5-building-materials",
+            "order": 5,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G2-U1-S4-reversible-changes"
+            ]
+        },
+        {
+            "moduleId": "science-G2-U1-S6-review-game",
+            "order": 6,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G2-U1-S5-building-materials"
+            ]
+        },
+        {
+            "moduleId": "science-G2-U1-S7-unit-test",
+            "order": 7,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G2-U1-S6-review-game"
+            ]
+        }
+    ]
+}

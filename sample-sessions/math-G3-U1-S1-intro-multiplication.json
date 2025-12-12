@@ -1,0 +1,168 @@
+{
+    "sessionId": "math-G3-U1-S1-intro-multiplication",
+    "metadata": {
+        "title": "What is Multiplication?",
+        "topic": "math",
+        "difficulty": "advanced",
+        "estimatedDuration": 360,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Introducing multiplication as repeated addition.",
+        "instructionalGoal": "Concept: Understand multiplication.",
+        "targetSkills": [
+            "multiplication",
+            "concept-introduction"
+        ],
+        "prerequisites": [],
+        "learningObjectives": [
+            "Understand 3 groups of 2 is 3 x 2",
+            "Identify multiplication equations"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Groups of Things",
+            "templateData": {
+                "text": "Multiplication is just adding groups! 3 groups of 2 apples is 2 + 2 + 2, or 3 times 2.",
+                "audioUrl": "https://example.com/audio/math-G3-U1-S1-intro.mp3",
+                "duration": 40,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "identify_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "identify_1": {
+            "id": "identify_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "2 groups of 3",
+            "templateData": {
+                "question": "Which shows 2 groups of 3?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "2x3",
+                        "isCorrect": true,
+                        "label": "🔵🔵🔵  🔵🔵🔵"
+                    },
+                    {
+                        "id": 2,
+                        "value": "3x2",
+                        "isCorrect": false,
+                        "label": "🔵🔵  🔵🔵  🔵🔵"
+                    },
+                    {
+                        "id": 3,
+                        "value": "1x6",
+                        "isCorrect": false,
+                        "label": "🔵🔵🔵🔵🔵🔵"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-groups.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "identify_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "identify_2": {
+            "id": "identify_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "4 groups of 2",
+            "templateData": {
+                "question": "What is 4 groups of 2?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "8",
+                        "isCorrect": true,
+                        "label": "8"
+                    },
+                    {
+                        "id": 2,
+                        "value": "6",
+                        "isCorrect": false,
+                        "label": "6"
+                    },
+                    {
+                        "id": 3,
+                        "value": "10",
+                        "isCorrect": false,
+                        "label": "10"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-groups.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "equation_match",
+                    "condition": "always"
+                }
+            ]
+        },
+        "equation_match": {
+            "id": "equation_match",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Match Equation",
+            "templateData": {
+                "question": "5 + 5 + 5 is the same as:",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "3x5",
+                        "isCorrect": true,
+                        "label": "3 x 5"
+                    },
+                    {
+                        "id": 2,
+                        "value": "5x5",
+                        "isCorrect": false,
+                        "label": "5 x 5"
+                    },
+                    {
+                        "id": 3,
+                        "value": "3+5",
+                        "isCorrect": false,
+                        "label": "3 + 5"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-equation.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Groups Master!",
+            "templateData": {
+                "congratsMessage": "You understand groups!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

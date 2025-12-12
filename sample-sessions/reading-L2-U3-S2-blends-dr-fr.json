@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L2-U3-S2-blends-dr-fr",
+    "metadata": {
+        "title": "Blends 'dr' and 'fr'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "'dr' is tricky; it can sound like 'jr'. 'fr' is easier (continuous+liquid).",
+        "instructionalGoal": "Blending: Decode initial R-blends /dr/ and /fr/.",
+        "targetSkills": [
+            "blends",
+            "r-blends"
+        ],
+        "prerequisites": [
+            "reading-L2-U3-S1-blends-br-cr"
+        ],
+        "learningObjectives": [
+            "Blend 'd' and 'r' (drum, drip)",
+            "Blend 'f' and 'r' (frog, from)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Drumming DR and Froggy FR",
+            "templateData": {
+                "text": "D and R play the drum! /dr/. F and R hop! /fr/.",
+                "audioUrl": "https://example.com/audio/L2-U3-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_dr",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_dr": {
+            "id": "practice_dr",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'dr'",
+            "templateData": {
+                "question": "Which word starts with /dr/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "drum",
+                        "isCorrect": true,
+                        "label": "🥁"
+                    },
+                    {
+                        "id": 2,
+                        "value": "dog",
+                        "isCorrect": false,
+                        "label": "🐶"
+                    },
+                    {
+                        "id": 3,
+                        "value": "dum",
+                        "isCorrect": false,
+                        "label": "🍬"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/drum.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_fr",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_fr": {
+            "id": "practice_fr",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'fr'",
+            "templateData": {
+                "question": "Which word starts with /fr/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "frog",
+                        "isCorrect": true,
+                        "label": "🐸"
+                    },
+                    {
+                        "id": 2,
+                        "value": "fog",
+                        "isCorrect": false,
+                        "label": "🌫️"
+                    },
+                    {
+                        "id": 3,
+                        "value": "log",
+                        "isCorrect": false,
+                        "label": "🪵"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/frog.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Fantastic!",
+            "templateData": {
+                "congratsMessage": "DR and FR done!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

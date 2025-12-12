@@ -1,0 +1,125 @@
+{
+    "sessionId": "reading-L3-U2-S7-review",
+    "metadata": {
+        "title": "Unit 2 Review: Long I",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 360,
+        "maxScore": 200,
+        "passingScore": 140,
+        "pedagogicalRationale": "Cumulative review of all Long I concepts.",
+        "instructionalGoal": "Mastery: Demonstrate retained knowledge of Long I.",
+        "targetSkills": [
+            "mastery-unit-2",
+            "fluency"
+        ],
+        "prerequisites": [
+            "reading-L3-U2-S6-sentences"
+        ],
+        "learningObjectives": [
+            "Confirm mastery of 'i_e' rule"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Long I Master",
+            "templateData": {
+                "text": "Time to shine! Let's review Long I.",
+                "audioUrl": "https://example.com/audio/L3-U2-S7-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "quiz_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_1": {
+            "id": "quiz_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Reading",
+            "templateData": {
+                "question": "Read: 'smile'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "smile",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "smell",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "mile",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/smile.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "quiz_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_2": {
+            "id": "quiz_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Missing Letters",
+            "templateData": {
+                "question": "Complete the word: 'k_te' (kite)",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "i_e",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "a_e",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "o_e",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/kite-spell.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Unit 2 Complete!",
+            "templateData": {
+                "congratsMessage": "You mastered Long I! On to Long O!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

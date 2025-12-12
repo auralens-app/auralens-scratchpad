@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L5-U1-S4-discrimination",
+    "metadata": {
+        "title": "Short A vs AR",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Distinguishing between Short A (cat) and AR (car). Critical for hearing the R-control.",
+        "instructionalGoal": "Discrimination: Switch between Short A and AR.",
+        "targetSkills": [
+            "r-controlled",
+            "discrimination",
+            "short-vowels"
+        ],
+        "prerequisites": [
+            "reading-L5-U1-S3-family-ark-ard"
+        ],
+        "learningObjectives": [
+            "Distinguish 'cat' vs 'car'",
+            "Distinguish 'hat' vs 'hard'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "A or AR?",
+            "templateData": {
+                "text": "Short A says /a/ like cat. AR says /ar/ like car. Listen!",
+                "audioUrl": "https://example.com/audio/L5-U1-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "pair_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "pair_1": {
+            "id": "pair_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Cat vs Cart",
+            "templateData": {
+                "question": "Which word is 'cart'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "cart",
+                        "isCorrect": true,
+                        "label": "🛒"
+                    },
+                    {
+                        "id": 2,
+                        "value": "cat",
+                        "isCorrect": false,
+                        "label": "🐱"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cot",
+                        "isCorrect": false,
+                        "label": "🛏️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/cat-cart.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "pair_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "pair_2": {
+            "id": "pair_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Had vs Hard",
+            "templateData": {
+                "question": "Which word is 'hard'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "hard",
+                        "isCorrect": true,
+                        "label": "🪨"
+                    },
+                    {
+                        "id": 2,
+                        "value": "had",
+                        "isCorrect": false,
+                        "label": "👌"
+                    },
+                    {
+                        "id": 3,
+                        "value": "hid",
+                        "isCorrect": false,
+                        "label": "🙈"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/hard.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Good Ears!",
+            "templateData": {
+                "congratsMessage": "You can hear the Pirate R!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

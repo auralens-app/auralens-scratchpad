@@ -1,0 +1,168 @@
+{
+    "sessionId": "math-G2-U1-S1-add-within-100",
+    "metadata": {
+        "title": "Adding Big Numbers",
+        "topic": "math",
+        "difficulty": "intermediate",
+        "estimatedDuration": 360,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Extending addition to 2-digit numbers.",
+        "instructionalGoal": "Operations: Add within 100.",
+        "targetSkills": [
+            "addition",
+            "place-value"
+        ],
+        "prerequisites": [],
+        "learningObjectives": [
+            "Add 20 + 30",
+            "Add 45 + 10"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Big Addition",
+            "templateData": {
+                "text": "Let's add tens! 20 plus 20 is 40. Think of 2 tens + 2 tens.",
+                "audioUrl": "https://example.com/audio/math-G2-U1-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "add_tens_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "add_tens_1": {
+            "id": "add_tens_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "30 + 10",
+            "templateData": {
+                "question": "What is 30 + 10?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "40",
+                        "isCorrect": true,
+                        "label": "40"
+                    },
+                    {
+                        "id": 2,
+                        "value": "50",
+                        "isCorrect": false,
+                        "label": "50"
+                    },
+                    {
+                        "id": 3,
+                        "value": "31",
+                        "isCorrect": false,
+                        "label": "31"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-tens.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "add_tens_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "add_tens_2": {
+            "id": "add_tens_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "50 + 20",
+            "templateData": {
+                "question": "What is 50 + 20?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "70",
+                        "isCorrect": true,
+                        "label": "70"
+                    },
+                    {
+                        "id": 2,
+                        "value": "80",
+                        "isCorrect": false,
+                        "label": "80"
+                    },
+                    {
+                        "id": 3,
+                        "value": "60",
+                        "isCorrect": false,
+                        "label": "60"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-tens.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "add_mixed",
+                    "condition": "always"
+                }
+            ]
+        },
+        "add_mixed": {
+            "id": "add_mixed",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "25 + 10",
+            "templateData": {
+                "question": "What is 25 + 10?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "35",
+                        "isCorrect": true,
+                        "label": "35"
+                    },
+                    {
+                        "id": 2,
+                        "value": "26",
+                        "isCorrect": false,
+                        "label": "26"
+                    },
+                    {
+                        "id": 3,
+                        "value": "45",
+                        "isCorrect": false,
+                        "label": "45"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-tens.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Tens Master!",
+            "templateData": {
+                "congratsMessage": "You can add tens!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

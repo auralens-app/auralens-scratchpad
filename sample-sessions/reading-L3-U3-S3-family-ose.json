@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L3-U3-S3-family-ose",
+    "metadata": {
+        "title": "Family 'ose'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "The '-ose' rime (nose, rose, hose).",
+        "instructionalGoal": "Decoding: Read words in the 'ose' family.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L3-U3-S2-family-one"
+        ],
+        "learningObjectives": [
+            "Read 'ose' words (nose, rose, hose)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Smell the Rose",
+            "templateData": {
+                "text": "O-S-E says /ose/. Smell the rose with your nose!",
+                "audioUrl": "https://example.com/audio/L3-U3-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_nose",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_nose": {
+            "id": "read_nose",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: nose",
+            "templateData": {
+                "question": "Which picture is a 'nose'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "nose",
+                        "isCorrect": true,
+                        "label": "👃"
+                    },
+                    {
+                        "id": 2,
+                        "value": "no",
+                        "isCorrect": false,
+                        "label": "❌"
+                    },
+                    {
+                        "id": 3,
+                        "value": "note",
+                        "isCorrect": false,
+                        "label": "📝"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/nose.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_rose",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_rose": {
+            "id": "read_rose",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: rose",
+            "templateData": {
+                "question": "Read: 'rose'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "rose",
+                        "isCorrect": true,
+                        "label": "🌹"
+                    },
+                    {
+                        "id": 2,
+                        "value": "rise",
+                        "isCorrect": false,
+                        "label": "🌅"
+                    },
+                    {
+                        "id": 3,
+                        "value": "rot",
+                        "isCorrect": false,
+                        "label": "🍂"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/rose.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Sweet!",
+            "templateData": {
+                "congratsMessage": "A rose by any other name... you read it!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

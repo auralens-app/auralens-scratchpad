@@ -1,0 +1,165 @@
+{
+    "sessionId": "reading-L2-U5-S7-final-exam",
+    "metadata": {
+        "title": "Level 2 Final Exam",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 600,
+        "maxScore": 300,
+        "passingScore": 200,
+        "pedagogicalRationale": "Comprehensive assessment of Digraphs, L-Blends, R-Blends, S-Blends, and Ending Blends.",
+        "instructionalGoal": "Course Mastery: Verify acquisition of all Level 2 skills.",
+        "targetSkills": [
+            "fluency",
+            "mastery-level-2",
+            "decoding"
+        ],
+        "prerequisites": [
+            "reading-L2-U5-S6-mixed-endings"
+        ],
+        "learningObjectives": [
+            "Review all Digraphs and Blends",
+            "Read complex 4-5 letter words"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Level 2 Finale",
+            "templateData": {
+                "text": "You made it to the end of Level 2! Digraphs, Blends, and more! Show me everything.",
+                "audioUrl": "https://example.com/audio/L2-final-intro.mp3",
+                "duration": 45,
+                "awardScoreForCompletion": 30
+            },
+            "transitions": [
+                {
+                    "to": "digraph_mix",
+                    "condition": "always"
+                }
+            ]
+        },
+        "digraph_mix": {
+            "id": "digraph_mix",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Digraph Power",
+            "templateData": {
+                "question": "Which word has /ch/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "chimp",
+                        "isCorrect": true,
+                        "label": "🐒"
+                    },
+                    {
+                        "id": 2,
+                        "value": "shrimp",
+                        "isCorrect": false,
+                        "label": "🦐"
+                    },
+                    {
+                        "id": 3,
+                        "value": "limp",
+                        "isCorrect": false,
+                        "label": "🦶"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/digraph-mix.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 50,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "blend_mix",
+                    "condition": "always"
+                }
+            ]
+        },
+        "blend_mix": {
+            "id": "blend_mix",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Blend Master",
+            "templateData": {
+                "question": "Read the word: 'crust'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "crust",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "trust",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "rust",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/crust.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 50,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "sentence_final",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sentence_final": {
+            "id": "sentence_final",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Grand Sentence",
+            "templateData": {
+                "question": "Read: 'The black skunk smells bad.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "The black skunk smells bad.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "The back bunk spells dad.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "The black stump smells sad.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/final-sentence-l2.riv",
+                "timerSeconds": 40,
+                "scoreIfCorrect": 70,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Level 2 Graduated!",
+            "templateData": {
+                "congratsMessage": "You are a Reading Superstar! Level 2 Complete! 🚀",
+                "showFinalScore": true,
+                "showPathTaken": true,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L1-U3-S3-sound-g-h",
+    "metadata": {
+        "title": "Sounds 'g' and 'h'",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 180,
+        "maxScore": 100,
+        "passingScore": 60,
+        "pedagogicalRationale": "'g' (hard sound) and 'h' (aspirate) are introduced to unlock words like 'hot', 'hog', 'got'.",
+        "instructionalGoal": "Phoneme Identification: Recognize /g/ and /h/.",
+        "targetSkills": [
+            "phoneme-identification",
+            "sound-recognition-g",
+            "sound-recognition-h"
+        ],
+        "prerequisites": [
+            "sound-recognition-k"
+        ],
+        "learningObjectives": [
+            "Recognize the /g/ sound",
+            "Recognize the /h/ sound"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "G and H",
+            "templateData": {
+                "text": "G makes a gulping sound /g/ /g/. H makes a hot sigh /h/ /h/.",
+                "audioUrl": "https://example.com/audio/L1-U3-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_g",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_g": {
+            "id": "practice_g",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find the 'g'",
+            "templateData": {
+                "question": "Which one starts with /g/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "goat",
+                        "isCorrect": true,
+                        "label": "🐐"
+                    },
+                    {
+                        "id": 2,
+                        "value": "coat",
+                        "isCorrect": false,
+                        "label": "🧥"
+                    },
+                    {
+                        "id": 3,
+                        "value": "boat",
+                        "isCorrect": false,
+                        "label": "🚤"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/goat.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_h",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_h": {
+            "id": "practice_h",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find the 'h'",
+            "templateData": {
+                "question": "Which one starts with /h/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "hat",
+                        "isCorrect": true,
+                        "label": "🎩"
+                    },
+                    {
+                        "id": 2,
+                        "value": "cat",
+                        "isCorrect": false,
+                        "label": "🐱"
+                    },
+                    {
+                        "id": 3,
+                        "value": "bat",
+                        "isCorrect": false,
+                        "label": "🦇"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/hat.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Good Job!",
+            "templateData": {
+                "congratsMessage": "You found G and H!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

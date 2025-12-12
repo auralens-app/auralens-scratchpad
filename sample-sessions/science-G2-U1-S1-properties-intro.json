@@ -1,0 +1,130 @@
+{
+    "sessionId": "science-G2-U1-S1-properties-intro",
+    "metadata": {
+        "title": "What's it Made Of?",
+        "topic": "science",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Observing physical properties of objects (color, texture, hardness).",
+        "instructionalGoal": "Observation: Describe material properties.",
+        "targetSkills": [
+            "observation",
+            "properties-of-matter"
+        ],
+        "prerequisites": [],
+        "learningObjectives": [
+            "Describe objects by color, shape, texture",
+            "Identify hard vs soft"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Matter Matters",
+            "templateData": {
+                "text": "Everything is made of matter. We can describe matter. Is it red? Is it hard?",
+                "audioUrl": "https://example.com/audio/science-G2-U1-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "describe_rock",
+                    "condition": "always"
+                }
+            ]
+        },
+        "describe_rock": {
+            "id": "describe_rock",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "A Rock",
+            "templateData": {
+                "question": "How does a rock feel?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "hard",
+                        "isCorrect": true,
+                        "label": "🪨 Hard"
+                    },
+                    {
+                        "id": 2,
+                        "value": "soft",
+                        "isCorrect": false,
+                        "label": "🧸 Soft"
+                    },
+                    {
+                        "id": 3,
+                        "value": "wet",
+                        "isCorrect": false,
+                        "label": "💧 Wet"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/science-rock.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "describe_feather",
+                    "condition": "always"
+                }
+            ]
+        },
+        "describe_feather": {
+            "id": "describe_feather",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "A Feather",
+            "templateData": {
+                "question": "How does a feather feel?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "soft",
+                        "isCorrect": true,
+                        "label": "🪶 Soft"
+                    },
+                    {
+                        "id": 2,
+                        "value": "heavy",
+                        "isCorrect": false,
+                        "label": "🏋️ Heavy"
+                    },
+                    {
+                        "id": 3,
+                        "value": "hard",
+                        "isCorrect": false,
+                        "label": "🔨 Hard"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/science-feather.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Great Observer!",
+            "templateData": {
+                "congratsMessage": "You can describe matter!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

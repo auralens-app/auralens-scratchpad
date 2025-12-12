@@ -1,0 +1,129 @@
+{
+    "sessionId": "reading-L1-U2-S5-family-it",
+    "metadata": {
+        "title": "The 'it' Word Family",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "learningObjectives": [
+            "Read words in the 'it' family (sit, hit, bit, fit)",
+            "Match 'it' words to pictures"
+        ],
+        "pedagogicalRationale": "The 'it' family is highly productive. By applying the onset-rime strategy (s-it, h-it), children can rapidly expand their reading vocabulary.",
+        "instructionalGoal": "Decoding: Apply onset-rime patterns to read 'it' family words.",
+        "targetSkills": [
+            "decoding",
+            "word-family-it"
+        ],
+        "prerequisites": [
+            "vc-blending"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "The 'it' Family",
+            "templateData": {
+                "text": "Welcome to the 'it' family! Meet Sit, Hit, and Fit.",
+                "audioUrl": "https://example.com/audio/L1-U2-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "word_sit",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_sit": {
+            "id": "word_sit",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read it: sit",
+            "templateData": {
+                "question": "Which one shows 'sit'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "sit",
+                        "isCorrect": true,
+                        "label": "🪑"
+                    },
+                    {
+                        "id": 2,
+                        "value": "hit",
+                        "isCorrect": false,
+                        "label": "🏏"
+                    },
+                    {
+                        "id": 3,
+                        "value": "sat",
+                        "isCorrect": false,
+                        "label": "🪑"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/sit.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "word_hit",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_hit": {
+            "id": "word_hit",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read it: hit",
+            "templateData": {
+                "question": "Which word is 'hit'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "hit",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "hat",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "hot",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/hit.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "You did it!",
+            "templateData": {
+                "congratsMessage": "You know the 'it' family!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

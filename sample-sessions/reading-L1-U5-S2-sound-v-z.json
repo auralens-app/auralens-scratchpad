@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L1-U5-S2-sound-v-z",
+    "metadata": {
+        "title": "Sounds 'v' and 'z'",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 180,
+        "maxScore": 100,
+        "passingScore": 60,
+        "pedagogicalRationale": "Voiced fricatives 'v' and 'z' are distinctive continuous sounds. They appear in common CVC words like 'vet' and 'zip'.",
+        "instructionalGoal": "Phoneme Identification: Recognize /v/ and /z/.",
+        "targetSkills": [
+            "phoneme-identification",
+            "sound-recognition-v",
+            "sound-recognition-z"
+        ],
+        "prerequisites": [
+            "sound-recognition-e"
+        ],
+        "learningObjectives": [
+            "Recognize the /v/ sound",
+            "Recognize the /z/ sound"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Vroom V and Zigzag Z",
+            "templateData": {
+                "text": "V goes /vvv/ like a van. Z goes /zzz/ like a bee.",
+                "audioUrl": "https://example.com/audio/L1-U5-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_v",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_v": {
+            "id": "practice_v",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find /v/",
+            "templateData": {
+                "question": "Which picture starts with /v/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "van",
+                        "isCorrect": true,
+                        "label": "🚐"
+                    },
+                    {
+                        "id": 2,
+                        "value": "fan",
+                        "isCorrect": false,
+                        "label": "🌬️"
+                    },
+                    {
+                        "id": 3,
+                        "value": "pan",
+                        "isCorrect": false,
+                        "label": "🍳"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/van.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_z",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_z": {
+            "id": "practice_z",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find /z/",
+            "templateData": {
+                "question": "Which one starts with /z/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "zebra",
+                        "isCorrect": true,
+                        "label": "🦓"
+                    },
+                    {
+                        "id": 2,
+                        "value": "snake",
+                        "isCorrect": false,
+                        "label": "🐍"
+                    },
+                    {
+                        "id": 3,
+                        "value": "sun",
+                        "isCorrect": false,
+                        "label": "☀️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/zebra.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Zoom!",
+            "templateData": {
+                "congratsMessage": "V and Z mastered!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

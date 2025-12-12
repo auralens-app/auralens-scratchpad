@@ -1,0 +1,126 @@
+{
+    "sessionId": "reading-L3-U2-S6-sentences",
+    "metadata": {
+        "title": "Reading Sentences: I",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Reading sentences contextualizes Long I words.",
+        "instructionalGoal": "Fluency: Read sentences with Long I words.",
+        "targetSkills": [
+            "reading-comprehension",
+            "fluency",
+            "cvce"
+        ],
+        "prerequisites": [
+            "reading-L3-U2-S5-discrimination"
+        ],
+        "learningObjectives": [
+            "Read sentences like 'I like to ride my bike'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Sentence Time",
+            "templateData": {
+                "text": "Let's read! Mike and his bike.",
+                "audioUrl": "https://example.com/audio/L3-U2-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_1": {
+            "id": "read_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Mike's Bike",
+            "templateData": {
+                "question": "Read: 'Mike likes to ride his bike.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "Mike likes to ride his bike.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "Mick licks his back.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "Mike likes a hike.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/mike-bike.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_2": {
+            "id": "read_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Fine Time",
+            "templateData": {
+                "question": "Read: 'It is a fine time to dine.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "It is a fine time to dine.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "It is a fin tim to din.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "It is five times nine.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/fine-dine.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "You Read It!",
+            "templateData": {
+                "congratsMessage": "You are reading long I sentences!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

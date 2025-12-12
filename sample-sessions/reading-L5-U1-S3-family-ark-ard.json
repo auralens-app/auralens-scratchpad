@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L5-U1-S3-family-ark-ard",
+    "metadata": {
+        "title": "Families 'ark' & 'ard'",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "Common 'ar' families: -ark (park, dark, shark) and -ard (hard, card, yard).",
+        "instructionalGoal": "Decoding: Read words in 'ark' and 'ard' families.",
+        "targetSkills": [
+            "r-controlled",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L5-U1-S2-family-art-arm"
+        ],
+        "learningObjectives": [
+            "Read 'park', 'shark'",
+            "Read 'card', 'yard'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Shark in the Park",
+            "templateData": {
+                "text": "Is there a shark in the park? No, just a card in the yard.",
+                "audioUrl": "https://example.com/audio/L5-U1-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_shark",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_shark": {
+            "id": "read_shark",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: shark",
+            "templateData": {
+                "question": "Which picture is 'shark'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "shark",
+                        "isCorrect": true,
+                        "label": "🦈"
+                    },
+                    {
+                        "id": 2,
+                        "value": "shack",
+                        "isCorrect": false,
+                        "label": "🏚️"
+                    },
+                    {
+                        "id": 3,
+                        "value": "shock",
+                        "isCorrect": false,
+                        "label": "⚡"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/shark.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_card",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_card": {
+            "id": "read_card",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: card",
+            "templateData": {
+                "question": "Read: 'card'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "card",
+                        "isCorrect": true,
+                        "label": "🃏"
+                    },
+                    {
+                        "id": 2,
+                        "value": "cord",
+                        "isCorrect": false,
+                        "label": "🔌"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cad",
+                        "isCorrect": false,
+                        "label": "🖥️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/card.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Smart!",
+            "templateData": {
+                "congratsMessage": "You are smart!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

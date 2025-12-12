@@ -1,0 +1,71 @@
+{
+    "pathId": "learning-path-science-g4",
+    "title": "Science G4: Energy & Systems",
+    "topic": "science",
+    "category": "Science",
+    "difficulty": "advanced",
+    "description": "Investigate energy transfer, waves used for information, earth's changing surface, and plant/animal structures.",
+    "targetAudience": "Grade 4",
+    "educationalContext": {
+        "curriculumGoal": "Energy conservation and Earth systems.",
+        "pedagogicalApproach": "Model-based reasoning and evidence.",
+        "targetAudience": "Grade 4",
+        "learningOutcome": "Model energy transfer, describe erosion, explain senses."
+    },
+    "modules": [
+        {
+            "moduleId": "science-G4-U1-S1-energy-motion",
+            "order": 1,
+            "isMandatory": true,
+            "prerequisites": []
+        },
+        {
+            "moduleId": "science-G4-U1-S2-energy-transfer",
+            "order": 2,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G4-U1-S1-energy-motion"
+            ]
+        },
+        {
+            "moduleId": "science-G4-U1-S3-collisions",
+            "order": 3,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G4-U1-S2-energy-transfer"
+            ]
+        },
+        {
+            "moduleId": "science-G4-U1-S4-sound-waves",
+            "order": 4,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G4-U1-S3-collisions"
+            ]
+        },
+        {
+            "moduleId": "science-G4-U1-S5-light-reflection",
+            "order": 5,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G4-U1-S4-sound-waves"
+            ]
+        },
+        {
+            "moduleId": "science-G4-U1-S6-review-game",
+            "order": 6,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G4-U1-S5-light-reflection"
+            ]
+        },
+        {
+            "moduleId": "science-G4-U1-S7-unit-test",
+            "order": 7,
+            "isMandatory": true,
+            "prerequisites": [
+                "science-G4-U1-S6-review-game"
+            ]
+        }
+    ]
+}

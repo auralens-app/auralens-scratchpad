@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L1-U3-S1-sound-o",
+    "metadata": {
+        "title": "Short 'o' Sound",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 180,
+        "maxScore": 100,
+        "passingScore": 60,
+        "pedagogicalRationale": "Short 'o' is a distinct open vowel. Its mouth shape is very different from 'a' and 'i', aiding in visual articulation cues.",
+        "instructionalGoal": "Phoneme Isolation: Isolate /o/ in initial and medial positions.",
+        "targetSkills": [
+            "phoneme-isolation",
+            "sound-recognition-o"
+        ],
+        "prerequisites": [
+            "mastery-unit-2"
+        ],
+        "learningObjectives": [
+            "Recognize the short 'o' sound",
+            "Identify words starting with 'o'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Meet Letter O",
+            "templateData": {
+                "text": "Say hello to O! It makes the /o/ sound. Open your mouth like an O. /o/ /o/ octopus.",
+                "audioUrl": "https://example.com/audio/L1-U3-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_1": {
+            "id": "practice_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find the 'o' sound",
+            "templateData": {
+                "question": "Which one starts with /o/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "octopus",
+                        "isCorrect": true,
+                        "label": "🐙"
+                    },
+                    {
+                        "id": 2,
+                        "value": "apple",
+                        "isCorrect": false,
+                        "label": "🍎"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cat",
+                        "isCorrect": false,
+                        "label": "🐱"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/octopus.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_2": {
+            "id": "practice_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Listen for 'o'",
+            "templateData": {
+                "question": "Which word has /o/ in the middle?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "pot",
+                        "isCorrect": true,
+                        "label": "🍲"
+                    },
+                    {
+                        "id": 2,
+                        "value": "pat",
+                        "isCorrect": false,
+                        "label": "👋"
+                    },
+                    {
+                        "id": 3,
+                        "value": "pit",
+                        "isCorrect": false,
+                        "label": "🕳️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/pot.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Excellent!",
+            "templateData": {
+                "congratsMessage": "You know the /o/ sound!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

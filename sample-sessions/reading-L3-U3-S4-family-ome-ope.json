@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L3-U3-S4-family-ome-ope",
+    "metadata": {
+        "title": "Families 'ome' & 'ope'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "Mixing 'ome' (home) and 'ope' (rope). Common long O families.",
+        "instructionalGoal": "Decoding: Read words in 'ome' and 'ope' families.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L3-U3-S3-family-ose"
+        ],
+        "learningObjectives": [
+            "Read 'ome' words (home, dome)",
+            "Read 'ope' words (rope, hope)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Go Home",
+            "templateData": {
+                "text": "Go home! Pull the rope!",
+                "audioUrl": "https://example.com/audio/L3-U3-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_home",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_home": {
+            "id": "read_home",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: home",
+            "templateData": {
+                "question": "Which picture is 'home'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "home",
+                        "isCorrect": true,
+                        "label": "🏠"
+                    },
+                    {
+                        "id": 2,
+                        "value": "ham",
+                        "isCorrect": false,
+                        "label": "🍖"
+                    },
+                    {
+                        "id": 3,
+                        "value": "him",
+                        "isCorrect": false,
+                        "label": "👦"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/home.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_rope",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_rope": {
+            "id": "read_rope",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: rope",
+            "templateData": {
+                "question": "Read: 'rope'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "rope",
+                        "isCorrect": true,
+                        "label": "🪢"
+                    },
+                    {
+                        "id": 2,
+                        "value": "robe",
+                        "isCorrect": false,
+                        "label": "👘"
+                    },
+                    {
+                        "id": 3,
+                        "value": "ripe",
+                        "isCorrect": false,
+                        "label": "🍌"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/rope.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Welcome Home!",
+            "templateData": {
+                "congratsMessage": "You know your O's!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

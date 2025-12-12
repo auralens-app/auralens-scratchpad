@@ -1,0 +1,170 @@
+{
+    "sessionId": "math-G1-U1-S1-add-within-10",
+    "metadata": {
+        "title": "Adding to 10",
+        "topic": "math",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Basic addition facts within 10 using visual counters.",
+        "instructionalGoal": "Operations: Add numbers with sum up to 10.",
+        "targetSkills": [
+            "addition",
+            "operations"
+        ],
+        "prerequisites": [
+            "math-K-U1-S7-unit-test"
+        ],
+        "learningObjectives": [
+            "Interpret '+' as putting together",
+            "Solve simple addition problems like 2 + 3"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Let's Add!",
+            "templateData": {
+                "text": "Addition means putting things together. 2 apples plus 1 apple makes 3 apples!",
+                "audioUrl": "https://example.com/audio/math-G1-U1-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "add_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "add_1": {
+            "id": "add_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "2 + 2",
+            "templateData": {
+                "question": "What is 2 + 2?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "4",
+                        "isCorrect": true,
+                        "label": "4"
+                    },
+                    {
+                        "id": 2,
+                        "value": "3",
+                        "isCorrect": false,
+                        "label": "3"
+                    },
+                    {
+                        "id": 3,
+                        "value": "5",
+                        "isCorrect": false,
+                        "label": "5"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-plus.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "add_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "add_2": {
+            "id": "add_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "3 + 4",
+            "templateData": {
+                "question": "What is 3 + 4?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "7",
+                        "isCorrect": true,
+                        "label": "7"
+                    },
+                    {
+                        "id": 2,
+                        "value": "6",
+                        "isCorrect": false,
+                        "label": "6"
+                    },
+                    {
+                        "id": 3,
+                        "value": "8",
+                        "isCorrect": false,
+                        "label": "8"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-plus.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "add_3",
+                    "condition": "always"
+                }
+            ]
+        },
+        "add_3": {
+            "id": "add_3",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "5 + 5",
+            "templateData": {
+                "question": "What is 5 + 5?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "10",
+                        "isCorrect": true,
+                        "label": "10"
+                    },
+                    {
+                        "id": 2,
+                        "value": "9",
+                        "isCorrect": false,
+                        "label": "9"
+                    },
+                    {
+                        "id": 3,
+                        "value": "11",
+                        "isCorrect": false,
+                        "label": "11"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/math-plus.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Good Adding!",
+            "templateData": {
+                "congratsMessage": "You are adding up!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

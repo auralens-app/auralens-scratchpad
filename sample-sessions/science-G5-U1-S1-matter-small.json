@@ -1,0 +1,130 @@
+{
+    "sessionId": "science-G5-U1-S1-matter-small",
+    "metadata": {
+        "title": "Matter is Small",
+        "topic": "science",
+        "difficulty": "advanced",
+        "estimatedDuration": 360,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Understanding matter is made of particles too small to see.",
+        "instructionalGoal": "Concept: Matter is particles.",
+        "targetSkills": [
+            "matter",
+            "chemistry-intro"
+        ],
+        "prerequisites": [],
+        "learningObjectives": [
+            "Understand matter is made of particles",
+            "Air has weight (is matter)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Invisible Particles",
+            "templateData": {
+                "text": "Matter is made of tiny particles. So small you can't see them! Even air is made of particles.",
+                "audioUrl": "https://example.com/audio/science-G5-U1-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "balloon_weight",
+                    "condition": "always"
+                }
+            ]
+        },
+        "balloon_weight": {
+            "id": "balloon_weight",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Air Weight",
+            "templateData": {
+                "question": "Does air weigh anything?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "yes",
+                        "isCorrect": true,
+                        "label": "Yes"
+                    },
+                    {
+                        "id": 2,
+                        "value": "no",
+                        "isCorrect": false,
+                        "label": "No"
+                    },
+                    {
+                        "id": 3,
+                        "value": "sometimes",
+                        "isCorrect": false,
+                        "label": "Sometimes"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/science-balloon.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "particle_view",
+                    "condition": "always"
+                }
+            ]
+        },
+        "particle_view": {
+            "id": "particle_view",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Zoom In",
+            "templateData": {
+                "question": "If you zoom into a rock, what would you see?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "particles",
+                        "isCorrect": true,
+                        "label": "Tiny Particles ⚛️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "nothing",
+                        "isCorrect": false,
+                        "label": "Nothing 🚫"
+                    },
+                    {
+                        "id": 3,
+                        "value": "sand",
+                        "isCorrect": false,
+                        "label": "Just Sand 🏖️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/science-zoom.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Particle Pro!",
+            "templateData": {
+                "congratsMessage": "You understand the tiny world!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

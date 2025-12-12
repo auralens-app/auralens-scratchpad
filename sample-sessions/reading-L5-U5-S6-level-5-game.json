@@ -1,0 +1,169 @@
+{
+    "sessionId": "reading-L5-U5-S6-level-5-game",
+    "metadata": {
+        "title": "Level 5 Review Game",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 200,
+        "passingScore": 140,
+        "pedagogicalRationale": "Fun, fast-paced review of Level 5 content (ar, or, er, ou, oi, au, oo).",
+        "instructionalGoal": "Fluency: Rapid retrieval of advanced phonics patterns.",
+        "targetSkills": [
+            "fluency",
+            "advanced-phonics"
+        ],
+        "prerequisites": [
+            "reading-L5-U5-S5-discrimination"
+        ],
+        "learningObjectives": [
+            "Rapidly identify advanced phonics words"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Phonics Master Game",
+            "templateData": {
+                "text": "Go! Find the words fast.",
+                "audioUrl": "https://example.com/audio/L5-U5-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "game_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "game_1": {
+            "id": "game_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find Shark",
+            "templateData": {
+                "question": "Quick! Find 'shark'!",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "shark",
+                        "isCorrect": true,
+                        "label": "🦈"
+                    },
+                    {
+                        "id": 2,
+                        "value": "shock",
+                        "isCorrect": false,
+                        "label": "⚡"
+                    },
+                    {
+                        "id": 3,
+                        "value": "share",
+                        "isCorrect": false,
+                        "label": "🤝"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/shark.riv",
+                "timerSeconds": 10,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "game_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "game_2": {
+            "id": "game_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find Moon",
+            "templateData": {
+                "question": "Quick! Find 'moon'!",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "moon",
+                        "isCorrect": true,
+                        "label": "🌙"
+                    },
+                    {
+                        "id": 2,
+                        "value": "moan",
+                        "isCorrect": false,
+                        "label": "😫"
+                    },
+                    {
+                        "id": 3,
+                        "value": "man",
+                        "isCorrect": false,
+                        "label": "👨"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/moon.riv",
+                "timerSeconds": 10,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "game_3",
+                    "condition": "always"
+                }
+            ]
+        },
+        "game_3": {
+            "id": "game_3",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find Cloud",
+            "templateData": {
+                "question": "Quick! Find 'cloud'!",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "cloud",
+                        "isCorrect": true,
+                        "label": "☁️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "clod",
+                        "isCorrect": false,
+                        "label": "🧱"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cold",
+                        "isCorrect": false,
+                        "label": "❄️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/cloud.riv",
+                "timerSeconds": 10,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "You are Fast!",
+            "templateData": {
+                "congratsMessage": "Phonics Champion!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

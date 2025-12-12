@@ -1,0 +1,49 @@
+{
+    "sessionId": "reading-beg-sight-words-001",
+    "metadata": {
+        "title": "First 10 Sight Words",
+        "topic": "Reading",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 100,
+        "passingScore": 60,
+        "description": "Master the most common words that appear in books. Memorize them to read faster!",
+        "learningObjectives": [
+            "Recognize 'the', 'and', 'is' instantly",
+            "Read simple sentences using sight words"
+        ],
+        "tags": [
+            "sight-words",
+            "reading",
+            "beginner"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextOnlyTemplate",
+            "title": "Meet the Words",
+            "templateData": {
+                "text": "Here are your special words for today. You don't sound them out, you just know them!\n\nTHE\nOF\nAND\nA\nTO\nIN\nIS\nYOU\nTHAT\nIT",
+                "awardScoreForCompletion": 50
+            },
+            "transitions": [
+                {
+                    "to": "quiz",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz": {
+            "id": "quiz",
+            "template": "TextOnlyTemplate",
+            "title": "Sentence Challenge",
+            "templateData": {
+                "text": "Find the sight words in this sentence:\n\n'THE cat IS on THE mat.'\n\n(Hint: There are 3 sight words here!)",
+                "awardScoreForCompletion": 50
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

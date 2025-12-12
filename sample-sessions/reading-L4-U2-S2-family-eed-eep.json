@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L4-U2-S2-family-eed-eep",
+    "metadata": {
+        "title": "Families 'eed' & 'eep'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "Common 'ee' families: -eed (seed, feed) and -eep (sheep, jeep).",
+        "instructionalGoal": "Decoding: Read words in 'eed' and 'eep' families.",
+        "targetSkills": [
+            "vowel-teams",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L4-U2-S1-team-ee"
+        ],
+        "learningObjectives": [
+            "Read 'seed', 'feed'",
+            "Read 'sheep', 'jeep'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Sheep and Seeds",
+            "templateData": {
+                "text": "Feed the sheep! Plant the seeds!",
+                "audioUrl": "https://example.com/audio/L4-U2-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_seed",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_seed": {
+            "id": "read_seed",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: seed",
+            "templateData": {
+                "question": "Read: 'seed'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "seed",
+                        "isCorrect": true,
+                        "label": "🌰"
+                    },
+                    {
+                        "id": 2,
+                        "value": "sad",
+                        "isCorrect": false,
+                        "label": "😢"
+                    },
+                    {
+                        "id": 3,
+                        "value": "sed",
+                        "isCorrect": false,
+                        "label": "❌"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/seed.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_sheep",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_sheep": {
+            "id": "read_sheep",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: sheep",
+            "templateData": {
+                "question": "Read: 'sheep'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "sheep",
+                        "isCorrect": true,
+                        "label": "🐑"
+                    },
+                    {
+                        "id": 2,
+                        "value": "ship",
+                        "isCorrect": false,
+                        "label": "🚢"
+                    },
+                    {
+                        "id": 3,
+                        "value": "shop",
+                        "isCorrect": false,
+                        "label": "🛒"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/sheep.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Beep Beep!",
+            "templateData": {
+                "congratsMessage": "Beep Beep! Good reading.",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

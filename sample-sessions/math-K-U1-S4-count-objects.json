@@ -1,0 +1,169 @@
+{
+    "sessionId": "math-K-U1-S4-count-objects",
+    "metadata": {
+        "title": "Count the Toys",
+        "topic": "math",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "One-to-one correspondence counting practice.",
+        "instructionalGoal": "Counting: Count a group of objects.",
+        "targetSkills": [
+            "counting"
+        ],
+        "prerequisites": [
+            "math-K-U1-S3-recognize-numbers"
+        ],
+        "learningObjectives": [
+            "Count 2 cars",
+            "Count 4 balls"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Toy Count",
+            "templateData": {
+                "text": "Look at the toys! How many are there?",
+                "audioUrl": "https://example.com/audio/math-K-U1-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "count_cars",
+                    "condition": "always"
+                }
+            ]
+        },
+        "count_cars": {
+            "id": "count_cars",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Cars",
+            "templateData": {
+                "question": "How many cars?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "2",
+                        "isCorrect": true,
+                        "label": "2️⃣"
+                    },
+                    {
+                        "id": 2,
+                        "value": "1",
+                        "isCorrect": false,
+                        "label": "1️⃣"
+                    },
+                    {
+                        "id": 3,
+                        "value": "5",
+                        "isCorrect": false,
+                        "label": "5️⃣"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/two-cars.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "count_balls",
+                    "condition": "always"
+                }
+            ]
+        },
+        "count_balls": {
+            "id": "count_balls",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Balls",
+            "templateData": {
+                "question": "How many balls?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "4",
+                        "isCorrect": true,
+                        "label": "4️⃣"
+                    },
+                    {
+                        "id": 2,
+                        "value": "3",
+                        "isCorrect": false,
+                        "label": "3️⃣"
+                    },
+                    {
+                        "id": 3,
+                        "value": "6",
+                        "isCorrect": false,
+                        "label": "6️⃣"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/four-balls.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "count_blocks",
+                    "condition": "always"
+                }
+            ]
+        },
+        "count_blocks": {
+            "id": "count_blocks",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Blocks",
+            "templateData": {
+                "question": "How many blocks?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "6",
+                        "isCorrect": true,
+                        "label": "6️⃣"
+                    },
+                    {
+                        "id": 2,
+                        "value": "5",
+                        "isCorrect": false,
+                        "label": "5️⃣"
+                    },
+                    {
+                        "id": 3,
+                        "value": "7",
+                        "isCorrect": false,
+                        "label": "7️⃣"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/six-blocks.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Good Counting!",
+            "templateData": {
+                "congratsMessage": "So many toys!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

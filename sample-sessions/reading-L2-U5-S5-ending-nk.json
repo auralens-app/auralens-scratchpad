@@ -1,0 +1,129 @@
+{
+    "sessionId": "reading-L2-U5-S5-ending-nk",
+    "metadata": {
+        "title": "Ending Blend 'nk'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "'nk' is a 'glued' sound (pink, bank). The /n/ becomes /ng/ before /k/, making it a distinct unit to learn.",
+        "instructionalGoal": "Decoding: Read words with ending /nk/.",
+        "targetSkills": [
+            "ending-blends",
+            "decoding",
+            "glued-sounds"
+        ],
+        "prerequisites": [
+            "reading-L2-U5-S4-ending-nt"
+        ],
+        "learningObjectives": [
+            "Read words ending in 'nk' (pink, bank)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Ending NK",
+            "templateData": {
+                "text": "N and K make a honking sound! /nk/. Pi-nk. Ba-nk.",
+                "audioUrl": "https://example.com/audio/L2-U5-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_nk",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_nk": {
+            "id": "practice_nk",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'nk' End",
+            "templateData": {
+                "question": "Which word ends with /nk/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "sink",
+                        "isCorrect": true,
+                        "label": "🚰"
+                    },
+                    {
+                        "id": 2,
+                        "value": "sing",
+                        "isCorrect": false,
+                        "label": "🎤"
+                    },
+                    {
+                        "id": 3,
+                        "value": "sin",
+                        "isCorrect": false,
+                        "label": "😈"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/sink.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_nk",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_nk": {
+            "id": "read_nk",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: bank",
+            "templateData": {
+                "question": "Read: 'bank'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "bank",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "back",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "bang",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/bank.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "In the Pink!",
+            "templateData": {
+                "congratsMessage": "You mastered ending NK!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

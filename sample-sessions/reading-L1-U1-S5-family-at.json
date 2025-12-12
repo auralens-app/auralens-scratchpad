@@ -1,0 +1,202 @@
+{
+    "sessionId": "reading-L1-U1-S5-family-at",
+    "metadata": {
+        "title": "The 'at' Word Family",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Word families (rimes) leverage pattern recognition. Once a child knows 'at', they can easily decode c-at, b-at, etc., by just changing the onset. This builds reading fluency and confidence.",
+        "instructionalGoal": "Decoding: Apply onset-rime patterns to read CVC words.",
+        "targetSkills": [
+            "decoding",
+            "word-family-at"
+        ],
+        "prerequisites": [
+            "vc-blending"
+        ],
+        "learningObjectives": [
+            "Read words in the 'at' family (cat, bat, mat, sat)",
+            "Match 'at' words to pictures"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "The 'at' Family",
+            "templateData": {
+                "text": "Welcome to the 'at' family house! Everyone here has a name that ends in 'at'. Meet Cat, Bat, and Mat.",
+                "audioUrl": "https://example.com/audio/L1-U1-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "word_cat",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_cat": {
+            "id": "word_cat",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read it: cat",
+            "templateData": {
+                "question": "Which word is 'cat'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "cat",
+                        "isCorrect": true,
+                        "label": "cat"
+                    },
+                    {
+                        "id": 2,
+                        "value": "bat",
+                        "isCorrect": false,
+                        "label": "bat"
+                    },
+                    {
+                        "id": 3,
+                        "value": "sat",
+                        "isCorrect": false,
+                        "label": "sat"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/cat.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "word_bat",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_bat": {
+            "id": "word_bat",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read it: bat",
+            "templateData": {
+                "question": "Which picture shows a 'bat'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "bat",
+                        "isCorrect": true,
+                        "label": "🦇"
+                    },
+                    {
+                        "id": 2,
+                        "value": "hat",
+                        "isCorrect": false,
+                        "label": "🎩"
+                    },
+                    {
+                        "id": 3,
+                        "value": "mat",
+                        "isCorrect": false,
+                        "label": "🚪"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/bat.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "word_sat",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_sat": {
+            "id": "word_sat",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read it: sat",
+            "templateData": {
+                "question": "Who 'sat' on the mat?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "The cat sat.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "The bat sat.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "The rat sat.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/sat.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "spell_mat",
+                    "condition": "always"
+                }
+            ]
+        },
+        "spell_mat": {
+            "id": "spell_mat",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell it: mat",
+            "templateData": {
+                "question": "How do you spell 'mat'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "m-a-t",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "c-a-t",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "s-a-t",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/mat.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Welcome to the Family!",
+            "templateData": {
+                "congratsMessage": "You can read 'at' words!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

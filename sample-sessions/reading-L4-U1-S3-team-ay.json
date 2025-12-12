@@ -1,0 +1,134 @@
+{
+    "sessionId": "reading-L4-U1-S3-team-ay",
+    "metadata": {
+        "title": "Vowel Team: ay",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "'ay' says A. It usually comes at the END of a word (day, play), unlike 'ai'.",
+        "instructionalGoal": "Concept: Understand 'ay' makes Long A sound.",
+        "targetSkills": [
+            "vowel-teams",
+            "long-vowels",
+            "concept-introduction"
+        ],
+        "prerequisites": [
+            "reading-L4-U1-S2-family-ail-ain"
+        ],
+        "learningObjectives": [
+            "Identify the 'ay' digraph",
+            "Read 'ay' as /ay/",
+            "Recognize 'ay' at word endings"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Hip Hip Hooray!",
+            "templateData": {
+                "text": "'ay' says /ay/. We invoke 'ay' at the end of the day!",
+                "audioUrl": "https://example.com/audio/L4-U1-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "demo_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_1": {
+            "id": "demo_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Day",
+            "templateData": {
+                "question": "This is 'day'. Find 'day'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "day",
+                        "isCorrect": true,
+                        "label": "☀️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "da",
+                        "isCorrect": false,
+                        "label": "❓"
+                    },
+                    {
+                        "id": 3,
+                        "value": "dai",
+                        "isCorrect": false,
+                        "label": "❌"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/day.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "demo_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_2": {
+            "id": "demo_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Play",
+            "templateData": {
+                "question": "This is 'play'. Find 'play'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "play",
+                        "isCorrect": true,
+                        "label": "🛝"
+                    },
+                    {
+                        "id": 2,
+                        "value": "ply",
+                        "isCorrect": false,
+                        "label": "🪵"
+                    },
+                    {
+                        "id": 3,
+                        "value": "plai",
+                        "isCorrect": false,
+                        "label": "❌"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/play.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Hooray!",
+            "templateData": {
+                "congratsMessage": "Hooray for AY!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

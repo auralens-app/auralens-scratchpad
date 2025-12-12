@@ -1,0 +1,295 @@
+{
+    "pathId": "learning-path-level2",
+    "title": "Level 2: Digraphs & Blends",
+    "topic": "phonics",
+    "category": "Reading",
+    "difficulty": "intermediate",
+    "description": "Master consonant digraphs (sh, ch, th) and blends (bl, st, gr) to read longer words.",
+    "targetAudience": "Beginning readers who know short vowels (Level 1).",
+    "educationalContext": {
+        "curriculumGoal": "Transition from CVC words to CCVC and CVCC words.",
+        "pedagogicalApproach": "Systematic introduction of 2-letter consonant clusters.",
+        "targetAudience": "Grade K-1",
+        "learningOutcome": "Fluency with 4-5 letter words containing common digraphs and blends."
+    },
+    "modules": [
+        {
+            "moduleId": "reading-L2-U1-S1-digraph-sh",
+            "order": 1,
+            "isMandatory": true,
+            "prerequisites": []
+        },
+        {
+            "moduleId": "reading-L2-U1-S2-digraph-ch",
+            "order": 2,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U1-S1-digraph-sh"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U1-S3-digraph-th",
+            "order": 3,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U1-S2-digraph-ch"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U1-S4-digraph-wh",
+            "order": 4,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U1-S3-digraph-th"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U1-S5-digraph-ck",
+            "order": 5,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U1-S4-digraph-wh"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U1-S6-mixed-digraphs",
+            "order": 6,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U1-S5-digraph-ck"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U1-S7-review",
+            "order": 7,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U1-S6-mixed-digraphs"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U2-S1-blends-bl-cl",
+            "order": 8,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U1-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U2-S2-blends-fl-gl",
+            "order": 9,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U2-S1-blends-bl-cl"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U2-S3-blends-pl-sl",
+            "order": 10,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U2-S2-blends-fl-gl"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U2-S4-mixed-l-blends",
+            "order": 11,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U2-S3-blends-pl-sl"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U2-S5-spelling",
+            "order": 12,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U2-S4-mixed-l-blends"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U2-S6-story",
+            "order": 13,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U2-S5-spelling"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U2-S7-review",
+            "order": 14,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U2-S6-story"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U3-S1-blends-br-cr",
+            "order": 15,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U2-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U3-S2-blends-dr-fr",
+            "order": 16,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U3-S1-blends-br-cr"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U3-S3-blends-gr-pr-tr",
+            "order": 17,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U3-S2-blends-dr-fr"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U3-S4-mixed-r-blends",
+            "order": 18,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U3-S3-blends-gr-pr-tr"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U3-S5-spelling",
+            "order": 19,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U3-S4-mixed-r-blends"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U3-S6-discrimination",
+            "order": 20,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U3-S5-spelling"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U3-S7-review",
+            "order": 21,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U3-S6-discrimination"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U4-S1-blends-sc-sk",
+            "order": 22,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U3-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U4-S2-blends-sm-sn",
+            "order": 23,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U4-S1-blends-sc-sk"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U4-S3-blends-sp-st",
+            "order": 24,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U4-S2-blends-sm-sn"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U4-S4-blends-sw-mixed",
+            "order": 25,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U4-S3-blends-sp-st"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U4-S5-challenge",
+            "order": 26,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U4-S4-blends-sw-mixed"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U4-S6-story",
+            "order": 27,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U4-S5-challenge"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U4-S7-review",
+            "order": 28,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U4-S6-story"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U5-S1-ending-st",
+            "order": 29,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U4-S7-review"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U5-S2-ending-mp",
+            "order": 30,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U5-S1-ending-st"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U5-S3-ending-nd",
+            "order": 31,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U5-S2-ending-mp"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U5-S4-ending-nt",
+            "order": 32,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U5-S3-ending-nd"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U5-S5-ending-nk",
+            "order": 33,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U5-S4-ending-nt"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U5-S6-mixed-endings",
+            "order": 34,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U5-S5-ending-nk"
+            ]
+        },
+        {
+            "moduleId": "reading-L2-U5-S7-final-exam",
+            "order": 35,
+            "isMandatory": true,
+            "prerequisites": [
+                "reading-L2-U5-S6-mixed-endings"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,199 @@
+{
+    "sessionId": "reading-L1-U1-S7-review",
+    "metadata": {
+        "title": "Unit 1 Review: Short 'a' Party",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 360,
+        "maxScore": 200,
+        "passingScore": 140,
+        "learningObjectives": [
+            "Review all Unit 1 concepts: /a/, /m/, /s/, /t/, /p/",
+            "Read mixed words from 'at' and 'am' families"
+        ],
+        "pedagogicalRationale": "Spaced repetition and mixed practice are essential for retention. By mixing sounds and word families, we prevent the student from relying on 'guessing' based on the current session topic, ensuring true mastery.",
+        "instructionalGoal": "Mastery & Fluency: Demonstrate retained knowledge of Unit 1 concepts in a mixed context.",
+        "targetSkills": [
+            "fluency",
+            "mastery-unit-1"
+        ],
+        "prerequisites": [
+            "word-family-am"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Unit 1 Party!",
+            "templateData": {
+                "text": "You finished Unit 1! Let's have a party with all our new friends: Cat, Bat, Mat, Sam, Ham, and Jam!",
+                "audioUrl": "https://example.com/audio/L1-U1-S7-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "sound_check",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sound_check": {
+            "id": "sound_check",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Sound Check",
+            "templateData": {
+                "question": "Which letter says /a/ as in apple?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "A",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "M",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "S",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/letter-a.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "word_blending",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_blending": {
+            "id": "word_blending",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Hyper Blending",
+            "templateData": {
+                "question": "Blend these sounds: /s/ ... /a/ ... /t/",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "sat",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "sam",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "pat",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/blend-sat.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 50,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "word_reading",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_reading": {
+            "id": "word_reading",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Speed Reader",
+            "templateData": {
+                "question": "Which word is 'map'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "map",
+                        "isCorrect": true,
+                        "label": "🗺️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "nap",
+                        "isCorrect": false,
+                        "label": "😴"
+                    },
+                    {
+                        "id": 3,
+                        "value": "tap",
+                        "isCorrect": false,
+                        "label": "🚰"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/map.riv",
+                "timerSeconds": 15,
+                "scoreIfCorrect": 50,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "final_challenge",
+                    "condition": "always"
+                }
+            ]
+        },
+        "final_challenge": {
+            "id": "final_challenge",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Final Challenge",
+            "templateData": {
+                "question": "Read the sentence: 'Pat sat on the mat.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "Pat sat on the mat.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "Pat sat on the cat.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "Sam sat on the ham.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/pat-sat.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 50,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Unit 1 Mastered!",
+            "templateData": {
+                "congratsMessage": "Congratulations! You have mastered Short 'a'!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

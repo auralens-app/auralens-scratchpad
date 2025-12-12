@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L5-U4-S2-family-out-own",
+    "metadata": {
+        "title": "Families 'out' & 'own'",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "Common /ou/ families: -out (shout, pout, out) and -own (down, town, brown).",
+        "instructionalGoal": "Decoding: Read words in 'out' and 'own' families.",
+        "targetSkills": [
+            "diphthongs",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L5-U4-S1-intro-ou-ow"
+        ],
+        "learningObjectives": [
+            "Read 'shout', 'pout'",
+            "Read 'town', 'brown'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Down Town",
+            "templateData": {
+                "text": "Let's go down to town and shout!",
+                "audioUrl": "https://example.com/audio/L5-U4-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_shout",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_shout": {
+            "id": "read_shout",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: shout",
+            "templateData": {
+                "question": "Which picture is 'shout'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "shout",
+                        "isCorrect": true,
+                        "label": "🗣️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "shut",
+                        "isCorrect": false,
+                        "label": "🚪"
+                    },
+                    {
+                        "id": 3,
+                        "value": "shoot",
+                        "isCorrect": false,
+                        "label": "🏀"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/shout.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_town",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_town": {
+            "id": "read_town",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: town",
+            "templateData": {
+                "question": "Read: 'town'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "town",
+                        "isCorrect": true,
+                        "label": "🏙️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "ton",
+                        "isCorrect": false,
+                        "label": "⚖️"
+                    },
+                    {
+                        "id": 3,
+                        "value": "tan",
+                        "isCorrect": false,
+                        "label": "🟤"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/town.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Great Shout!",
+            "templateData": {
+                "congratsMessage": "You know your way around town!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

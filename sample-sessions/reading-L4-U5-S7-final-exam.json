@@ -1,0 +1,232 @@
+{
+    "sessionId": "reading-L4-U5-S7-final-exam",
+    "metadata": {
+        "title": "Level 4 Final Exam",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 600,
+        "maxScore": 300,
+        "passingScore": 200,
+        "pedagogicalRationale": "Comprehensive assessment of all vowel teams (ai, ay, ee, ea, oa, ow, igh, ie, ue, ew).",
+        "instructionalGoal": "Course Mastery: Verify acquisition of Level 4 skills.",
+        "targetSkills": [
+            "fluency",
+            "mastery-level-4",
+            "decoding"
+        ],
+        "prerequisites": [
+            "reading-L4-U5-S6-review-game"
+        ],
+        "learningObjectives": [
+            "Review all vowel teams",
+            "Demonstrate mastery of long vowel digraphs"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Level 4 Finale",
+            "templateData": {
+                "text": "You made it to the end of Level 4! You know your teams.",
+                "audioUrl": "https://example.com/audio/L4-final-intro.mp3",
+                "duration": 45,
+                "awardScoreForCompletion": 30
+            },
+            "transitions": [
+                {
+                    "to": "exam_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "exam_1": {
+            "id": "exam_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Mix 1",
+            "templateData": {
+                "question": "Which word is 'paint'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "paint",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "pant",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "pint",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/paint.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "exam_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "exam_2": {
+            "id": "exam_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Mix 2",
+            "templateData": {
+                "question": "Which word is 'teach'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "teach",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "tech",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "touch",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/teach.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "exam_3",
+                    "condition": "always"
+                }
+            ]
+        },
+        "exam_3": {
+            "id": "exam_3",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Mix 3",
+            "templateData": {
+                "question": "Which word is 'toast'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "toast",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "taste",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "test",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/toast.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "exam_4",
+                    "condition": "always"
+                }
+            ]
+        },
+        "exam_4": {
+            "id": "exam_4",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Mix 4",
+            "templateData": {
+                "question": "Which word is 'flight'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "flight",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "flat",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "fleet",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/flight.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "sentence_final",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sentence_final": {
+            "id": "sentence_final",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Grand Sentence",
+            "templateData": {
+                "question": "Read: 'The team will play at night.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "The team will play at night.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "The tam will ply at nit.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "The time will plea at neat.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/final-sentence-l4.riv",
+                "timerSeconds": 40,
+                "scoreIfCorrect": 90,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Level 4 Graduated!",
+            "templateData": {
+                "congratsMessage": "You Mastered Vowel Teams! Level 4 Complete! 🏆",
+                "showFinalScore": true,
+                "showPathTaken": true,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

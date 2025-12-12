@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L1-U2-S2-sound-f-n",
+    "metadata": {
+        "title": "Sounds 'f' and 'n'",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 180,
+        "maxScore": 100,
+        "passingScore": 60,
+        "learningObjectives": [
+            "Recognize the /f/ sound",
+            "Recognize the /n/ sound"
+        ],
+        "pedagogicalRationale": "Introducing 'f' (fricative) and 'n' (nasal) adds two more continuous sounds, which are excellent for early blending practice. They are visually and auditorily distinct.",
+        "instructionalGoal": "Phoneme Identification: Recognize /f/ and /n/ in initial positions.",
+        "targetSkills": [
+            "phoneme-identification",
+            "sound-recognition-f",
+            "sound-recognition-n"
+        ],
+        "prerequisites": [
+            "sound-recognition-i"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Funny F and Nice N",
+            "templateData": {
+                "text": "Meet F and N. F makes the /fff/ sound like a fan. N makes the /nnn/ sound like a noisy nose.",
+                "audioUrl": "https://example.com/audio/L1-U2-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_f",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_f": {
+            "id": "practice_f",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find the 'f' sound",
+            "templateData": {
+                "question": "Which one starts with /f/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "fish",
+                        "isCorrect": true,
+                        "label": "🐟"
+                    },
+                    {
+                        "id": 2,
+                        "value": "pig",
+                        "isCorrect": false,
+                        "label": "🐷"
+                    },
+                    {
+                        "id": 3,
+                        "value": "dog",
+                        "isCorrect": false,
+                        "label": "🐶"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/fish.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_n",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_n": {
+            "id": "practice_n",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find the 'n' sound",
+            "templateData": {
+                "question": "Which one starts with /n/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "nest",
+                        "isCorrect": true,
+                        "label": "🪺"
+                    },
+                    {
+                        "id": 2,
+                        "value": "vest",
+                        "isCorrect": false,
+                        "label": "🦺"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cat",
+                        "isCorrect": false,
+                        "label": "🐱"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/nest.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Fantastic!",
+            "templateData": {
+                "congratsMessage": "You learned /f/ and /n/!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

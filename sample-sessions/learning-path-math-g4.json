@@ -1,0 +1,71 @@
+{
+    "pathId": "learning-path-math-g4",
+    "title": "Math G4: Advanced Operations",
+    "topic": "math",
+    "category": "Math",
+    "difficulty": "advanced",
+    "description": "Multi-digit multiplication, long division, fraction equivalence, and decimals.",
+    "targetAudience": "Grade 4",
+    "educationalContext": {
+        "curriculumGoal": "Multi-digit arithmetic and Fraction operations.",
+        "pedagogicalApproach": "Algorithmic thinking and number properties.",
+        "targetAudience": "Grade 4",
+        "learningOutcome": "Multiply 2-digit numbers, equivalent fractions, decimals."
+    },
+    "modules": [
+        {
+            "moduleId": "math-G4-U1-S1-multi-digit-intro",
+            "order": 1,
+            "isMandatory": true,
+            "prerequisites": []
+        },
+        {
+            "moduleId": "math-G4-U1-S2-multiply-by-10-100",
+            "order": 2,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G4-U1-S1-multi-digit-intro"
+            ]
+        },
+        {
+            "moduleId": "math-G4-U1-S3-estimation",
+            "order": 3,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G4-U1-S2-multiply-by-10-100"
+            ]
+        },
+        {
+            "moduleId": "math-G4-U1-S4-area-multiplication",
+            "order": 4,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G4-U1-S3-estimation"
+            ]
+        },
+        {
+            "moduleId": "math-G4-U1-S5-division-intro",
+            "order": 5,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G4-U1-S4-area-multiplication"
+            ]
+        },
+        {
+            "moduleId": "math-G4-U1-S6-review-game",
+            "order": 6,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G4-U1-S5-division-intro"
+            ]
+        },
+        {
+            "moduleId": "math-G4-U1-S7-unit-test",
+            "order": 7,
+            "isMandatory": true,
+            "prerequisites": [
+                "math-G4-U1-S6-review-game"
+            ]
+        }
+    ]
+}

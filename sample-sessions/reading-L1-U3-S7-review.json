@@ -1,0 +1,129 @@
+{
+    "sessionId": "reading-L1-U3-S7-review",
+    "metadata": {
+        "title": "Unit 3 Review: Short 'o' Party",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 360,
+        "maxScore": 200,
+        "passingScore": 140,
+        "pedagogicalRationale": "Cumulative review of Unit 3, mixing targets (o, c, k, g, h) to ensure fluency and flexibility in decoding.",
+        "instructionalGoal": "Mastery: Demonstrate retained knowledge of Unit 3 concepts.",
+        "targetSkills": [
+            "fluency",
+            "mastery-unit-3"
+        ],
+        "prerequisites": [
+            "word-family-og"
+        ],
+        "learningObjectives": [
+            "Review Unit 3 concepts: /o/, /c/, /k/, /g/, /h/",
+            "Read mixed words"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Unit 3 Party!",
+            "templateData": {
+                "text": "Great job! Let's party with the Dog, the Hog, and the Cat!",
+                "audioUrl": "https://example.com/audio/L1-U3-S7-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "sound_check",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sound_check": {
+            "id": "sound_check",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Sound Check",
+            "templateData": {
+                "question": "Which letter makes the /k/ sound?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "K",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "G",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "H",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/letter-k.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "word_match",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_match": {
+            "id": "word_match",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Word Match",
+            "templateData": {
+                "question": "Which picture is a 'hot pot'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "photo 1",
+                        "isCorrect": true,
+                        "label": "🍲🔥"
+                    },
+                    {
+                        "id": 2,
+                        "value": "photo 2",
+                        "isCorrect": false,
+                        "label": "🎩❄️"
+                    },
+                    {
+                        "id": 3,
+                        "value": "photo 3",
+                        "isCorrect": false,
+                        "label": "🐶"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/hotpot.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 50,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Unit 3 Done!",
+            "templateData": {
+                "congratsMessage": "You mastered Short 'o'!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

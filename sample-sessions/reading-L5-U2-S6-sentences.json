@@ -1,0 +1,126 @@
+{
+    "sessionId": "reading-L5-U2-S6-sentences",
+    "metadata": {
+        "title": "Reading Sentences: OR",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Contextualizing 'or' words.",
+        "instructionalGoal": "Fluency: Read sentences with Bossy R (or).",
+        "targetSkills": [
+            "reading-comprehension",
+            "fluency",
+            "r-controlled"
+        ],
+        "prerequisites": [
+            "reading-L5-U2-S5-spelling"
+        ],
+        "learningObjectives": [
+            "Read sentences like 'The corn is good'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Sentence Time",
+            "templateData": {
+                "text": "Read about the corn and the storm.",
+                "audioUrl": "https://example.com/audio/L5-U2-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_1": {
+            "id": "read_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Short Sport",
+            "templateData": {
+                "question": "Read: 'He plays a sport.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "He plays a sport.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "He plays a spot.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "He plays a spart.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/plays-sport.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_2": {
+            "id": "read_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Corn Store",
+            "templateData": {
+                "question": "Read: 'Buy corn at the store.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "Buy corn at the store.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "Buy can at the star.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "Buy carn at the stair.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/corn-store.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "You Read It!",
+            "templateData": {
+                "congratsMessage": "You read Bossy OR words!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

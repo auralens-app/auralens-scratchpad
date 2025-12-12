@@ -1,0 +1,126 @@
+{
+    "sessionId": "reading-L3-U1-S3-family-ame",
+    "metadata": {
+        "title": "Family 'ame'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "The '-ame' rime (game, name, same). Reinforces a_e pattern with nasal 'm'.",
+        "instructionalGoal": "Decoding: Read words in the 'ame' family.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L3-U1-S2-family-ake"
+        ],
+        "learningObjectives": [
+            "Read 'ame' words (game, name)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Play a Game",
+            "templateData": {
+                "text": "A-M-E says /ame/. Like in game and name.",
+                "audioUrl": "https://example.com/audio/L3-U1-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_game",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_game": {
+            "id": "read_game",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: game",
+            "templateData": {
+                "question": "Which word is 'game'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "game",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "gam",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "gum",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/game.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_name",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_name": {
+            "id": "read_name",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: name",
+            "templateData": {
+                "question": "What is your name? Read 'name'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "name",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "nap",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "man",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/name.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Good Game!",
+            "templateData": {
+                "congratsMessage": "You won the game!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

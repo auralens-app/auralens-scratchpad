@@ -1,0 +1,128 @@
+{
+    "sessionId": "reading-L1-U4-S4-blending-ug-un",
+    "metadata": {
+        "title": "Blending 'ug' and 'un'",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 240,
+        "maxScore": 120,
+        "passingScore": 80,
+        "pedagogicalRationale": "Blending /u/ with 'g' and 'n' creates two distinct word families. 'ug' is particularly rich for CVC words (bug, rug, mug).",
+        "instructionalGoal": "Blending: Synthesize /u/ + C.",
+        "targetSkills": [
+            "blending",
+            "vc-blending"
+        ],
+        "prerequisites": [
+            "sound-recognition-u",
+            "sound-recognition-g",
+            "sound-recognition-n"
+        ],
+        "learningObjectives": [
+            "Blend /u/ and /g/ to make 'ug'",
+            "Blend /u/ and /n/ to make 'un'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Blending U",
+            "templateData": {
+                "text": "Time to blend! /u/ ... /g/ ... ug! /u/ ... /n/ ... un!",
+                "audioUrl": "https://example.com/audio/L1-U4-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_ug",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_ug": {
+            "id": "practice_ug",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Blend: ug",
+            "templateData": {
+                "question": "What is /u/ ... /g/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "ug",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "un",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "up",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/blend-ug.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_un",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_un": {
+            "id": "practice_un",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Blend: un",
+            "templateData": {
+                "question": "What is /u/ ... /n/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "un",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "ug",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "us",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/blend-un.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Blending Boss!",
+            "templateData": {
+                "congratsMessage": "You can blend U!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

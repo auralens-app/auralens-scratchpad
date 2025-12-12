@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L2-U3-S6-discrimination",
+    "metadata": {
+        "title": "R vs L Challenge",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Critical discrimination task: distinguishing liquids /l/ and /r/ in clusters (e.g., grass vs glass, pray vs play).",
+        "instructionalGoal": "Auditory Discrimination: Distinguish L-blends from R-blends.",
+        "targetSkills": [
+            "discrimination",
+            "l-blends",
+            "r-blends"
+        ],
+        "prerequisites": [
+            "reading-L2-U3-S5-spelling"
+        ],
+        "learningObjectives": [
+            "Distinguish 'grass' from 'glass'",
+            "Distinguish 'play' from 'pray'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Grass or Glass?",
+            "templateData": {
+                "text": "Listen closely! Grass... or Glass? Pray... or Play?",
+                "audioUrl": "https://example.com/audio/L2-U3-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "pairs_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "pairs_1": {
+            "id": "pairs_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Grass or Glass",
+            "templateData": {
+                "question": "Which one is 'grass'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "grass",
+                        "isCorrect": true,
+                        "label": "🌿"
+                    },
+                    {
+                        "id": 2,
+                        "value": "glass",
+                        "isCorrect": false,
+                        "label": "🥃"
+                    },
+                    {
+                        "id": 3,
+                        "value": "gas",
+                        "isCorrect": false,
+                        "label": "⛽"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/grass-glass.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "pairs_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "pairs_2": {
+            "id": "pairs_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Clam or Cram",
+            "templateData": {
+                "question": "Which one is 'clam'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "clam",
+                        "isCorrect": true,
+                        "label": "🦪"
+                    },
+                    {
+                        "id": 2,
+                        "value": "cram",
+                        "isCorrect": false,
+                        "label": "📚"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cam",
+                        "isCorrect": false,
+                        "label": "📷"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/clam.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Sharp Ears!",
+            "templateData": {
+                "congratsMessage": "You can hear the difference!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

@@ -1,0 +1,126 @@
+{
+    "sessionId": "reading-L4-U3-S5-discrimination",
+    "metadata": {
+        "title": "OA vs OW",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Teaching the positioning rule: 'oa' in the middle, 'ow' at the end. Spelling focus.",
+        "instructionalGoal": "Orthography: Choose between oa and ow.",
+        "targetSkills": [
+            "vowel-teams",
+            "spelling"
+        ],
+        "prerequisites": [
+            "reading-L4-U3-S4-family-ow"
+        ],
+        "learningObjectives": [
+            "Use 'oa' for middle sounds (boat)",
+            "Use 'ow' for end sounds (snow)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Middle or End?",
+            "templateData": {
+                "text": "Middle of the word? Use OA. End of the word? Use OW.",
+                "audioUrl": "https://example.com/audio/L4-U3-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "quiz_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_1": {
+            "id": "quiz_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: Coat",
+            "templateData": {
+                "question": "Is it 'coat' or 'cowt'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "coat",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "cowt",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "cot",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/coat.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "quiz_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_2": {
+            "id": "quiz_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spell: Show",
+            "templateData": {
+                "question": "Is it 'shoat' or 'show'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "show",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "shoat",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "shoa",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/show.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Smart Spelling!",
+            "templateData": {
+                "congratsMessage": "You know where they go!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

@@ -1,0 +1,232 @@
+{
+    "sessionId": "reading-L5-U5-S7-level-5-exam",
+    "metadata": {
+        "title": "Level 5 Final Exam",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 600,
+        "maxScore": 300,
+        "passingScore": 200,
+        "pedagogicalRationale": "Comprehensive assessment of all Level 5 skills (Bossy R, Diphthongs, Complex Vowels).",
+        "instructionalGoal": "Course Mastery: Verify acquisition of Level 5 skills.",
+        "targetSkills": [
+            "fluency",
+            "mastery-level-5",
+            "decoding"
+        ],
+        "prerequisites": [
+            "reading-L5-U5-S6-level-5-game"
+        ],
+        "learningObjectives": [
+            "Review all advanced phonics patterns",
+            "Demonstrate mastery of Level 5"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Level 5 Finale",
+            "templateData": {
+                "text": "You made it to the end of Level 5! You are a Phonics Master.",
+                "audioUrl": "https://example.com/audio/L5-final-intro.mp3",
+                "duration": 45,
+                "awardScoreForCompletion": 30
+            },
+            "transitions": [
+                {
+                    "to": "exam_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "exam_1": {
+            "id": "exam_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Bossy R Check",
+            "templateData": {
+                "question": "Which word is 'start'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "start",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "stat",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "stare",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/start.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "exam_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "exam_2": {
+            "id": "exam_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Diphthong Check",
+            "templateData": {
+                "question": "Which word is 'found'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "found",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "fond",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "fund",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/found.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "exam_3",
+                    "condition": "always"
+                }
+            ]
+        },
+        "exam_3": {
+            "id": "exam_3",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Complex Check",
+            "templateData": {
+                "question": "Which word is 'moon'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "moon",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "man",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "main",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/moon.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "exam_4",
+                    "condition": "always"
+                }
+            ]
+        },
+        "exam_4": {
+            "id": "exam_4",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Spelling Check",
+            "templateData": {
+                "question": "Spell 'bird'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "bird",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "burd",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "berd",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/bird.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "sentence_final",
+                    "condition": "always"
+                }
+            ]
+        },
+        "sentence_final": {
+            "id": "sentence_final",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Grand Sentence",
+            "templateData": {
+                "question": "Read: 'The boy plays in the park.'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "The boy plays in the park.",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "The bay place in the pack.",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "The bee plays in the peck.",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/final-sentence-l5.riv",
+                "timerSeconds": 40,
+                "scoreIfCorrect": 90,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Level 5 Graduated!",
+            "templateData": {
+                "congratsMessage": "You Mastered Advanced Phonics! Level 5 Complete! 🏆🎓",
+                "showFinalScore": true,
+                "showPathTaken": true,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

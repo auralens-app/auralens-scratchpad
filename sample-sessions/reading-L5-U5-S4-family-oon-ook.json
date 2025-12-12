@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L5-U5-S4-family-oon-ook",
+    "metadata": {
+        "title": "Families 'oon' & 'ook'",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "Common 'oo' families: -oon (moon, spoon, noon) and -ook (book, look, cook).",
+        "instructionalGoal": "Decoding: Read words in 'oon' and 'ook' families.",
+        "targetSkills": [
+            "complex-vowels",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L5-U5-S3-intro-oo"
+        ],
+        "learningObjectives": [
+            "Read 'spoon', 'noon'",
+            "Read 'look', 'cook'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Cook with a Spoon",
+            "templateData": {
+                "text": "Look at the cook! He has a spoon. It is noon.",
+                "audioUrl": "https://example.com/audio/L5-U5-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_spoon",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_spoon": {
+            "id": "read_spoon",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: spoon",
+            "templateData": {
+                "question": "Which picture is 'spoon'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "spoon",
+                        "isCorrect": true,
+                        "label": "🥄"
+                    },
+                    {
+                        "id": 2,
+                        "value": "spin",
+                        "isCorrect": false,
+                        "label": "😵‍💫"
+                    },
+                    {
+                        "id": 3,
+                        "value": "span",
+                        "isCorrect": false,
+                        "label": "🌉"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/spoon.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_look",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_look": {
+            "id": "read_look",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: look",
+            "templateData": {
+                "question": "Read: 'look'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "look",
+                        "isCorrect": true,
+                        "label": "👀"
+                    },
+                    {
+                        "id": 2,
+                        "value": "lock",
+                        "isCorrect": false,
+                        "label": "🔒"
+                    },
+                    {
+                        "id": 3,
+                        "value": "lick",
+                        "isCorrect": false,
+                        "label": "👅"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/look.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Good Looking!",
+            "templateData": {
+                "congratsMessage": "You look good reading!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

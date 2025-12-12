@@ -1,0 +1,127 @@
+{
+    "sessionId": "reading-L2-U4-S6-story",
+    "metadata": {
+        "title": "Story: Stan's Spot",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Reading controlled text with S-blends. Target words: Stan, spot, stop, spin.",
+        "instructionalGoal": "Reading Comprehension: Read sentences with S-blends.",
+        "targetSkills": [
+            "reading-comprehension",
+            "s-blends",
+            "fluency"
+        ],
+        "prerequisites": [
+            "reading-L2-U4-S5-challenge"
+        ],
+        "learningObjectives": [
+            "Read a short story with S-blends",
+            "Answer comprehension questions"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Story Time",
+            "templateData": {
+                "text": "Let's read 'Stan's Spot'. Look for S-Blend words!",
+                "audioUrl": "https://example.com/audio/L2-U4-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "page_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "page_1": {
+            "id": "page_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Page 1",
+            "templateData": {
+                "question": "Read: 'Stan has a spot on his skin.' Where is the spot?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "On his skin",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "On his spin",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "On his skip",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/story-stan.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "page_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "page_2": {
+            "id": "page_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Page 2",
+            "templateData": {
+                "question": "Read: 'Stop, Stan! Do not spin.' What should Stan do?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "Stop and not spin",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "Hop and win",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "Drop the tin",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/story-spin.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Story Finished!",
+            "templateData": {
+                "congratsMessage": "You read Stan's Story!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

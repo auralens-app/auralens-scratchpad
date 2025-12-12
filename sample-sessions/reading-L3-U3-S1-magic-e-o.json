@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L3-U3-S1-magic-e-o",
+    "metadata": {
+        "title": "Magic E: Long O",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Introducing the CVCe pattern for 'o'. Silent 'e' makes 'o' say its name (Long O).",
+        "instructionalGoal": "Concept: Understand the Magic E rule for 'o'.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "concept-introduction"
+        ],
+        "prerequisites": [
+            "reading-L3-U2-S7-review"
+        ],
+        "learningObjectives": [
+            "Identify the 'o_e' pattern",
+            "Understand that 'e' makes 'o' say its name"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Oh Oh O!",
+            "templateData": {
+                "text": "Magic E is here for 'o'. He makes 'o' say /oh/.",
+                "audioUrl": "https://example.com/audio/L3-U3-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "demo_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_1": {
+            "id": "demo_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Hop to Hope",
+            "templateData": {
+                "question": "This is hop. Add Magic E... now it is...?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "hope",
+                        "isCorrect": true,
+                        "label": "🤞"
+                    },
+                    {
+                        "id": 2,
+                        "value": "hop",
+                        "isCorrect": false,
+                        "label": "🐇"
+                    },
+                    {
+                        "id": 3,
+                        "value": "hip",
+                        "isCorrect": false,
+                        "label": "🦴"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/hop-hope.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "demo_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_2": {
+            "id": "demo_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Not to Note",
+            "templateData": {
+                "question": "This is not. Add Magic E... now it is...?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "note",
+                        "isCorrect": true,
+                        "label": "🎵"
+                    },
+                    {
+                        "id": 2,
+                        "value": "not",
+                        "isCorrect": false,
+                        "label": "🚫"
+                    },
+                    {
+                        "id": 3,
+                        "value": "net",
+                        "isCorrect": false,
+                        "label": "🕸️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/not-note.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Oh Boy!",
+            "templateData": {
+                "congratsMessage": "You found the Magic O!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

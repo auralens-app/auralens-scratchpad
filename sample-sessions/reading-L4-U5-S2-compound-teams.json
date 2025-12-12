@@ -1,0 +1,134 @@
+{
+    "sessionId": "reading-L4-U5-S2-compound-teams",
+    "metadata": {
+        "title": "Compound Teams",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "More compound words with vowel teams: sailboat, nighttime, daydream, weekend.",
+        "instructionalGoal": "Decoding: Read compound words with known vowel teams.",
+        "targetSkills": [
+            "vowel-teams",
+            "polysyllabic",
+            "decoding"
+        ],
+        "prerequisites": [
+            "reading-L4-U5-S1-polysyllabic-intro"
+        ],
+        "learningObjectives": [
+            "Read 'sailboat'",
+            "Read 'nighttiime'",
+            "Read 'weekend'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Building Words",
+            "templateData": {
+                "text": "Sail + Boat = Sailboat! Let's build.",
+                "audioUrl": "https://example.com/audio/L4-U5-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "quiz_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_1": {
+            "id": "quiz_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Sailboat",
+            "templateData": {
+                "question": "Find 'sailboat'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "sailboat",
+                        "isCorrect": true,
+                        "label": "⛵"
+                    },
+                    {
+                        "id": 2,
+                        "value": "salboti",
+                        "isCorrect": false,
+                        "label": "❌"
+                    },
+                    {
+                        "id": 3,
+                        "value": "sailbat",
+                        "isCorrect": false,
+                        "label": "🦇"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/sailboat.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "quiz_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "quiz_2": {
+            "id": "quiz_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Weekend",
+            "templateData": {
+                "question": "Find 'weekend'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "weekend",
+                        "isCorrect": true,
+                        "label": "🎉"
+                    },
+                    {
+                        "id": 2,
+                        "value": "weakend",
+                        "isCorrect": false,
+                        "label": "❌"
+                    },
+                    {
+                        "id": 3,
+                        "value": "waykend",
+                        "isCorrect": false,
+                        "label": "❌"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/weekend.riv",
+                "timerSeconds": 25,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Builder!",
+            "templateData": {
+                "congratsMessage": "You built big words!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

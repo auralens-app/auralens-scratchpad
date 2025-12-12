@@ -1,0 +1,129 @@
+{
+    "sessionId": "reading-L3-U1-S4-family-ate",
+    "metadata": {
+        "title": "Family 'ate'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "The '-ate' rime (gate, late, plate). 'ate' is also a high frequency word itself.",
+        "instructionalGoal": "Decoding: Read words in the 'ate' family.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L3-U1-S3-family-ame"
+        ],
+        "learningObjectives": [
+            "Read 'ate' words (gate, plate)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Open the Gate",
+            "templateData": {
+                "text": "A-T-E says /ate/. Don't be late!",
+                "audioUrl": "https://example.com/audio/L3-U1-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_gate",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_gate": {
+            "id": "read_gate",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: gate",
+            "templateData": {
+                "question": "Which picture is a 'gate'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "gate",
+                        "isCorrect": true,
+                        "label": "🚪"
+                    },
+                    {
+                        "id": 2,
+                        "value": "cat",
+                        "isCorrect": false,
+                        "label": "🐱"
+                    },
+                    {
+                        "id": 3,
+                        "value": "bat",
+                        "isCorrect": false,
+                        "label": "🦇"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/gate.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_plate",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_plate": {
+            "id": "read_plate",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: plate",
+            "templateData": {
+                "question": "Read: 'plate'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "plate",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "play",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "plat",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/plate.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Great!",
+            "templateData": {
+                "congratsMessage": "You did great with -ate!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

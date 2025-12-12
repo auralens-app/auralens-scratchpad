@@ -1,0 +1,130 @@
+{
+    "sessionId": "reading-L1-U5-S6-family-en",
+    "metadata": {
+        "title": "The 'en' Word Family",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "The 'en' family (pen, hen, ten, men) offers frequent words. Comparing 'pen' vs 'pin' (Unit 2) is a classic discrimination exercise.",
+        "instructionalGoal": "Decoding & Discrimination: Read 'en' words and distinguish from 'in'.",
+        "targetSkills": [
+            "decoding",
+            "word-family-en",
+            "discrimination"
+        ],
+        "prerequisites": [
+            "word-family-et"
+        ],
+        "learningObjectives": [
+            "Read words in the 'en' family (hen, pen, ten, men)",
+            "Distinguish 'en' words from 'et' words"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "The 'en' Family",
+            "templateData": {
+                "text": "Meet the 'en' family. Hen, Pen, and Ten!",
+                "audioUrl": "https://example.com/audio/L1-U5-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "word_hen",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_hen": {
+            "id": "word_hen",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read it: hen",
+            "templateData": {
+                "question": "Which picture is a 'hen'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "hen",
+                        "isCorrect": true,
+                        "label": "🐔"
+                    },
+                    {
+                        "id": 2,
+                        "value": "pen",
+                        "isCorrect": false,
+                        "label": "🖊️"
+                    },
+                    {
+                        "id": 3,
+                        "value": "ten",
+                        "isCorrect": false,
+                        "label": "🔟"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/hen.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "word_ten",
+                    "condition": "always"
+                }
+            ]
+        },
+        "word_ten": {
+            "id": "word_ten",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read it: ten",
+            "templateData": {
+                "question": "Which word is 'ten'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "ten",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "tin",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "tan",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/ten.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Perfect 10!",
+            "templateData": {
+                "congratsMessage": "You know the 'en' family!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

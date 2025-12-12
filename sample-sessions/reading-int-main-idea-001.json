@@ -1,0 +1,49 @@
+{
+    "sessionId": "reading-int-main-idea-001",
+    "metadata": {
+        "title": "Finding the Main Idea",
+        "topic": "Reading",
+        "difficulty": "intermediate",
+        "estimatedDuration": 400,
+        "maxScore": 100,
+        "passingScore": 70,
+        "description": "Learn to identify the most important point the author is trying to make.",
+        "learningObjectives": [
+            "Distinguish details from main ideas",
+            "Summarize short paragraphs"
+        ],
+        "tags": [
+            "reading",
+            "comprehension",
+            "intermediate"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextOnlyTemplate",
+            "title": "Pizza vs. Toppings",
+            "templateData": {
+                "text": "The MAIN IDEA is like the whole Pizza. The DETAILS are just the pepperoni and cheese.\n\nDon't get distracted by the pepperoni! Look for the whole pizza.",
+                "awardScoreForCompletion": 40
+            },
+            "transitions": [
+                {
+                    "to": "exercise",
+                    "condition": "always"
+                }
+            ]
+        },
+        "exercise": {
+            "id": "exercise",
+            "template": "TextOnlyTemplate",
+            "title": "Read and Find",
+            "templateData": {
+                "text": "Reading Passage:\n'Bees are amazing insects. They pollinate flowers, which helps plants grow. They also make honey that we can eat. Without bees, our gardens would be very empty.'\n\nWhat is the Main Idea?\nA) Bees make honey.\nB) Bees are important for nature and humans.\nC) Gardens are empty.",
+                "awardScoreForCompletion": 60
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

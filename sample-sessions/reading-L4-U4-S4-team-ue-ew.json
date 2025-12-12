@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L4-U4-S4-team-ue-ew",
+    "metadata": {
+        "title": "Teams: ue & ew",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "'ue' and 'ew' both say /oo/ or /yoo/ (blue, new, stew, clue). Usually at the end of words.",
+        "instructionalGoal": "Concept: Understand 'ue' and 'ew' make Long U sound.",
+        "targetSkills": [
+            "vowel-teams",
+            "long-vowels",
+            "concept-introduction"
+        ],
+        "prerequisites": [
+            "reading-L4-U4-S3-team-ie"
+        ],
+        "learningObjectives": [
+            "Identify 'ue' (blue)",
+            "Identify 'ew' (new)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Blue Stew",
+            "templateData": {
+                "text": "Blue stew? Ew! 'ue' and 'ew' say /oo/!",
+                "audioUrl": "https://example.com/audio/L4-U4-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "demo_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_1": {
+            "id": "demo_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Blue",
+            "templateData": {
+                "question": "This is 'blue'. Find 'blue'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "blue",
+                        "isCorrect": true,
+                        "label": "🔵"
+                    },
+                    {
+                        "id": 2,
+                        "value": "blu",
+                        "isCorrect": false,
+                        "label": "❓"
+                    },
+                    {
+                        "id": 3,
+                        "value": "blow",
+                        "isCorrect": false,
+                        "label": "🌬️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/blue.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "demo_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_2": {
+            "id": "demo_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "New",
+            "templateData": {
+                "question": "These shoes are 'new'. Find 'new'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "new",
+                        "isCorrect": true,
+                        "label": "✨"
+                    },
+                    {
+                        "id": 2,
+                        "value": "now",
+                        "isCorrect": false,
+                        "label": "⏱️"
+                    },
+                    {
+                        "id": 3,
+                        "value": "noo",
+                        "isCorrect": false,
+                        "label": "❌"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/new-shoes.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Phew!",
+            "templateData": {
+                "congratsMessage": "Phew! You did it!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L3-U2-S5-discrimination",
+    "metadata": {
+        "title": "Short I vs Long I",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Critical skill: distinguishing between short 'i' and long 'i'. Minimal pairs: bit/bite, kit/kite, pin/pine.",
+        "instructionalGoal": "Discrimination: Switch between short 'i' and long 'i'.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "discrimination"
+        ],
+        "prerequisites": [
+            "reading-L3-U2-S4-family-ime-ive"
+        ],
+        "learningObjectives": [
+            "Distinguish 'bit' from 'bite'",
+            "Distinguish 'pin' from 'pine'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "I vs I",
+            "templateData": {
+                "text": "Is it Short I /ih/ like pig? Or Long I /eye/ like pie?",
+                "audioUrl": "https://example.com/audio/L3-U2-S5-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "pair_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "pair_1": {
+            "id": "pair_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Pin or Pine?",
+            "templateData": {
+                "question": "Which word is 'pine'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "pine",
+                        "isCorrect": true,
+                        "label": "🌲"
+                    },
+                    {
+                        "id": 2,
+                        "value": "pin",
+                        "isCorrect": false,
+                        "label": "📍"
+                    },
+                    {
+                        "id": 3,
+                        "value": "pan",
+                        "isCorrect": false,
+                        "label": "🍳"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/pin-pine.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "pair_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "pair_2": {
+            "id": "pair_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Bit or Bite?",
+            "templateData": {
+                "question": "Which word is 'bit'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "bit",
+                        "isCorrect": true,
+                        "label": "🤏"
+                    },
+                    {
+                        "id": 2,
+                        "value": "bite",
+                        "isCorrect": false,
+                        "label": "🦷"
+                    },
+                    {
+                        "id": 3,
+                        "value": "bat",
+                        "isCorrect": false,
+                        "label": "🦇"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/bit-bite.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 35,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Great Ears!",
+            "templateData": {
+                "congratsMessage": "You can hear Short and Long I!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

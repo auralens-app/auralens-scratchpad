@@ -1,0 +1,53 @@
+{
+    "sessionId": "reading-beg-phonics-001",
+    "metadata": {
+        "title": "Short Vowel Sounds",
+        "topic": "Reading",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 100,
+        "passingScore": 60,
+        "description": "Learn to identify and pronounce short vowel sounds like 'a' in cat and 'e' in bed.",
+        "learningObjectives": [
+            "Identify short 'a' and 'e' sounds",
+            "Read simple CVC words",
+            "Associate sounds with letters"
+        ],
+        "tags": [
+            "phonics",
+            "reading",
+            "beginner",
+            "vowels"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "VideoTemplate",
+            "title": "The Short 'A' Sound",
+            "templateData": {
+                "videoUrl": "https://www.youtube.com/watch?v=C3E_83e5gDg",
+                "title": "Short Vowel 'A'",
+                "description": "Listen carefully to the short 'a' sound. Open your mouth wide!",
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "practice_a",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_a": {
+            "id": "practice_a",
+            "template": "TextOnlyTemplate",
+            "title": "Practice Words",
+            "templateData": {
+                "text": "Read these words out loud:\n\n1. CAT\n2. BAT\n3. MAT\n4. HAT\n\nDid you hear the short 'a' sound?",
+                "awardScoreForCompletion": 80
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

@@ -1,0 +1,171 @@
+{
+    "sessionId": "reading-L1-U2-S3-sound-d-b",
+    "metadata": {
+        "title": "Sounds 'd' and 'b'",
+        "topic": "phonics",
+        "difficulty": "beginner",
+        "estimatedDuration": 240,
+        "maxScore": 120,
+        "passingScore": 80,
+        "learningObjectives": [
+            "Recognize the /d/ sound",
+            "Recognize the /b/ sound",
+            "Distinguish between b and d"
+        ],
+        "pedagogicalRationale": "Letters 'b' and 'd' are visually similar and often confused (reversals). This session specifically focuses on discriminating between them using auditory cues (bat vs dog) to build firm recognition.",
+        "instructionalGoal": "Visual & Auditory Discrimination: Correctly identify and distinguish /b/ and /d/.",
+        "targetSkills": [
+            "phoneme-identification",
+            "discrimination-b-d",
+            "sound-recognition-b",
+            "sound-recognition-d"
+        ],
+        "prerequisites": [
+            "sound-recognition-f",
+            "sound-recognition-n"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "B and D",
+            "templateData": {
+                "text": "B has a belly, and D uses a drum! Let's listen. /b/ as in bat. /d/ as in dog.",
+                "audioUrl": "https://example.com/audio/L1-U2-S3-intro.mp3",
+                "duration": 40,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_b",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_b": {
+            "id": "practice_b",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find the 'b'",
+            "templateData": {
+                "question": "Which one starts with /b/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "ball",
+                        "isCorrect": true,
+                        "label": "⚽"
+                    },
+                    {
+                        "id": 2,
+                        "value": "dog",
+                        "isCorrect": false,
+                        "label": "🐶"
+                    },
+                    {
+                        "id": 3,
+                        "value": "apple",
+                        "isCorrect": false,
+                        "label": "🍎"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/ball.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_d",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_d": {
+            "id": "practice_d",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find the 'd'",
+            "templateData": {
+                "question": "Which one starts with /d/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "duck",
+                        "isCorrect": true,
+                        "label": "🦆"
+                    },
+                    {
+                        "id": 2,
+                        "value": "ball",
+                        "isCorrect": false,
+                        "label": "⚽"
+                    },
+                    {
+                        "id": 3,
+                        "value": "fish",
+                        "isCorrect": false,
+                        "label": "🐟"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/duck.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "discrimination_check",
+                    "condition": "always"
+                }
+            ]
+        },
+        "discrimination_check": {
+            "id": "discrimination_check",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Tricky Check!",
+            "templateData": {
+                "question": "Only one word starts with /b/. Which one?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "bat",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "dad",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "dot",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/bat-question.riv",
+                "timerSeconds": 30,
+                "scoreIfCorrect": 50,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Discrimination Master!",
+            "templateData": {
+                "congratsMessage": "You can tell B and D apart!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

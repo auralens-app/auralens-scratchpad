@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L5-U4-S1-intro-ou-ow",
+    "metadata": {
+        "title": "Ouch! OU & OW",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Introducing the /ou/ diphthong. Spelled 'ou' (cloud) and 'ow' (cow).",
+        "instructionalGoal": "Concept: Understand /ou/ sound.",
+        "targetSkills": [
+            "diphthongs",
+            "concept-introduction"
+        ],
+        "prerequisites": [
+            "reading-L5-U3-S7-review"
+        ],
+        "learningObjectives": [
+            "Identify the /ou/ sound",
+            "Read 'cloud' and 'cow'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Ouch!",
+            "templateData": {
+                "text": "Ouch! The /ou/ sound. Cloud and Cow say Ouch! /ou/.",
+                "audioUrl": "https://example.com/audio/L5-U4-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "demo_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_1": {
+            "id": "demo_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Cloud",
+            "templateData": {
+                "question": "This is a 'cloud'. Find 'cloud'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "cloud",
+                        "isCorrect": true,
+                        "label": "☁️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "clod",
+                        "isCorrect": false,
+                        "label": "🧱"
+                    },
+                    {
+                        "id": 3,
+                        "value": "clad",
+                        "isCorrect": false,
+                        "label": "👔"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/cloud.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "demo_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_2": {
+            "id": "demo_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Cow",
+            "templateData": {
+                "question": "This is a 'cow'. Find 'cow'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "cow",
+                        "isCorrect": true,
+                        "label": "🐄"
+                    },
+                    {
+                        "id": 2,
+                        "value": "crow",
+                        "isCorrect": false,
+                        "label": "🐦"
+                    },
+                    {
+                        "id": 3,
+                        "value": "caw",
+                        "isCorrect": false,
+                        "label": "🗣️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/cow.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Wow!",
+            "templateData": {
+                "congratsMessage": "Wow! You found the /ou/ sounds!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

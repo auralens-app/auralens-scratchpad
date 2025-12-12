@@ -1,0 +1,129 @@
+{
+    "sessionId": "reading-L3-U1-S2-family-ake",
+    "metadata": {
+        "title": "Family 'ake'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "The '-ake' rime is very common (cake, lake, make). Drilling this pattern builds fluency with long A.",
+        "instructionalGoal": "Decoding: Read words in the 'ake' family.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L3-U1-S1-magic-e-a"
+        ],
+        "learningObjectives": [
+            "Read 'ake' words (cake, lake, bake)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Baking a Cake",
+            "templateData": {
+                "text": "Let's bake a cake! A-K-E says /ake/.",
+                "audioUrl": "https://example.com/audio/L3-U1-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_cake",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_cake": {
+            "id": "read_cake",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: cake",
+            "templateData": {
+                "question": "Which picture is a 'cake'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "cake",
+                        "isCorrect": true,
+                        "label": "🎂"
+                    },
+                    {
+                        "id": 2,
+                        "value": "cat",
+                        "isCorrect": false,
+                        "label": "🐱"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cap",
+                        "isCorrect": false,
+                        "label": "🧢"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/cake.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_lake",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_lake": {
+            "id": "read_lake",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: lake",
+            "templateData": {
+                "question": "Read the word: 'lake'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "lake",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "lack",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "like",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/lake.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Yummy!",
+            "templateData": {
+                "congratsMessage": "You baked words!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

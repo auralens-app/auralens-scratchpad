@@ -1,0 +1,128 @@
+{
+    "sessionId": "reading-L2-U5-S4-ending-nt",
+    "metadata": {
+        "title": "Ending Blend 'nt'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "'nt' (ant, tent) contrasts with 'nd'. Voiceless stop /t/ at the end.",
+        "instructionalGoal": "Decoding: Read words with ending /nt/.",
+        "targetSkills": [
+            "ending-blends",
+            "decoding"
+        ],
+        "prerequisites": [
+            "reading-L2-U5-S3-ending-nd"
+        ],
+        "learningObjectives": [
+            "Read words ending in 'nt' (ant, tent)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Ending NT",
+            "templateData": {
+                "text": "N and T say /nt/. A-nt. Te-nt.",
+                "audioUrl": "https://example.com/audio/L2-U5-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_nt",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_nt": {
+            "id": "practice_nt",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'nt' End",
+            "templateData": {
+                "question": "Which word ends with /nt/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "tent",
+                        "isCorrect": true,
+                        "label": "⛺"
+                    },
+                    {
+                        "id": 2,
+                        "value": "ten",
+                        "isCorrect": false,
+                        "label": "🔟"
+                    },
+                    {
+                        "id": 3,
+                        "value": "ted",
+                        "isCorrect": false,
+                        "label": "🧸"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/tent.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_nt",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_nt": {
+            "id": "read_nt",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: ant",
+            "templateData": {
+                "question": "Read: 'ant'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "ant",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "and",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "at",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/ant.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Excellent!",
+            "templateData": {
+                "congratsMessage": "You mastered ending NT!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L3-U2-S1-magic-e-i",
+    "metadata": {
+        "title": "Magic E: Long I",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Introducing the CVCe pattern for 'i'. Silent 'e' makes 'i' say its name (Long I).",
+        "instructionalGoal": "Concept: Understand the Magic E rule for 'i'.",
+        "targetSkills": [
+            "cvce",
+            "long-vowels",
+            "concept-introduction"
+        ],
+        "prerequisites": [
+            "reading-L3-U1-S7-review"
+        ],
+        "learningObjectives": [
+            "Identify the 'i_e' pattern",
+            "Understand that 'e' makes 'i' say its name"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Magic I Powers",
+            "templateData": {
+                "text": "Magic E is back! He makes 'i' say /eye/.",
+                "audioUrl": "https://example.com/audio/L3-U2-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "demo_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_1": {
+            "id": "demo_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Kit to Kite",
+            "templateData": {
+                "question": "This is a kit. Add Magic E... now it is a...?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "kite",
+                        "isCorrect": true,
+                        "label": "🪁"
+                    },
+                    {
+                        "id": 2,
+                        "value": "kit",
+                        "isCorrect": false,
+                        "label": "🧰"
+                    },
+                    {
+                        "id": 3,
+                        "value": "cat",
+                        "isCorrect": false,
+                        "label": "🐱"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/kit-kite.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "demo_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_2": {
+            "id": "demo_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Bit to Bite",
+            "templateData": {
+                "question": "This is a bit. Add Magic E... now it is...?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "bite",
+                        "isCorrect": true,
+                        "label": "🦷"
+                    },
+                    {
+                        "id": 2,
+                        "value": "bat",
+                        "isCorrect": false,
+                        "label": "🦇"
+                    },
+                    {
+                        "id": 3,
+                        "value": "bit",
+                        "isCorrect": false,
+                        "label": "🤏"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/bit-bite.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Eye Spy!",
+            "templateData": {
+                "congratsMessage": "You found the Magic I!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

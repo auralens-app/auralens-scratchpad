@@ -1,0 +1,129 @@
+{
+    "sessionId": "reading-L2-U1-S3-digraph-th",
+    "metadata": {
+        "title": "Digraph 'th'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "'th' is unique as it has two sounds: voiced (this) and unvoiced (thin). We introduce both but focus on visual recognition first.",
+        "instructionalGoal": "Digraph Recognition: Identify /th/ (voiced and unvoiced).",
+        "targetSkills": [
+            "digraphs",
+            "phoneme-identification"
+        ],
+        "prerequisites": [
+            "reading-L2-U1-S2-digraph-ch"
+        ],
+        "learningObjectives": [
+            "Recognize the 'th' digraph",
+            "Distinguish 'th' from 't' and 'd'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Thinking Th",
+            "templateData": {
+                "text": "Stick your tongue out for T and H! /th/ /th/ thumb. /th/ /th/ that.",
+                "audioUrl": "https://example.com/audio/L2-U1-S3-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_unvoiced",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_unvoiced": {
+            "id": "practice_unvoiced",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'th' (Search)",
+            "templateData": {
+                "question": "Which word starts with /th/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "thin",
+                        "isCorrect": true,
+                        "label": "📏"
+                    },
+                    {
+                        "id": 2,
+                        "value": "tin",
+                        "isCorrect": false,
+                        "label": "🥫"
+                    },
+                    {
+                        "id": 3,
+                        "value": "fin",
+                        "isCorrect": false,
+                        "label": "🦈"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/thin.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_voiced",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_voiced": {
+            "id": "practice_voiced",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'th' (Buzz)",
+            "templateData": {
+                "question": "Which word has the buzz /th/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "that",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "cat",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "hat",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/that.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Th-Thumbs Up!",
+            "templateData": {
+                "congratsMessage": "You mastered /th/!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

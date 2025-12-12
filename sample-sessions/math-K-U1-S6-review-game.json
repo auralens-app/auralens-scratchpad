@@ -1,0 +1,170 @@
+{
+    "sessionId": "math-K-U1-S6-review-game",
+    "metadata": {
+        "title": "Numbers Game",
+        "topic": "math",
+        "difficulty": "beginner",
+        "estimatedDuration": 300,
+        "maxScore": 200,
+        "passingScore": 140,
+        "pedagogicalRationale": "Fun review of counting concepts 1-10.",
+        "instructionalGoal": "Fluency: Rapid counting and number ID.",
+        "targetSkills": [
+            "counting",
+            "number-recognition",
+            "fluency"
+        ],
+        "prerequisites": [
+            "math-K-U1-S5-writing-numbers"
+        ],
+        "learningObjectives": [
+            "Rapidly identify quantities"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Game Time!",
+            "templateData": {
+                "text": "Count fast! Can you beat the clock?",
+                "audioUrl": "https://example.com/audio/math-K-U1-S6-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 20
+            },
+            "transitions": [
+                {
+                    "to": "game_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "game_1": {
+            "id": "game_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Count Stars",
+            "templateData": {
+                "question": "How many stars? (5)",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "5",
+                        "isCorrect": true,
+                        "label": "⭐⭐⭐⭐⭐"
+                    },
+                    {
+                        "id": 2,
+                        "value": "3",
+                        "isCorrect": false,
+                        "label": "⭐⭐⭐"
+                    },
+                    {
+                        "id": 3,
+                        "value": "4",
+                        "isCorrect": false,
+                        "label": "⭐⭐⭐⭐"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/five-stars.riv",
+                "timerSeconds": 10,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "game_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "game_2": {
+            "id": "game_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Count Hearts",
+            "templateData": {
+                "question": "How many hearts? (2)",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "2",
+                        "isCorrect": true,
+                        "label": "❤️❤️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "1",
+                        "isCorrect": false,
+                        "label": "❤️"
+                    },
+                    {
+                        "id": 3,
+                        "value": "3",
+                        "isCorrect": false,
+                        "label": "❤️❤️❤️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/two-hearts.riv",
+                "timerSeconds": 10,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "game_3",
+                    "condition": "always"
+                }
+            ]
+        },
+        "game_3": {
+            "id": "game_3",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Count Moons",
+            "templateData": {
+                "question": "How many moons? (9)",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "9",
+                        "isCorrect": true,
+                        "label": "9️⃣"
+                    },
+                    {
+                        "id": 2,
+                        "value": "6",
+                        "isCorrect": false,
+                        "label": "6️⃣"
+                    },
+                    {
+                        "id": 3,
+                        "value": "8",
+                        "isCorrect": false,
+                        "label": "8️⃣"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/nine-moons.riv",
+                "timerSeconds": 10,
+                "scoreIfCorrect": 45,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "You Win!",
+            "templateData": {
+                "congratsMessage": "Math Winner!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

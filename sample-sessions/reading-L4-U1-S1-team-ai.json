@@ -1,0 +1,133 @@
+{
+    "sessionId": "reading-L4-U1-S1-team-ai",
+    "metadata": {
+        "title": "Vowel Team: ai",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 300,
+        "maxScore": 150,
+        "passingScore": 100,
+        "pedagogicalRationale": "Introducing vowel teams. 'When two vowels go walking, the first one does the talking.' 'ai' usually comes in the middle of a word.",
+        "instructionalGoal": "Concept: Understand 'ai' makes Long A sound.",
+        "targetSkills": [
+            "vowel-teams",
+            "long-vowels",
+            "concept-introduction"
+        ],
+        "prerequisites": [
+            "mastery-level-3"
+        ],
+        "learningObjectives": [
+            "Identify the 'ai' digraph",
+            "Read 'ai' as /ay/"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Two Vowels Walking",
+            "templateData": {
+                "text": "When two vowels go walking, the first one does the talking! 'a' and 'i' say A!",
+                "audioUrl": "https://example.com/audio/L4-U1-S1-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "demo_1",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_1": {
+            "id": "demo_1",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Rain",
+            "templateData": {
+                "question": "This is 'rain'. Find 'rain'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "rain",
+                        "isCorrect": true,
+                        "label": "🌧️"
+                    },
+                    {
+                        "id": 2,
+                        "value": "ran",
+                        "isCorrect": false,
+                        "label": "🏃"
+                    },
+                    {
+                        "id": 3,
+                        "value": "ren",
+                        "isCorrect": false,
+                        "label": "❓"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/rain.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "demo_2",
+                    "condition": "always"
+                }
+            ]
+        },
+        "demo_2": {
+            "id": "demo_2",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Tail",
+            "templateData": {
+                "question": "This is a 'tail'. Find 'tail'.",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "tail",
+                        "isCorrect": true,
+                        "label": "🐕"
+                    },
+                    {
+                        "id": 2,
+                        "value": "tale",
+                        "isCorrect": false,
+                        "label": "📖"
+                    },
+                    {
+                        "id": 3,
+                        "value": "tell",
+                        "isCorrect": false,
+                        "label": "🗣️"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/tail.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 40,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Good Team!",
+            "templateData": {
+                "congratsMessage": "You found the AI team!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

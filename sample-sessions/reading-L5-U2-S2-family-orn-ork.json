@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L5-U2-S2-family-orn-ork",
+    "metadata": {
+        "title": "Families 'orn' & 'ork'",
+        "topic": "phonics",
+        "difficulty": "advanced",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "Common 'or' families: -orn (corn, born, horn) and -ork (fork, pork, cork).",
+        "instructionalGoal": "Decoding: Read words in 'orn' and 'ork' families.",
+        "targetSkills": [
+            "r-controlled",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L5-U2-S1-bossy-or"
+        ],
+        "learningObjectives": [
+            "Read 'horn', 'born'",
+            "Read 'fork', 'cork'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Horn and Fork",
+            "templateData": {
+                "text": "Blow the horn! Use a fork!",
+                "audioUrl": "https://example.com/audio/L5-U2-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_horn",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_horn": {
+            "id": "read_horn",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: horn",
+            "templateData": {
+                "question": "Which picture is 'horn'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "horn",
+                        "isCorrect": true,
+                        "label": "🎺"
+                    },
+                    {
+                        "id": 2,
+                        "value": "harm",
+                        "isCorrect": false,
+                        "label": "🤕"
+                    },
+                    {
+                        "id": 3,
+                        "value": "hen",
+                        "isCorrect": false,
+                        "label": "🐔"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/horn.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_born",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_born": {
+            "id": "read_born",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: born",
+            "templateData": {
+                "question": "Read: 'born'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "born",
+                        "isCorrect": true,
+                        "label": "🐣"
+                    },
+                    {
+                        "id": 2,
+                        "value": "barn",
+                        "isCorrect": false,
+                        "label": "🛖"
+                    },
+                    {
+                        "id": 3,
+                        "value": "burn",
+                        "isCorrect": false,
+                        "label": "🔥"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/born.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Excellent!",
+            "templateData": {
+                "congratsMessage": "You read them all!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

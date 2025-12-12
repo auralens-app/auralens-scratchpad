@@ -1,0 +1,128 @@
+{
+    "sessionId": "reading-L4-U2-S4-family-ea",
+    "metadata": {
+        "title": "Family 'ea' Words",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "Practicing 'ea' words: team, dream, meat, seat, read.",
+        "instructionalGoal": "Decoding: Read common 'ea' words.",
+        "targetSkills": [
+            "vowel-teams",
+            "word-families"
+        ],
+        "prerequisites": [
+            "reading-L4-U2-S3-team-ea"
+        ],
+        "learningObjectives": [
+            "Read 'team', 'meat', 'seat'"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Team Dream",
+            "templateData": {
+                "text": "Join the team! We have a dream.",
+                "audioUrl": "https://example.com/audio/L4-U2-S4-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "read_team",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_team": {
+            "id": "read_team",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: team",
+            "templateData": {
+                "question": "Which word is 'team'?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "team",
+                        "isCorrect": true
+                    },
+                    {
+                        "id": 2,
+                        "value": "tam",
+                        "isCorrect": false
+                    },
+                    {
+                        "id": 3,
+                        "value": "time",
+                        "isCorrect": false
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/team.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "read_meat",
+                    "condition": "always"
+                }
+            ]
+        },
+        "read_meat": {
+            "id": "read_meat",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Read: meat",
+            "templateData": {
+                "question": "Read: 'meat'",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "meat",
+                        "isCorrect": true,
+                        "label": "🥩"
+                    },
+                    {
+                        "id": 2,
+                        "value": "met",
+                        "isCorrect": false,
+                        "label": "🤝"
+                    },
+                    {
+                        "id": 3,
+                        "value": "mat",
+                        "isCorrect": false,
+                        "label": "🚪"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/meat.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Good Job!",
+            "templateData": {
+                "congratsMessage": "You read them all.",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

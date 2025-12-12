@@ -1,0 +1,53 @@
+{
+    "sessionId": "reading-int-vocab-001",
+    "metadata": {
+        "title": "Context Clues Detective",
+        "topic": "Reading",
+        "difficulty": "intermediate",
+        "estimatedDuration": 450,
+        "maxScore": 100,
+        "passingScore": 70,
+        "description": "Learn how to guess the meaning of new words by looking at the words around them.",
+        "learningObjectives": [
+            "Identify context clues",
+            "Deduce meaning of unknown words",
+            "Expand vocabulary"
+        ],
+        "tags": [
+            "reading",
+            "vocabulary",
+            "intermediate",
+            "comprehension"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "VideoTemplate",
+            "title": "What are Context Clues?",
+            "templateData": {
+                "videoUrl": "https://www.youtube.com/watch?v=123456",
+                "title": "Be a Word Detective",
+                "description": "Watch how we solve the mystery of the unknown word.",
+                "awardScoreForCompletion": 30
+            },
+            "transitions": [
+                {
+                    "to": "practice",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice": {
+            "id": "practice",
+            "template": "TextOnlyTemplate",
+            "title": "Practice Case",
+            "templateData": {
+                "text": "Read this sentence:\n\n'The *famished* dog ate the entire bowl of food in seconds.'\n\nWhat does *famished* mean?\n1. Happy\n2. Very Hungry\n3. Sleepy\n\n(Clue: He ate the food in seconds!)",
+                "awardScoreForCompletion": 70
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}

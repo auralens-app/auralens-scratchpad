@@ -1,0 +1,132 @@
+{
+    "sessionId": "reading-L2-U2-S2-blends-fl-gl",
+    "metadata": {
+        "title": "Blends 'fl' and 'gl'",
+        "topic": "phonics",
+        "difficulty": "intermediate",
+        "estimatedDuration": 240,
+        "maxScore": 100,
+        "passingScore": 70,
+        "pedagogicalRationale": "'fl' (continuous+liquid) and 'gl' (stop+liquid). Contrasting /gl/ vs /cl/ (unit 2, s1) helps refine auditory discrimination of voiced/unvoiced stops.",
+        "instructionalGoal": "Blending: Decode initial L-blends /fl/ and /gl/.",
+        "targetSkills": [
+            "blends",
+            "l-blends"
+        ],
+        "prerequisites": [
+            "reading-L2-U2-S1-blends-bl-cl"
+        ],
+        "learningObjectives": [
+            "Blend 'f' and 'l' (flower, flag)",
+            "Blend 'g' and 'l' (glue, glass)"
+        ]
+    },
+    "sections": {
+        "intro": {
+            "id": "intro",
+            "template": "TextWithNarrationTemplate",
+            "title": "Flying FL and Glad GL",
+            "templateData": {
+                "text": "F and L fly high! /fl/. G and L are glad! /gl/.",
+                "audioUrl": "https://example.com/audio/L2-U2-S2-intro.mp3",
+                "duration": 30,
+                "awardScoreForCompletion": 10
+            },
+            "transitions": [
+                {
+                    "to": "practice_fl",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_fl": {
+            "id": "practice_fl",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'fl'",
+            "templateData": {
+                "question": "Which word starts with /fl/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "flower",
+                        "isCorrect": true,
+                        "label": "🌸"
+                    },
+                    {
+                        "id": 2,
+                        "value": "power",
+                        "isCorrect": false,
+                        "label": "💪"
+                    },
+                    {
+                        "id": 3,
+                        "value": "tower",
+                        "isCorrect": false,
+                        "label": "🗼"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/flower.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "practice_gl",
+                    "condition": "always"
+                }
+            ]
+        },
+        "practice_gl": {
+            "id": "practice_gl",
+            "template": "RiveThreeOptionQuizTemplate",
+            "title": "Find 'gl'",
+            "templateData": {
+                "question": "Which word starts with /gl/?",
+                "options": [
+                    {
+                        "id": 1,
+                        "value": "glasses",
+                        "isCorrect": true,
+                        "label": "👓"
+                    },
+                    {
+                        "id": 2,
+                        "value": "classes",
+                        "isCorrect": false,
+                        "label": "🏫"
+                    },
+                    {
+                        "id": 3,
+                        "value": "passes",
+                        "isCorrect": false,
+                        "label": "🎫"
+                    }
+                ],
+                "riveAssetPath": "auralens-design/icons/glasses.riv",
+                "timerSeconds": 20,
+                "scoreIfCorrect": 30,
+                "scoreIfIncorrect": 0
+            },
+            "transitions": [
+                {
+                    "to": "complete",
+                    "condition": "always"
+                }
+            ]
+        },
+        "complete": {
+            "id": "complete",
+            "template": "SessionSummaryTemplate",
+            "title": "Glad to meet you!",
+            "templateData": {
+                "congratsMessage": "FL and GL mastered!",
+                "showFinalScore": true,
+                "showPathTaken": false,
+                "showTimeSpent": true
+            },
+            "transitions": []
+        }
+    },
+    "startSection": "intro"
+}
